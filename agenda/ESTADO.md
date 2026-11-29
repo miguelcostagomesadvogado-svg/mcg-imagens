@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-29 20:01 (Lisboa)
-Publicadas nesta execução: 2026-11-29-2000-carrossel-patrimonio-margarida-renovacao.json
+Última execução: 2026-11-29 21:02 (Lisboa)
+Publicadas nesta execução: 2026-11-29-2100-story-divulgacao-a.json
