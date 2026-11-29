@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-28 22:00 (Lisboa)
-Publicadas nesta execução: 2026-11-28-2200-story-divulgacao-b.json
+Última execução: 2026-11-29 00:31 (Lisboa)
+Publicadas nesta execução: 2026-11-29-0030-noite-testamento.json
