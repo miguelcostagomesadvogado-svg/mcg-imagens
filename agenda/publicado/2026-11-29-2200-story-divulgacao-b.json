@@ -1,0 +1,19 @@
+{
+  "quando": "2026-11-29T22:00",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "story",
+  "imagens": [
+    "2026-11-29/2200-story.jpg"
+  ],
+  "legenda": "",
+  "aprovado": true,
+  "via": "github",
+  "feito": {
+    "instagram": "18681803413032660",
+    "facebook": "2717877248729588"
+  },
+  "publicado_em": "2026-11-29 22:01"
+}
