@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-29 07:32 (Lisboa)
-Publicadas nesta execução: 2026-11-29-0730-stories-raquel-multa.json
+Última execução: 2026-11-29 10:31 (Lisboa)
+Publicadas nesta execução: 2026-11-29-1030-pode-couvert.json
