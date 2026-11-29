@@ -54,3 +54,6 @@ bf-mulher-encomenda.jpg (capa 12h30, história da Mariana), bf-mulher-porta.jpg 
 
 ## 2026-11-28
 vd-mulher-telefone-escuro.jpg (capa 12h30, história da Catarina), vd-mulher-telefone-escuro-2.jpg (fecho 12h30) — a mesma modelo; vd-mulher-mao-rosto.jpg (story 21h), viuva-senhora-sofa.jpg (capa 20h, história da Isabel), viuva-alianca-mao.jpg (story 22h), marquise-varandas-fechadas.jpg (10h30), terreno-mulher-portao.jpg (18h); miguel-cover.jpg no fecho das 20h; não usadas: marquise-varanda-noite.jpg, terreno-mulher-vedacao.jpg
+
+## 2026-11-29
+couvert-pao-cesto.jpg (10h30), multa-mulher-conduz-2.jpg (capa 12h30, história da Raquel), multa-mulher-conduz.jpg (story 21h), senhoria-mulher-cozinha.jpg (capa 20h, história da Margarida, Património), senhoria-mulher-cozinha-2.jpg (fecho 20h) — a mesma modelo; senhoria-mulher-porta.jpg (story 22h); miguel-cover.jpg no fecho das 12h30; não usada: couvert-mulher-mesa.jpg
