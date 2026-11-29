@@ -1,3 +1,5 @@
+> **Temas aprovados à espera de carrossel:** ler sempre `temas/pendentes.md` antes de escolher os temas do dia.
+
 # Agenda de publicações
 
 Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Action
