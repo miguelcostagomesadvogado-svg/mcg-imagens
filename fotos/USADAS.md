@@ -59,4 +59,4 @@ vd-mulher-telefone-escuro.jpg (capa 12h30, história da Catarina), vd-mulher-tel
 couvert-pao-cesto.jpg (10h30), multa-mulher-conduz-2.jpg (capa 12h30, história da Raquel), multa-mulher-conduz.jpg (story 21h), senhoria-mulher-cozinha.jpg (capa 20h, história da Margarida, Património), senhoria-mulher-cozinha-2.jpg (fecho 20h) — a mesma modelo; senhoria-mulher-porta.jpg (story 22h); miguel-cover.jpg no fecho das 12h30; não usada: couvert-mulher-mesa.jpg
 
 ## 2026-11-30
-revisao-fisio-ombro.jpg (capa 12h30, história da Sónia), revisao-fisio-ombro-2.jpg (story 21h), dados-mulher-telemovel.jpg (18h); miguel-cover.jpg no fecho das 12h30; não usada: dados-mulher-blazer.jpg
+revisao-fisio-ombro.jpg (capa 12h30, história da Sónia), revisao-fisio-ombro-2.jpg (story 21h), dados-mulher-telemovel.jpg (18h); miguel-cover.jpg no fecho das 12h30; natal-mae-filho-arvore.jpg (capa 20h, história da Andreia), natal-mae-filho-prenda.jpg (story 22h), identificacao-mulher-cartao.jpg (10h30); miguel-cover.jpg no fecho das 20h; não usadas: dados-mulher-blazer.jpg, policia-agente-notas.jpg (emblemas visíveis)
