@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-30 10:31 (Lisboa)
-Publicadas nesta execução: 2026-11-30-1030-pode-identificacao-rua.json
+Última execução: 2026-11-30 12:33 (Lisboa)
+Publicadas nesta execução: 2026-11-30-1230-carrossel-sonia-revisao.json
