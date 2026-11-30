@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-29 22:01 (Lisboa)
-Publicadas nesta execução: 2026-11-29-2200-story-divulgacao-b.json
+Última execução: 2026-11-30 00:30 (Lisboa)
+Publicadas nesta execução: 2026-11-30-0030-noite-arrendar-fora.json
