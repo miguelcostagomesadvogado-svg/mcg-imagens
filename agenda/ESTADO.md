@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-30 18:01 (Lisboa)
-Publicadas nesta execução: 2026-11-30-1800-comenta-dados-ciberataque.json
+Última execução: 2026-11-30 20:02 (Lisboa)
+Publicadas nesta execução: 2026-11-30-2000-carrossel-andreia-natal.json
