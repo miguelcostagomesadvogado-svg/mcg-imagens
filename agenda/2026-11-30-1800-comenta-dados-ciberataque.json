@@ -1,0 +1,15 @@
+{
+  "quando": "2026-11-30T18:00",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "imagem",
+  "imagens": [
+    "2026-11-30/1800-imagem.jpg"
+  ],
+  "legenda": "Recebeu um aviso de que os seus dados foram expostos? Leia isto.\n\nO que aconteceu: a Câmara de Oeiras informou que a plataforma O Meu Bairro sofreu, a 26 de novembro, “um acesso não autorizado”, com obtenção indevida de dados de utilizadores. As palavras-passe foram anuladas e há SMS fraudulentos a circular em nome da plataforma.\nFonte: https://24noticias.sapo.pt/atualidade/artigos/plataforma-da-camara-de-oeiras-alvo-de-ciberataque-que-obteve-dados-de-utilizadores\n\nO que diz a lei: quando uma violação de dados pessoais pode trazer um risco elevado para os direitos das pessoas, o responsável tem de avisar os titulares sem demora injustificada. O aviso deve ser claro e explicar o que aconteceu, as consequências prováveis e as medidas tomadas (RGPD, art. 34.º, n.ºs 1 e 2).\n\nO que significa para si: mude a palavra-passe, sobretudo se usa a mesma noutros sítios. Não abra links de mensagens suspeitas. E guarde o aviso que receber.\n\nPartilhe com quem usa estas plataformas.\n\nMiguel Costa Gomes · Advogado\nC.P. 11209P · +20 anos de experiência como Advogado\nmiguelcostagomes-11209P@adv.oa.pt\nTelefone/WhatsApp +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #OAdvogadoComenta #proteçãodedados #RGPD",
+  "aprovado": true,
+  "via": "github",
+  "comentario": "Já recebeu um SMS suspeito em nome de uma entidade que conhece? Sim ou não?"
+}
