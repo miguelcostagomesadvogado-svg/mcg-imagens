@@ -19,7 +19,7 @@ Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Ac
 
 - `quando`: hora de Lisboa (AAAA-MM-DDTHH:MM).
 - `redes`: `instagram`, `facebook` ou ambas.
-- `tipo`: `carrossel` (2 a 20 imagens 1080x1350), `imagem` (1 imagem), `story` (1 ou mais imagens 1080x1920, cada uma publicada como story), `texto` (só Facebook, sem imagens).
+- `tipo`: `carrossel` (2 a 20 imagens 1080x1350), `imagem` (1 imagem), `story` (1 ou mais imagens 1080x1920, cada uma publicada como story), `texto` (só Facebook, sem imagens), `reel` (campo `video` com o MP4 1080x1920 de 12 a 18 s, com música; `capa_ms` opcional = instante da capa em milissegundos). Reel automático diário: ver `modelos/reel-auto/LEIA-ME.md`.
 - `imagens`: caminhos no repositório, pela ordem, sempre JPEG.
 - `legenda`: vazia nos stories. **No máximo 5 hashtags** (limite do Instagram): sempre #Portugal #DefendaOsSeusDireitos e mais 3 do tema, com acentos corretos, sem localidades nem países. O publicador corta automaticamente o que passar de 5, mas a legenda deve já vir certa.
 - `aprovado`: só passa a `true` depois do "sim" do Dr. Miguel.

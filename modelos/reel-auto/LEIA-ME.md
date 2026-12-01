@@ -1,0 +1,25 @@
+# Reel automático diário (18h00) — decidido pelo Dr. Miguel a 1 dez. 2026
+
+Substitui a imagem única das 18h00 («O Advogado comenta»; ao sábado «Portugueses no estrangeiro»).
+Sai sozinho pela Action «Publicar nas redes» (tipo `reel`), no Instagram e no Facebook, com música livre de direitos já no vídeo.
+Os Reels de bom dia e da série «Como trabalho» continuam como estão (o Dr. Miguel põe a música e publica à mão).
+
+## Regras
+- 12 a 18 s, 2 a 3 planos com cortes secos, ritmo rápido. Vídeo real de pessoas em ação, nunca diapositivos nem colagens de cartões.
+- Vídeo: só do Mixkit com **Mixkit Stock Video Free License** (confirmar na página do vídeo; nunca «Restricted»). Coerente com o tema e com o género do texto; privilegiar senhoras; sem marcas, matrículas ou bandeiras visíveis; temas penais sem associar etnia ao crime; temas tristes sem pessoas a rir. Nunca repetir vídeos (`videos/USADOS.md` e `grep` do id em `fetch/*.txt`).
+- Música: `musica/` (Mixkit Stock Music Free License, lista em `musica/LISTA.md`). Rodar faixas (registo em `musica/USADAS.md`); `musica_inicio: "auto"` escolhe o trecho com mais energia.
+- Gancho: 60 a 72 caracteres, 3 linhas, neutro (sem perguntas sobre atributos pessoais, por causa das regras da Meta), evitar palavras com hífen, últimas palavras a dourado.
+- Estatuto da OA: sem convite ao contacto, sem promessas, sem «especialista».
+
+## Como fazer
+1. Vídeos: `WebFetch https://mixkit.co/free-stock-video/<termo-em-inglês>/` dá títulos e ids; na página de cada vídeo confirmar a licença. No ficheiro fetch do dia, uma linha por plano:
+   `AAAA-MM-DD-reel-1.mp4 https://assets.mixkit.co/videos/<id>/<id>-1080.mp4`
+   A Action «Descarregar fotografias» guarda em `videos/` (corta a 15 s, sem som; se não houver 1080p usa 720p).
+2. Música (só se `musica/` tiver menos de 6 faixas): linha `musica-mixkit https://mixkit.co/free-stock-music/tag/energetic/ 8`.
+3. Ver os planos (fotogramas com ffmpeg + Read) e escrever `peca.json` (ver docstring de `gen.py`; `x` = ponto de corte horizontal nos planos deitados).
+4. `python3 modelos/reel-auto/gen.py peca.json` → `reels/auto/AAAA-MM-DD-1800-<slug>.mp4` e a folha de fotogramas `….mp4.jpg`. Só serve se disser «verificação: OK»; ver a folha (Read) antes de agendar.
+5. Agenda (`agenda/README.md`, tipo `reel`): `"video"`, `"capa_ms": 1500`, legenda, `"comentario"`, `"aprovado": true`.
+6. Registar o id dos vídeos em `videos/USADOS.md` e a faixa em `musica/USADAS.md`.
+
+## Teste sem publicar
+Uma peça com `"tipo": "reel"` e `"teste": true` faz o publicador criar o contentor no Instagram e confirmar que o vídeo é aceite, sem publicar. Resultado em `agenda/testes/` (campo `teste_resultado`).

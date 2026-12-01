@@ -1,0 +1,131 @@
+"""Reel automático MCG (vídeo real de banco gratuito + caixa do gancho + música livre de direitos).
+
+Uso: python3 modelos/reel-auto/gen.py peca.json
+peca.json (exemplo em exemplo.json):
+{
+  "clips": [{"ficheiro": "videos/x.mp4", "inicio": 0.5, "dur": 5.5, "x": 0.5}, ...],   # 2 a 3 planos, cortes secos
+  "gancho": "Texto do gancho, 60 a 72 caracteres", "dourado": 2,
+  "selo": "O ADVOGADO COMENTA",
+  "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" escolhe o trecho com mais energia
+  "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4"
+}
+"x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
+Duração total entre 12 e 18 s (regra do Dr. Miguel: no máximo 18 s).
+Corre a partir da raiz do repositório. No fim verifica o vídeo e gera uma folha de fotogramas (saida + .jpg).
+"""
+import json, os, subprocess, sys
+from PIL import Image
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+KIT = os.path.join(AQUI, '..', '..', 'reels', 'kit')
+sys.path.insert(0, AQUI)
+from hook import desenhar
+
+
+def corre(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        sys.exit('ERRO ffmpeg: ' + r.stderr[-1500:])
+    return r.stdout
+
+
+def inicio_musica(ficheiro, total):
+    """Escolhe o trecho com mais energia (volume médio mais alto) nos primeiros 90 s, para não começar num silêncio ou numa introdução fraca."""
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-t', '90', '-i', ficheiro, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'],
+                         capture_output=True).stdout
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
+    if len(a) < 8000 * (total + 1):
+        return 0.0
+    seg = (a.reshape(-1, 4000)[:len(a) // 4000] ** 2).mean(axis=1)  # energia por meio segundo
+    janela = int(total * 2)
+    somas = np.convolve(seg, np.ones(janela), 'valid')
+    return float(np.argmax(somas)) / 2
+
+
+def gancho(p, ov):
+    for tam, entre in ((60, 76), (57, 74), (54, 72)):
+        linhas, gaps, fundo = desenhar(p['gancho'], p.get('dourado', 2), tam, entre, p.get('selo', 'MCG ADVOGADO'), ov)
+        if len(linhas) == 3 and fundo <= 1308 and all(g <= 45 for g in gaps):
+            print('gancho', tam, linhas, 'espaços', gaps, 'fundo', fundo)
+            return
+    sys.exit(f'ERRO: o gancho não cabe em 3 linhas com espaços normais ({linhas}, {gaps}). Reescreva-o (60 a 72 caracteres).')
+
+
+def main(spec):
+    p = json.load(open(spec, encoding='utf-8'))
+    total = sum(c['dur'] for c in p['clips'])
+    if not 12 <= total <= 18:
+        sys.exit(f'ERRO: duração total {total} s (tem de estar entre 12 e 18 s)')
+    if not 2 <= len(p['clips']) <= 4:
+        sys.exit('ERRO: use 2 a 4 planos')
+    out = p['saida']; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+    ov = '/tmp/reel_auto_gancho.png'
+    gancho(p, ov)
+    if p.get('musica_inicio', 'auto') == 'auto':
+        p['musica_inicio'] = inicio_musica(p['musica'], total)
+        print('música a partir de', p['musica_inicio'], 's')
+    cmd = ['ffmpeg', '-y', '-v', 'error']
+    for c in p['clips']:
+        cmd += ['-ss', str(c.get('inicio', 0)), '-t', str(c['dur']), '-i', c['ficheiro']]
+    n = len(p['clips'])
+    cmd += ['-loop', '1', '-i', ov,
+            '-loop', '1', '-i', os.path.join(KIT, 'cta2.png'),
+            '-loop', '1', '-i', os.path.join(KIT, 'arrow2.png'),
+            '-loop', '1', '-i', os.path.join(AQUI, 'som_auto.png'),
+            '-ss', str(p.get('musica_inicio', 0)), '-i', p['musica']]
+    fc = []
+    for i, c in enumerate(p['clips']):
+        x = float(c.get('x', 0.5))
+        fc.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=increase,"
+                  f"crop=1080:1920:(iw-1080)*{x}:(ih-1920)/2,setsar=1,fps=30,format=yuv420p,"
+                  f"trim=duration={c['dur']},setpts=PTS-STARTPTS[c{i}]")
+    fc.append(''.join(f'[c{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[b]')
+    fc.append(f'[{n+1}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1[cta]')
+    fc.append(f'[{n+2}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1[ar]')
+    fc.append(f'[{n+3}:v]format=rgba,fade=in:st=0.2:d=0.3:alpha=1[som]')
+    fc.append(f'[b][{n}:v]overlay=0:0:shortest=1[v1]')
+    fc.append('[v1][cta]overlay=0:0:shortest=1[v2]')
+    fc.append("[v2][ar]overlay=x=522:y='1328+8*abs(sin(t*5))':shortest=1[v3]")
+    fc.append('[v3][som]overlay=0:0:shortest=1,format=yuv420p[v]')
+    fc.append(f'[{n+4}:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
+              f'afade=t=out:st={total-1.2}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]')
+    cmd += ['-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[a]', '-t', str(total),
+            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-g', '60', '-keyint_min', '60', '-sc_threshold', '0', '-pix_fmt', 'yuv420p',
+            '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-ar', '48000', '-movflags', '+faststart', out]
+    corre(cmd)
+    verificar(out, total)
+
+
+def verificar(out, total):
+    info = json.loads(corre(['ffprobe', '-v', 'error', '-show_entries',
+                             'stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate:format=duration,size',
+                             '-of', 'json', out]))
+    v = [s for s in info['streams'] if s['codec_type'] == 'video'][0]
+    a = [s for s in info['streams'] if s['codec_type'] == 'audio']
+    dur = float(info['format']['duration'])
+    erros = subprocess.run(['ffmpeg', '-v', 'error', '-i', out, '-f', 'null', '-'], capture_output=True, text=True).stderr.strip()
+    vol = subprocess.run(['ffmpeg', '-i', out, '-af', 'volumedetect', '-vn', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    media = [l.split(':')[-1].strip() for l in vol.splitlines() if 'mean_volume' in l]
+    ok = (v['codec_name'] == 'h264' and (v['width'], v['height']) == (1080, 1920) and a and a[0]['codec_name'] == 'aac'
+          and abs(dur - total) < 0.3 and not erros and media and float(media[0].split()[0]) > -30)
+    print(f"verificação: {'OK' if ok else 'FALHOU'} | {v['width']}x{v['height']} {v['codec_name']} | áudio {a[0]['codec_name'] if a else 'NENHUM'} "
+          f"| {dur:.2f} s | {int(info['format']['size'])//1024} KB | volume médio {media[0] if media else '?'} | erros: {erros or 'nenhum'}")
+    # folha de fotogramas para ver (Read): início, cada corte e fim
+    tempos = [0.3, 2.0, 3.0, total * 0.45, total * 0.7, total - 0.3]
+    fotos = []
+    for i, t in enumerate(tempos):
+        f = f'/tmp/reel_auto_f{i}.jpg'
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{t:.2f}', '-i', out, '-frames:v', '1', '-vf', 'scale=360:640', f])
+        fotos.append(Image.open(f))
+    folha = Image.new('RGB', (360 * 3 + 20, 640 * 2 + 10), (255, 255, 255))
+    for i, im in enumerate(fotos):
+        folha.paste(im, ((i % 3) * 370, (i // 3) * 650))
+    folha.save(out + '.jpg', quality=85)
+    print('folha:', out + '.jpg')
+    if not ok:
+        sys.exit(1)
+
+
+if __name__ == '__main__':
+    main(sys.argv[1])
