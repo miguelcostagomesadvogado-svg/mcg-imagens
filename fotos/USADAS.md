@@ -63,3 +63,6 @@ revisao-fisio-ombro.jpg (capa 12h30, história da Sónia), revisao-fisio-ombro-2
 
 ## 2026-12-01
 natal-mae-filha-troca.jpg (capa 12h30, história da Filipa), natal-menina-arvore.jpg (fecho 12h30, a mesma modelo), mealheiro-porco.jpg (story 21h), gravar-maos-telemovel.jpg (10h30), mae-bebe-colo.jpg (18h), empresaria-negro.jpg (capa 20h, história da Teresa, Património), empresaria-cardigan.jpg (story 22h); miguel-cover.jpg no fecho das 20h; não usadas: aliancas-papel.jpg, gravar-mulher-telemovel.jpg, mae-crianca-chao.jpg
+
+## 2026-12-01 (para 2 dez.)
+limitacoes-capacete-vermelho.jpg (capa carrossel 13h00 de 2 dez., direitos depois do acidente de trabalho); miguel-cover.jpg no fecho; não usadas: limitacoes-capacete-laranja.jpg (mesma modelo da capa — não usar), limitacoes-capacete-papel.jpg, limitacoes-engenheira.jpg, limitacoes-mulher-fabrica.jpg; NUNCA usar: limitacoes-mulher-pulso.jpg e limitacoes-mulher-mao-rosto.jpg (pulsos com fita adesiva, conotação errada)
