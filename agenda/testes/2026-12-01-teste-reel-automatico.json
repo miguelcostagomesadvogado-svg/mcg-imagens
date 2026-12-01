@@ -1,10 +1,13 @@
 {
   "quando": "2026-12-01T12:20",
-  "redes": ["instagram"],
+  "redes": [
+    "instagram"
+  ],
   "tipo": "reel",
   "video": "reels/auto/teste-reel.mp4",
   "capa_ms": 1500,
   "legenda": "Teste técnico do Reel automático. Não é publicado.",
   "aprovado": false,
-  "teste": true
+  "teste": true,
+  "teste_resultado": "2026-12-01 12:17 OK: o Instagram aceitou e processou o vídeo (nada publicado)"
 }
