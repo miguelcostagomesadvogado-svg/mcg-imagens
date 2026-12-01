@@ -60,3 +60,6 @@ couvert-pao-cesto.jpg (10h30), multa-mulher-conduz-2.jpg (capa 12h30, história 
 
 ## 2026-11-30
 revisao-fisio-ombro.jpg (capa 12h30, história da Sónia), revisao-fisio-ombro-2.jpg (story 21h), dados-mulher-telemovel.jpg (18h); miguel-cover.jpg no fecho das 12h30; natal-mae-filho-arvore.jpg (capa 20h, história da Andreia), natal-mae-filho-prenda.jpg (story 22h), identificacao-mulher-cartao.jpg (10h30); miguel-cover.jpg no fecho das 20h; não usadas: dados-mulher-blazer.jpg, policia-agente-notas.jpg (emblemas visíveis)
+
+## 2026-12-01
+natal-mae-filha-troca.jpg (capa 12h30, história da Filipa), natal-menina-arvore.jpg (fecho 12h30, a mesma modelo), mealheiro-porco.jpg (story 21h), gravar-maos-telemovel.jpg (10h30), mae-bebe-colo.jpg (18h), empresaria-negro.jpg (capa 20h, história da Teresa, Património), empresaria-cardigan.jpg (story 22h); miguel-cover.jpg no fecho das 20h; não usadas: aliancas-papel.jpg, gravar-mulher-telemovel.jpg, mae-crianca-chao.jpg
