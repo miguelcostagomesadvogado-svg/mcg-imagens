@@ -108,12 +108,12 @@ Reunião presencial ou por videochamada: qual prefere?
 ```
 A pensão dos filhos já não chega para as despesas de hoje? Antes de avançar, é bom saber como tudo se processa:
 
-1. Contacto por telefone, WhatsApp ou e-mail.
-2. Resposta e marcação da reunião, presencial ou por videochamada.
-3. Lista do que trazer: acordo ou sentença e despesas dos filhos.
-4. Reunião: análise do caso e das opções.
-5. Honorários por escrito, claros, antes de avançar.
-6. Procuração assinada e o caso avança.
+1. Contacto por WhatsApp, telefone ou e-mail.
+2. Atendimento: indicamos os documentos a enviar.
+3. Pagamento da consulta, por cartão, MB WAY ou transferência.
+4. Envio dos documentos: acordo ou sentença e despesas dos filhos.
+5. Parecer escrito, com a posição, as opções e o passo seguinte.
+6. Esclarecimento de dúvidas, se precisar, por videochamada, WhatsApp ou presencialmente.
 
 Família, sucessões, laboral, acidentes de trabalho e penal, entre outras áreas.
 
@@ -207,12 +207,12 @@ Já lhe pediram para assinar um papel «só para formalizar»? Sim ou não?
 ```
 Foi constituída arguida? É um momento que assusta, e saber o que vem a seguir ajuda. É assim que tudo se processa:
 
-1. Contacto por telefone, WhatsApp ou e-mail.
-2. Resposta e marcação da reunião, presencial ou por videochamada.
-3. Lista do que trazer: a notificação que recebeu.
-4. Reunião: análise do caso e das opções.
-5. Honorários por escrito, claros, antes de avançar.
-6. Procuração assinada e o caso avança.
+1. Contacto por WhatsApp, telefone ou e-mail.
+2. Atendimento: indicamos os documentos a enviar.
+3. Pagamento da consulta, por cartão, MB WAY ou transferência.
+4. Envio dos documentos: a notificação que recebeu.
+5. Parecer escrito, com a posição, as opções e o passo seguinte.
+6. Esclarecimento de dúvidas, se precisar, por videochamada, WhatsApp ou presencialmente.
 
 Família, sucessões, laboral, acidentes de trabalho e penal, entre outras áreas.
 

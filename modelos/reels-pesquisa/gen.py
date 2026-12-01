@@ -83,12 +83,15 @@ class Reel:
         s.miguel = m.crop((0, 0, W, 1150))
         s.fade_m = vgrad(1150, NAVY, NAVY, 0, 1)
         s.fade_m.putalpha(Image.fromarray((np.clip((np.linspace(0, 1, 1150) - .55) / .45, 0, 1) ** 1.4 * 255).astype('uint8')[:, None].repeat(W, 1)))
-        s.steps = [('Contacto', 'Telefone, WhatsApp ou e-mail'),
-                   ('Resposta e marcação', 'Presencial ou por videochamada'),
-                   ('O que trazer', cfg['documentos']),
-                   ('Reunião', 'Análise do caso e das opções'),
-                   ('Honorários por escrito', 'Claros, antes de avançar'),
-                   ('Procuração', 'E o caso avança')]
+        # Fluxo da consulta jurídica decidido a 1 dez. 2026 (claude/Fluxo da consulta jurídica.md).
+        # Uma entrada pode trazer "passos": [[título, subtítulo], ...] (6) para outro conteúdo, ex. avenças.
+        s.steps = [tuple(p) for p in cfg['passos']] if cfg.get('passos') else [
+                   ('Contacto', 'WhatsApp, telefone ou e-mail'),
+                   ('Atendimento', 'Indicamos o que enviar'),
+                   ('Pagamento da consulta', 'Cartão, MB WAY ou transferência'),
+                   ('Documentos', cfg['documentos']),
+                   ('Parecer escrito', 'Posição, opções e passo seguinte'),
+                   ('Esclarecimento de dúvidas', 'Vídeo, WhatsApp ou presencial')]
 
     # ---------- cena 1: pesquisa ----------
     def scene_search(s, t):
@@ -146,9 +149,10 @@ class Reel:
     def scene_steps(s, t):  # t desde o início da cena
         im = s.navybg.copy().convert('RGBA'); d = ImageDraw.Draw(im)
         a = seg(t, 0, .35)
-        d.text((80, 160), 'DEPOIS DO CONTACTO', font=F('b', 34), fill=GOLD + (int(255 * a),))
-        d.text((80, 210), 'O que acontece', font=F('d', 80), fill=CREAM + (int(255 * a),))
-        d.text((80, 298), 'a seguir', font=F('d', 80), fill=CREAM + (int(255 * a),))
+        k0, l1, l2 = s.c.get('titulo_passos', ['DEPOIS DO CONTACTO', 'O que acontece', 'a seguir'])
+        d.text((80, 160), k0, font=F('b', 34), fill=GOLD + (int(255 * a),))
+        d.text((80, 210), l1, font=F('d', 80), fill=CREAM + (int(255 * a),))
+        d.text((80, 298), l2, font=F('d', 80), fill=CREAM + (int(255 * a),))
         y0, gap, step = 440, 150, 1.1
         starts = [.3, .3] + [.3 + (i - 1) * step for i in range(2, 6)]
         cur = max(i for i in range(6) if t >= starts[i]) if t >= .3 else 0
