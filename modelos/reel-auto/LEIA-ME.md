@@ -2,7 +2,7 @@
 
 Substitui a imagem única das 18h00 («O Advogado comenta»; ao sábado «Portugueses no estrangeiro»).
 Sai sozinho pela Action «Publicar nas redes» (tipo `reel`), no Instagram e no Facebook, com música livre de direitos já no vídeo.
-Os Reels de bom dia e da série «Como trabalho» continuam como estão (o Dr. Miguel põe a música e publica à mão).
+Desde 1 dez. 2026 o Dr. Miguel não põe música em nenhum Reel: os Reels de bom dia e da série «Como trabalho» também levam música posta pelo Claude com `modelos/reel-auto/por_musica.py` e saem sozinhos pela agenda (tipo `reel`).
 
 ## Regras
 - 12 a 18 s, 2 a 3 planos com cortes secos, ritmo rápido. Vídeo real de pessoas em ação, nunca diapositivos nem colagens de cartões.
