@@ -145,8 +145,8 @@ def ig_contentor_reel(peca, leg):
 
 # ---------- Facebook ----------
 
-def fb_reel(peca, leg):
-    """Reel na Página do Facebook (API de Reels: início, envio por URL, fim)."""
+def fb_reel(peca, leg, so_testar=False):
+    """Reel na Página do Facebook (API de Reels: início, envio do ficheiro, fim). Com so_testar, não chega a publicar."""
     vid = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "start"})["video_id"]
     # Envia o ficheiro do próprio repositório (a Action tem-no em disco); não depende do robots.txt do GitHub.
     with open(peca["video"], "rb") as fh:
@@ -162,6 +162,8 @@ def fb_reel(peca, leg):
         raise ErroMeta(f"envio do Reel ao Facebook: {e.read().decode(errors='replace')[:300]}") from None
     if not res.get("success", True):
         raise ErroMeta(f"envio do Reel ao Facebook: {res}")
+    if so_testar:
+        return pedido("GET", vid, {"fields": "status"}).get("status")
     r = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid,
                                                "video_state": "PUBLISHED", "description": leg})
     if not r.get("success", True):
@@ -545,11 +547,20 @@ def main():
             peca = json.load(f)
         if peca.get("teste") and peca.get("tipo") == "reel":
             # Teste: cria o contentor do Reel no Instagram e confirma que o vídeo é aceite. Não publica nada.
-            try:
-                ig_contentor_reel(peca, limitar_hashtags(peca.get("legenda", "")))
-                peca["teste_resultado"] = f"{agora():%Y-%m-%d %H:%M} OK: o Instagram aceitou e processou o vídeo (nada publicado)"
-            except ErroMeta as e:
-                peca["teste_resultado"] = f"{agora():%Y-%m-%d %H:%M} ERRO: {e}"
+            res = []
+            if "instagram" in peca.get("redes", []):
+                try:
+                    ig_contentor_reel(peca, limitar_hashtags(peca.get("legenda", "")))
+                    res.append("Instagram OK: aceitou e processou o vídeo")
+                except ErroMeta as e:
+                    res.append(f"Instagram ERRO: {e}")
+            if "facebook" in peca.get("redes", []):
+                try:
+                    st = fb_reel(peca, "", so_testar=True)
+                    res.append(f"Facebook OK: vídeo enviado, estado {json.dumps(st, ensure_ascii=False)}")
+                except ErroMeta as e:
+                    res.append(f"Facebook ERRO: {e}")
+            peca["teste_resultado"] = f"{agora():%Y-%m-%d %H:%M} " + " | ".join(res) + " (nada publicado)"
             print(f"TESTE {os.path.basename(caminho)}: {peca['teste_resultado']}")
             guardar(caminho, peca)
             mover(caminho, "testes")
