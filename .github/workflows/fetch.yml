@@ -1,4 +1,9 @@
 name: Descarregar fotografias
+# fetch/*.txt, uma linha por ficheiro:
+#   <nome>.jpg <url do Unsplash>                  -> fotos/<nome>.jpg
+#   <nome>.mp4 <url .mp4 do Mixkit>               -> videos/<nome>.mp4 (tenta o url indicado e, se falhar, 720p; corta a 15 s e comprime, sem som)
+#   <nome>.mp3 <url .mp3>                         -> musica/<nome>.mp3
+#   musica-mixkit <url de uma página de música do Mixkit> <quantas>   -> descarrega as primeiras faixas dessa página para musica/
 on:
   push:
     paths:
@@ -11,20 +16,51 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: |
+          if grep -qh '\.mp4 ' fetch/*.txt 2>/dev/null; then sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; fi
       - name: Descarregar
         run: |
-          mkdir -p fotos
+          mkdir -p fotos videos musica
+          touch musica/LISTA.md
           for f in fetch/*.txt; do
-            while read -r name url; do
+            while read -r name url extra; do
               [ -z "$name" ] && continue
-              [ -f "fotos/$name" ] && continue
-              curl -sSL --fail -o "fotos/$name" "$url&w=1600" || { echo "FALHOU: $name"; rm -f "fotos/$name"; }
+              case "$name" in
+                musica-mixkit)
+                  pag=$(curl -sSL --fail -A "Mozilla/5.0" "$url") || { echo "FALHOU página $url"; continue; }
+                  n=0
+                  for mp3 in $(echo "$pag" | grep -oE 'https://assets\.mixkit\.co/music/[^"'"'"' ]+\.mp3' | awk '!v[$0]++'); do
+                    [ "$n" -ge "${extra:-5}" ] && break
+                    nome="mixkit-$(echo "$mp3" | sed -E 's#.*/##; s#\.mp3$##; s#^mixkit-##; s#[^A-Za-z0-9-]+#-#g').mp3"
+                    n=$((n+1))
+                    [ -f "musica/$nome" ] && continue
+                    if curl -sSL --fail -o "musica/$nome" "$mp3"; then
+                      echo "- $nome · $mp3 · origem $url · Mixkit Stock Music Free License · $(date +%F)" >> musica/LISTA.md
+                    else rm -f "musica/$nome"; echo "FALHOU: $mp3"; fi
+                  done ;;
+                *.mp4)
+                  [ -f "videos/$name" ] && continue
+                  ok=""
+                  for u in "$url" "${url/-1080.mp4/-720.mp4}"; do
+                    if curl -sSL --fail -A "Mozilla/5.0" -o /tmp/orig.mp4 "$u"; then ok="$u"; break; fi
+                  done
+                  if [ -n "$ok" ] && ffmpeg -nostdin -y -v error -i /tmp/orig.mp4 -t 15 -an -vf "scale='if(gt(iw,ih),-2,1080)':'if(gt(iw,ih),1080,-2)'" -c:v libx264 -preset veryfast -crf 23 -pix_fmt yuv420p -movflags +faststart "videos/$name"; then
+                    echo "OK $name <- $ok"
+                  else echo "FALHOU: $name"; rm -f "videos/$name"; fi ;;
+                *.mp3)
+                  [ -f "musica/$name" ] && continue
+                  curl -sSL --fail -o "musica/$name" "$url" || { echo "FALHOU: $name"; rm -f "musica/$name"; } ;;
+                *)
+                  [ -f "fotos/$name" ] && continue
+                  curl -sSL --fail -o "fotos/$name" "$url&w=1600" || { echo "FALHOU: $name"; rm -f "fotos/$name"; } ;;
+              esac
             done < "$f"
           done
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fotos
-          git diff --cached --quiet || git commit -m "Fotografias descarregadas"
-          git push
+          git add fotos videos musica
+          git diff --cached --quiet || git commit -m "Fotografias, vídeos e música descarregados"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

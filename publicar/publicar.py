@@ -81,8 +81,8 @@ def pedido(metodo, caminho, dados=None):
 
 # ---------- Instagram ----------
 
-def ig_esperar(cid):
-    for _ in range(40):
+def ig_esperar(cid, tentativas=40):
+    for _ in range(tentativas):
         st = pedido("GET", cid, {"fields": "status_code"}).get("status_code")
         if st == "FINISHED":
             return
@@ -117,6 +117,9 @@ def ig_publicar(peca):
         c = pedido("POST", f"{IG}/media", {"image_url": url_imagem(imgs[0]), "caption": leg})["id"]
         ig_esperar(c)
         return pedido("POST", f"{IG}/media_publish", {"creation_id": c})["id"]
+    if tipo == "reel":
+        c = ig_contentor_reel(peca, leg)
+        return pedido("POST", f"{IG}/media_publish", {"creation_id": c})["id"]
     if tipo == "carrossel":
         filhos = []
         for i in imgs[:20]:
@@ -130,7 +133,41 @@ def ig_publicar(peca):
     raise ErroMeta(f"tipo desconhecido: {tipo}")
 
 
+def ig_contentor_reel(peca, leg):
+    """Cria o contentor do Reel no Instagram e espera que o vídeo fique processado (até ~10 min)."""
+    dados = {"media_type": "REELS", "video_url": url_imagem(peca["video"]), "caption": leg, "share_to_feed": "true"}
+    if peca.get("capa_ms") is not None:
+        dados["thumb_offset"] = str(int(peca["capa_ms"]))
+    c = pedido("POST", f"{IG}/media", dados)["id"]
+    ig_esperar(c, tentativas=120)
+    return c
+
+
 # ---------- Facebook ----------
+
+def fb_reel(peca, leg):
+    """Reel na Página do Facebook (API de Reels: início, envio por URL, fim)."""
+    vid = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "start"})["video_id"]
+    # Envia o ficheiro do próprio repositório (a Action tem-no em disco); não depende do robots.txt do GitHub.
+    with open(peca["video"], "rb") as fh:
+        corpo = fh.read()
+    req = urllib.request.Request(
+        f"https://rupload.facebook.com/video-upload/{VER}/{vid}", data=corpo, method="POST",
+        headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(corpo)),
+                 "Content-Type": "application/octet-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            res = json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        raise ErroMeta(f"envio do Reel ao Facebook: {e.read().decode(errors='replace')[:300]}") from None
+    if not res.get("success", True):
+        raise ErroMeta(f"envio do Reel ao Facebook: {res}")
+    r = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid,
+                                               "video_state": "PUBLISHED", "description": leg})
+    if not r.get("success", True):
+        raise ErroMeta(f"fim do Reel no Facebook: {r}")
+    return vid
+
 
 def fb_publicar(peca):
     tipo, imgs, leg = peca["tipo"], peca.get("imagens", []), limitar_hashtags(peca.get("legenda", ""))
@@ -146,6 +183,8 @@ def fb_publicar(peca):
     if tipo == "imagem" or len(imgs) == 1:
         r = pedido("POST", f"{PAGE}/photos", {"url": url_imagem(imgs[0]), "message": leg})
         return r.get("post_id") or r["id"]
+    if tipo == "reel":
+        return fb_reel(peca, leg)
     if tipo == "carrossel":
         dados = {"message": leg}
         for n, i in enumerate(imgs):
@@ -504,6 +543,18 @@ def main():
     for caminho in sorted(glob.glob(os.path.join(AGENDA, "*.json"))):
         with open(caminho, encoding="utf-8") as f:
             peca = json.load(f)
+        if peca.get("teste") and peca.get("tipo") == "reel":
+            # Teste: cria o contentor do Reel no Instagram e confirma que o vídeo é aceite. Não publica nada.
+            try:
+                ig_contentor_reel(peca, limitar_hashtags(peca.get("legenda", "")))
+                peca["teste_resultado"] = f"{agora():%Y-%m-%d %H:%M} OK: o Instagram aceitou e processou o vídeo (nada publicado)"
+            except ErroMeta as e:
+                peca["teste_resultado"] = f"{agora():%Y-%m-%d %H:%M} ERRO: {e}"
+            print(f"TESTE {os.path.basename(caminho)}: {peca['teste_resultado']}")
+            guardar(caminho, peca)
+            mover(caminho, "testes")
+            publicadas.append(os.path.basename(caminho) + " (teste, não publicado)")
+            continue
         if not peca.get("aprovado"):
             continue
         quando = ler_hora(peca["quando"])
