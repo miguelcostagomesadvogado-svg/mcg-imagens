@@ -1,0 +1,14 @@
+{
+  "quando": "2026-12-01T12:50",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "reel",
+  "video": "reels/como-trabalho/reel-pesquisa-despedimento-musica.mp4",
+  "capa_ms": 1500,
+  "legenda": "Teste técnico (não é publicado).",
+  "aprovado": false,
+  "teste": true,
+  "teste_resultado": "2026-12-01 12:45 Instagram OK: aceitou e processou o vídeo | Facebook OK: vídeo enviado, estado {\"video_status\": \"upload_complete\", \"uploading_phase\": {\"status\": \"complete\", \"bytes_transferred\": 2484888}, \"processing_phase\": {\"status\": \"not_started\"}, \"publishing_phase\": {\"status\": \"not_started\"}, \"copyright_check_status\": {\"status\": \"in_progress\"}} (nada publicado)"
+}
