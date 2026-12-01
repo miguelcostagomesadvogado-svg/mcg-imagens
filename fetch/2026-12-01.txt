@@ -8,3 +8,7 @@ gravar-mulher-telemovel.jpg https://images.unsplash.com/photo-1600884445307-ae6e
 gravar-maos-telemovel.jpg https://images.unsplash.com/photo-1689799514696-b16af9b53753?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 mae-bebe-colo.jpg https://images.unsplash.com/photo-1729256180289-db3b04436331?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
 mae-crianca-chao.jpg https://images.unsplash.com/photo-1666865482301-05867408ffe9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+limitacoes-mulher-pulso.jpg https://images.unsplash.com/photo-1737064731022-3dac4779f2f1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-mulher-fabrica.jpg https://images.unsplash.com/photo-1739863306142-630510993da9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-engenheira.jpg https://images.unsplash.com/photo-1581089789966-df27db014448?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-mulher-mao-rosto.jpg https://images.unsplash.com/photo-1737091996537-75527307887e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
