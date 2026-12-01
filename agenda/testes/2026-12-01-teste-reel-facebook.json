@@ -1,0 +1,13 @@
+{
+  "quando": "2026-12-01T12:20",
+  "redes": [
+    "facebook"
+  ],
+  "tipo": "reel",
+  "video": "reels/auto/teste-reel.mp4",
+  "capa_ms": 1500,
+  "legenda": "Teste técnico do Reel automático. Não é publicado.",
+  "aprovado": false,
+  "teste": true,
+  "teste_resultado": "2026-12-01 12:20 Facebook OK: vídeo enviado, estado {\"video_status\": \"upload_complete\", \"uploading_phase\": {\"status\": \"complete\", \"bytes_transferred\": 6189596}, \"processing_phase\": {\"status\": \"not_started\"}, \"publishing_phase\": {\"status\": \"not_started\"}, \"copyright_check_status\": {\"status\": \"in_progress\"}} (nada publicado)"
+}
