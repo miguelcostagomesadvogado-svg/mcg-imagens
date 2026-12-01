@@ -31,6 +31,9 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          META_TOKEN_CJ1D: ${{ secrets.META_TOKEN_CJ1D }}
+          IG_USER_ID_CJ1D: ${{ secrets.IG_USER_ID_CJ1D }}
+          FB_PAGE_ID_CJ1D: ${{ secrets.FB_PAGE_ID_CJ1D }}
           GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
         run: |
           git config user.name "github-actions[bot]"
@@ -39,7 +42,7 @@ jobs:
       - name: Guardar resultado
         if: always()
         run: |
-          git add -A agenda comentarios perguntas 2>/dev/null || git add -A agenda
+          git add -A agenda comentarios perguntas cj1d 2>/dev/null || git add -A agenda
           if ! git diff --cached --quiet; then
             git commit -m "Agenda: resultado da publicação"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

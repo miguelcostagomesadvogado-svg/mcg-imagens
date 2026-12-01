@@ -25,7 +25,10 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 LX = ZoneInfo("Europe/Lisbon")
-AGENDA = "agenda"
+# CONTA_DIR: pasta-base da conta (vazio = MCG; "cj1d" = Consulta Jurídica 1 Dia)
+CONTA_DIR = os.environ.get("CONTA_DIR", "").strip().strip("/")
+_base = (lambda x: os.path.join(CONTA_DIR, x) if CONTA_DIR else x)
+AGENDA = _base("agenda")
 MAX_ATRASO_H = 6  # peças com mais atraso não saem sozinhas (vão para agenda/atrasadas)
 MAX_TENTATIVAS = 3
 
@@ -222,7 +225,7 @@ def comentar(peca, rede, rid):
 
 # ---------- Caixinha de perguntas: recolha semanal dos comentários ----------
 
-PERGUNTAS = "perguntas"
+PERGUNTAS = _base("perguntas")
 
 
 def recolher_perguntas(forcar=False):
@@ -293,7 +296,7 @@ def recolher_perguntas(forcar=False):
 # comentarios/respondidos/ e comentarios/ignorados/ -> arquivo
 # RGPD (repositório público): guarda só o texto do comentário, nunca nomes nem @.
 
-COMENT = "comentarios"
+COMENT = _base("comentarios")
 DIAS_COMENT = 7
 MIN_ENTRE_RECOLHAS = 10
 
@@ -524,6 +527,7 @@ def main():
         return
     if modo == "verificar":
         verificar()
+        correr_cj1d("verificar")
         return
     if modo == "perguntas":
         recolher_perguntas(forcar=True)
@@ -675,6 +679,26 @@ def git(*args):
     return subprocess.run(["git", *args], capture_output=True, text=True)
 
 
+def correr_cj1d(modo):
+    """Corre o mesmo publicador para a conta CJ1D (pasta cj1d/, segredos CJ1D_*). Nunca trava a MCG."""
+    if CONTA_DIR or not os.path.isdir(os.path.join("cj1d", "agenda")):
+        return
+    import subprocess
+    env = dict(os.environ)
+    env.update({
+        "CONTA_DIR": "cj1d",
+        "META_TOKEN": os.environ.get("META_TOKEN_CJ1D", ""),
+        "IG_USER_ID": os.environ.get("IG_USER_ID_CJ1D", ""),
+        "FB_PAGE_ID": os.environ.get("FB_PAGE_ID_CJ1D", ""),
+    })
+    try:
+        r = subprocess.run([sys.executable, os.path.abspath(__file__), modo], env=env, timeout=1800)
+        if r.returncode != 0:
+            print(f"CJ1D: erro inesperado (código {r.returncode})")
+    except Exception as e:
+        print(f"CJ1D: erro {e}")
+
+
 def ciclo(minutos=345, intervalo=120):
     """Vigia a agenda durante ~5h45: atualiza do GitHub, publica o que estiver na hora e guarda o resultado."""
     fim = time.time() + minutos * 60
@@ -688,7 +712,10 @@ def ciclo(minutos=345, intervalo=120):
         r = subprocess.run([sys.executable, os.path.abspath(__file__), "publicar"])
         if r.returncode != 0:
             print(f"Erro inesperado (código {r.returncode})")
+        correr_cj1d("publicar")
         git("add", "-A", AGENDA)
+        if os.path.isdir("cj1d"):
+            git("add", "-A", "cj1d")
         if os.path.isdir(PERGUNTAS):
             git("add", "-A", PERGUNTAS)
         if os.path.isdir(COMENT):
