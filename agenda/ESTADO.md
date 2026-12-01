@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-11-30 22:02 (Lisboa)
-Publicadas nesta execução: 2026-11-30-2200-story-divulgacao-b.json
+Última execução: 2026-12-01 07:02 (Lisboa)
+Publicadas nesta execução: 2026-12-01-0700-stories-filipa-avos.json
