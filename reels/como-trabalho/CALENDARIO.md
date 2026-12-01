@@ -1,8 +1,8 @@
 # Reels «Como trabalho» — calendário (decidido a 20 nov. 2026)
 
 Um Reel de 2 em 2 dias, para não cansar (são parecidos entre si). Desde 1 dez. 2026 o Claude põe a
-música (modelos/reel-auto/por_musica.py, ficheiro *-musica.mp4) e entrega o vídeo pronto; o Dr. Miguel só publica,
-com a legenda e o primeiro comentário de `modelos/reels-pesquisa/legendas.json`.
+música (modelos/reel-auto/por_musica.py, ficheiro *-musica.mp4) e o Reel SAI SOZINHO às 19h30 pela agenda
+(tipo reel, Instagram e Facebook), com a legenda e o primeiro comentário de `modelos/reels-pesquisa/legendas.json`.
 
 | Data (19h13) | Reel |
 |---|---|
@@ -10,7 +10,7 @@ com a legenda e o primeiro comentário de `modelos/reels-pesquisa/legendas.json`
 | qua. 25 nov. 2026 | reel-pesquisa-partilhas.mp4 (emigrantes) |
 | sex. 27 nov. 2026 | reel-pesquisa-acidente-trabalho.mp4 |
 | dom. 29 nov. 2026 | reel-pesquisa-divorcio.mp4 |
-| ter. 1 dez. 2026 | reel-pesquisa-despedimento.mp4 |
+| ter. 1 dez. 2026 | reel-pesquisa-despedimento-musica.mp4 (agendado 19h30) |
 | qui. 3 dez. 2026 | reel-pesquisa-alimentos.mp4 |
 | sáb. 5 dez. 2026 | reel-pesquisa-penal.mp4 |
 | seg. 7 dez. 2026 | reel-pesquisa-arrendamento.mp4 (série «Como trabalhamos») |
