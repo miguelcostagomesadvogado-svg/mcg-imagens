@@ -1,8 +1,8 @@
 # Reels «Como trabalho» — calendário (decidido a 20 nov. 2026)
 
-Um Reel de 2 em 2 dias, para não cansar (são parecidos entre si). O Dr. Miguel publica à mão
-no Instagram e no Facebook, junta a música no editor do Instagram e usa a legenda e o primeiro
-comentário de `modelos/reels-pesquisa/legendas.md`.
+Um Reel de 2 em 2 dias, para não cansar (são parecidos entre si). Desde 1 dez. 2026 o Claude põe a
+música (modelos/reel-auto/por_musica.py, ficheiro *-musica.mp4) e entrega o vídeo pronto; o Dr. Miguel só publica,
+com a legenda e o primeiro comentário de `modelos/reels-pesquisa/legendas.json`.
 
 | Data (19h13) | Reel |
 |---|---|
