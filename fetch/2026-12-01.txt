@@ -12,3 +12,6 @@ limitacoes-mulher-pulso.jpg https://images.unsplash.com/photo-1737064731022-3dac
 limitacoes-mulher-fabrica.jpg https://images.unsplash.com/photo-1739863306142-630510993da9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 limitacoes-engenheira.jpg https://images.unsplash.com/photo-1581089789966-df27db014448?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 limitacoes-mulher-mao-rosto.jpg https://images.unsplash.com/photo-1737091996537-75527307887e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-capacete-papel.jpg https://images.unsplash.com/photo-1716037991590-c975184b37df?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-capacete-vermelho.jpg https://images.unsplash.com/photo-1550496236-ebe36e6f7a92?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+limitacoes-capacete-laranja.jpg https://images.unsplash.com/photo-1549909773-ab3c0eb3f73e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
