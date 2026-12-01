@@ -46,10 +46,10 @@ def inicio_musica(ficheiro, total):
 def gancho(p, ov):
     for tam, entre in ((60, 76), (57, 74), (54, 72)):
         linhas, gaps, fundo = desenhar(p['gancho'], p.get('dourado', 2), tam, entre, p.get('selo', 'MCG ADVOGADO'), ov)
-        if len(linhas) == 3 and fundo <= 1308 and all(g <= 45 for g in gaps):
+        if len(linhas) == 3 and len(linhas[-1].split()) >= 2 and fundo <= 1308 and all(g <= 45 for g in gaps):
             print('gancho', tam, linhas, 'espaços', gaps, 'fundo', fundo)
             return
-    sys.exit(f'ERRO: o gancho não cabe em 3 linhas com espaços normais ({linhas}, {gaps}). Reescreva-o (60 a 72 caracteres).')
+    sys.exit(f'ERRO: o gancho não cabe em 3 linhas com espaços normais ({linhas}, {gaps}). Reescreva-o (60 a 72 caracteres, sem palavra sozinha na última linha).')
 
 
 def main(spec):
