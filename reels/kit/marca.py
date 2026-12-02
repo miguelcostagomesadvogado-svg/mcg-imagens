@@ -89,7 +89,7 @@ def _partir(d, texto, fonte, larg):
     return linhas
 
 
-def cartao_comentarios(pergunta, x0=70, x1=920, topo=960, fundo_max=1308):
+def cartao_comentarios(pergunta, x0=70, x1=920, topo=960, fundo_max=1308, pilula='Responda nos comentários'):
     """Cartão final: etiqueta «COMENTE», a pergunta e a pílula dourada «Responda nos comentários»."""
     pergunta = ' '.join(pergunta.split())
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -108,7 +108,7 @@ def cartao_comentarios(pergunta, x0=70, x1=920, topo=960, fundo_max=1308):
     for ln in linhas:
         d.text((x0 + pad, y), ln, font=f, fill=WHITE); y += entre
     # pílula dourada, logo abaixo do cartão
-    fp = _f('b', 36); txt = 'Responda nos comentários'
+    fp = _f('b', 36); txt = pilula
     lp = d.textlength(txt, font=fp); py = fundo + 18
     d.rounded_rectangle((x0, py, x0 + lp + 126, py + 76), radius=38, fill=GOLD + (255,))
     d.text((x0 + 36, py + 38), txt, font=fp, fill=NAVY, anchor='lm')
@@ -116,6 +116,21 @@ def cartao_comentarios(pergunta, x0=70, x1=920, topo=960, fundo_max=1308):
     d.line((ax, py + 20, ax, py + 50), fill=NAVY, width=7)
     d.polygon([(ax - 15, py + 42), (ax + 15, py + 42), (ax, py + 60)], fill=NAVY)
     return im, linhas, py + 76
+
+
+def guia_ativo(palavra):
+    """Devolve o guia de guias/guias.json com esta palavra-chave, se estiver ATIVO (aprovado pelo Dr. Miguel e publicado)."""
+    import json
+    for g in json.load(open(os.path.join(REPO, 'guias', 'guias.json'), encoding='utf-8')):
+        if g['palavra'].upper() == palavra.upper() and g.get('ativo'):
+            return g
+    sys.exit(f'ERRO: o guia «{palavra}» não existe ou ainda não está ativo em guias/guias.json. Use antes o campo "pergunta".')
+
+
+def comentarios_guia(palavra, saida, **k):
+    """Fecho com palavra-chave: quem a comentar recebe o guia sozinho (publicar/publicar.py, enviar_guia)."""
+    g = guia_ativo(palavra)
+    return comentarios(f'Escreva «{g["palavra"]}» nos comentários', saida, pilula='e receba o guia por mensagem', **k)
 
 
 def comentarios(pergunta, saida, **k):
