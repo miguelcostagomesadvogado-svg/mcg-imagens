@@ -72,3 +72,5 @@ divorcio-mulher-anel-branco.jpg (10h30), teletrabalho-mae-bebe-secretaria.jpg (c
 
 ## 2026-12-02 (Como trabalhamos 09h00)
 consulta-mulher-telefone-janela.jpg (capa 09h00, consulta jurídica passo a passo); miguel-cover.jpg no fecho; não usadas: consulta-mulher-telefone-portatil.jpg (logótipo Dell no portátil), consulta-mulher-fato-telemovel.jpg (logótipo Apple no telemóvel)
+
+2026-12-02 · ficha Google CJ1D · photo-1781888698628-4ad7bd799185 (7sRt1XGv9DY, Jonathan Borba) · mulher de branco no sofá com plantas de arquitetura (obras no condomínio)
