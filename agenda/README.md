@@ -57,3 +57,6 @@ Regras:
 - Nunca terminar com uma vitória do advogado ("ganhámos"); a história acaba no direito que a pessoa tinha.
 - A mesma modelo em todas as fotos da história (é a protagonista); idade, género e cenário coerentes com o texto (ex.: modelo jovem → poucos anos de casa).
 - Legenda conta a história em resumo, cita os artigos e leva "Caso ilustrativo, com nome fictício." antes da nota informativa.
+
+## Guias por palavra-chave (Dr. Miguel, 2 dez. 2026) — ver `guias/LEIA-ME.md`
+Quando o tema da peça tiver um guia **ativo** em `guias/guias.json` (hoje: acidentes de trabalho → palavra **ACIDENTE**), a legenda termina, antes do bloco de identificação, com «Comente ACIDENTE e envio-lhe o guia «Acidente de trabalho: o que a lei lhe garante».» e o primeiro comentário repete o apelo em vez da pergunta. Nos Reels desse tema usa-se `"guia": "ACIDENTE"` na peça (em vez de `"pergunta"`). O publicador envia o guia sozinho a quem comentar a palavra. Nos outros temas mantém-se a pergunta habitual.

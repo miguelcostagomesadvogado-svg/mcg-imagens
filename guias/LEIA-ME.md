@@ -18,6 +18,6 @@ Quem comenta a palavra-chave de um guia numa publicação da MCG (Instagram ou F
 ## Guias
 | Palavra | Guia | Estado |
 |---|---|---|
-| ACIDENTE | Acidente de trabalho: o que a lei lhe garante (`acidente-de-trabalho.pdf`, fonte em `fonte/`) | feito a 2 dez. 2026; à espera da aprovação do Dr. Miguel |
+| ACIDENTE | Acidente de trabalho: o que a lei lhe garante (`acidente-de-trabalho.pdf`, fonte em `fonte/`) | **ATIVO** desde 2 dez. 2026 (aprovado pelo Dr. Miguel; PDF em https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf) |
 
 Regras dos guias: 2 páginas A4, visual MCG (navy, creme, dourado), linguagem simples, artigos confirmados no texto da lei (na dúvida, não citar), sem convite ao contacto, sem promessas, sem «especialista», sem morada; contactos só como identificação; nota «Informação geral. Não dispensa a análise do caso concreto por um advogado.»
