@@ -1,0 +1,14 @@
+zz-mixkit-piano.jpg https://mixkit.co/free-stock-music/tag/piano/?a=1
+zz-mixkit-uplifting.jpg https://mixkit.co/free-stock-music/tag/uplifting/?a=1
+zz-mixkit-happy.jpg https://mixkit.co/free-stock-music/tag/happy/?a=1
+zz-mixkit-corporate.jpg https://mixkit.co/free-stock-music/tag/corporate/?a=1
+zz-mixkit-corporate2.jpg https://mixkit.co/free-stock-music/tag/corporate/?page=2
+zz-mixkit-calm.jpg https://mixkit.co/free-stock-music/tag/calm/?a=1
+zz-mixkit-inspiring.jpg https://mixkit.co/free-stock-music/tag/inspiring/?a=1
+zz-mixkit-motivational.jpg https://mixkit.co/free-stock-music/tag/motivational/?a=1
+zz-mixkit-positive.jpg https://mixkit.co/free-stock-music/tag/positive/?a=1
+zz-mixkit-moodhappy.jpg https://mixkit.co/free-stock-music/mood/happy/?a=1
+zz-mixkit-mooduplifting.jpg https://mixkit.co/free-stock-music/mood/uplifting/?a=1
+zz-mixkit-jazz.jpg https://mixkit.co/free-stock-music/jazz/?a=1
+zz-mixkit-classical.jpg https://mixkit.co/free-stock-music/classical/?a=1
+zz-mixkit-ambient.jpg https://mixkit.co/free-stock-music/ambient/?a=1
