@@ -1,0 +1,10 @@
+[
+  {
+    "palavra": "ACIDENTE",
+    "aceita": ["acidente de trabalho", "guia acidente", "quero o guia"],
+    "titulo": "Acidente de trabalho: o que a lei lhe garante",
+    "ficheiro": "guias/acidente-de-trabalho.pdf",
+    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
+    "ativo": false
+  }
+]

@@ -302,7 +302,81 @@ MIN_ENTRE_RECOLHAS = 10
 
 
 def _ja_tratado(nome):
-    return any(os.path.exists(os.path.join(COMENT, d, nome)) for d in ("pendentes", "respondidos", "ignorados"))
+    return any(os.path.exists(os.path.join(COMENT, d, nome)) for d in ("pendentes", "respondidos", "ignorados", "guias-enviados"))
+
+
+# ---------- guias por palavra-chave (decisão do Dr. Miguel de 1 e 2 dez. 2026) ----------
+# Quem comenta a palavra-chave de um guia ATIVO (guias/guias.json) recebe-o sozinho:
+# 1.º por mensagem privada (Direct/Messenger; exige pages_messaging e instagram_manage_messages no token);
+# 2.º se a Meta recusar a mensagem privada, por resposta pública ao comentário com o endereço do guia.
+# Fica registado em comentarios/guias-enviados/. Só guias com "ativo": true (aprovados pelo Dr. Miguel).
+GUIAS = _base("guias")
+
+
+def _norm(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", (t or "").lower())
+    t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn")
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", t).split())
+
+
+def guia_pedido(texto):
+    """Devolve o guia pedido no comentário (ou None). Só comentários curtos, para não apanhar conversas."""
+    caminho = os.path.join(GUIAS, "guias.json")
+    if not os.path.exists(caminho):
+        return None
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            guias = json.load(f)
+    except ValueError as e:
+        print(f"Guias: guias.json inválido ({e})")
+        return None
+    nt = _norm(texto)
+    if not nt or len(nt.split()) > 6:
+        return None
+    for g in guias:
+        if not g.get("ativo") or not g.get("link"):
+            continue
+        for frase in [g["palavra"]] + list(g.get("aceita", [])):
+            if f" {_norm(frase)} " in f" {nt} ":
+                return g
+    return None
+
+
+def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
+    titulo, link = g["titulo"], g["link"]
+    reg = {"rede": rede, "alvo": alvo, "comentario_id": item[0], "comentario": _limpar_txt(item[1]),
+           "quando": item[3].strftime("%Y-%m-%d %H:%M"), "publicacao": pub_txt, "link": link_pub,
+           "guia": g["palavra"], "tratado_em": f"{agora():%Y-%m-%d %H:%M}"}
+    privado = (f"Olá! Aqui tem o guia «{titulo}»:\n{link}\n\n"
+               "Miguel Costa Gomes · Advogado · C.P. 11209P\n"
+               "Informação geral. Não dispensa a análise do caso concreto por um advogado.")
+    destino = json.dumps({"comment_id": item[0]})
+    for conta in ([PAGE, IG] if rede == "instagram" else [PAGE]):
+        try:
+            pedido("POST", f"{conta}/messages", {"recipient": destino, "message": json.dumps({"text": privado})})
+            reg["privado"] = "enviado"
+            reg.pop("privado_erro", None)
+            break
+        except ErroMeta as e:
+            reg["privado_erro"] = str(e)[:300]
+    if reg.get("privado") == "enviado":
+        publico = "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem."
+    else:
+        publico = f"Aqui tem o guia «{titulo}»: {link}"
+    try:
+        ponto = f"{item[0]}/replies" if rede == "instagram" else f"{item[0]}/comments"
+        reg["resposta_id"] = pedido("POST", ponto, {"message": publico}).get("id")
+        reg["resposta"] = publico
+    except ErroMeta as e:
+        reg["resposta_erro"] = str(e)[:300]
+    pasta = "guias-enviados" if (reg.get("privado") or reg.get("resposta_id")) else "pendentes"
+    if pasta == "pendentes":  # nada saiu: fica à vista para resposta à mão
+        reg.update({"resposta": "", "aprovado": False})
+    os.makedirs(os.path.join(COMENT, pasta), exist_ok=True)
+    with open(os.path.join(COMENT, pasta, f"{rede}-{item[0]}.json"), "w", encoding="utf-8") as f:
+        json.dump(reg, f, ensure_ascii=False, indent=2)
+    print(f"Guia {g['palavra']} ({rede} {item[0]}): privado {reg.get('privado') or 'NÃO'} | resposta pública {'sim' if reg.get('resposta_id') else 'NÃO'}")
 
 
 def _limpar_txt(t):
@@ -339,6 +413,10 @@ def recolher_comentarios(forcar=False):
             return
         texto = _limpar_txt(item[1])
         if not texto:
+            return
+        g = guia_pedido(texto)
+        if g:
+            enviar_guia(rede, alvo, item, g, pub_txt, link)
             return
         dados = {"rede": rede, "alvo": alvo, "comentario_id": item[0], "comentario": texto,
                  "quando": item[3].strftime("%Y-%m-%d %H:%M"), "publicacao": pub_txt, "link": link,

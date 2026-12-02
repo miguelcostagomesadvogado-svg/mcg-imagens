@@ -7,6 +7,7 @@ peca.json (exemplo em exemplo.json):
   "gancho": "Texto do gancho, 60 a 72 caracteres", "dourado": 2,
   "selo": "O ADVOGADO COMENTA",
   "pergunta": "Com que idade gostava de se reformar?",   # OBRIGATÓRIO: pergunta do apelo final aos comentários (até ~60 caracteres)
+  "guia": "ACIDENTE",   # em vez da pergunta, quando o tema tem um guia ATIVO em guias/guias.json: «Escreva ACIDENTE nos comentários e receba o guia»
   "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
   "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4"
 }
@@ -68,13 +69,14 @@ def main(spec):
     if not 2 <= len(p['clips']) <= 4:
         sys.exit('ERRO: use 2 a 4 planos')
     out = p['saida']; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
-    if not str(p.get('pergunta', '')).strip():
+    if not str(p.get('pergunta', '')).strip() and not p.get('guia'):
         sys.exit('ERRO: falta o campo "pergunta" (apelo final aos comentários, obrigatório em todos os Reels): '
                  'uma pergunta curta e fácil de responder, ligada ao tema, até ~60 caracteres. Pode ser a do primeiro comentário.')
     ov = '/tmp/reel_auto_gancho.png'
     gancho(p, ov)
     seg_png = marca.seguir('/tmp/reel_auto_seguir.png')
-    fecho_png = marca.comentarios(p['pergunta'], '/tmp/reel_auto_fecho.png')
+    fecho_png = (marca.comentarios_guia(p['guia'], '/tmp/reel_auto_fecho.png') if p.get('guia')
+                 else marca.comentarios(p['pergunta'], '/tmp/reel_auto_fecho.png'))
     sai = total - 3.3  # o gancho sai e entra o apelo aos comentários
     if p.get('musica_inicio', 'auto') == 'auto':
         p['musica_inicio'] = inicio_musica(p['musica'], total)
