@@ -130,7 +130,7 @@ def guia_ativo(palavra):
 def comentarios_guia(palavra, saida, **k):
     """Fecho com palavra-chave: quem a comentar recebe o guia sozinho (publicar/publicar.py, enviar_guia)."""
     g = guia_ativo(palavra)
-    return comentarios(f'Escreva «{g["palavra"]}» nos comentários', saida, pilula='e receba o guia por mensagem', **k)
+    return comentarios(f'Escreva «{g["palavra"]}» e receba o guia', saida, pilula='Escreva nos comentários', **k)
 
 
 def comentarios(pergunta, saida, **k):
