@@ -430,6 +430,49 @@ def recolher_comentarios(forcar=False):
     return novos
 
 
+BANNER_DIRECT = "marca/banner-direct.jpg"
+TEXTO_PRIVADO = ("Olá! Deixei-lhe resposta no seu comentário. "
+                 "Miguel Costa Gomes · Advogado · C.P. 11209P · mcgadvogado.pt")
+
+
+def enviar_banner_privado(c):
+    """Resposta privada (Direct/Messenger) a quem comentou, com o banner do escritório.
+
+    Só para comentários marcados com "banner": true (quem pediu ajuda ou fez uma
+    pergunta concreta). A Meta só permite UMA mensagem privada por comentário, até
+    7 dias depois do comentário. Tenta enviar o banner; se a Meta não aceitar a
+    imagem, envia um texto curto de identificação.
+    """
+    if not c.get("banner") or c.get("banner_enviado_em"):
+        return
+    destino = json.dumps({"comment_id": c.get("comentario_id") or c["alvo"]})
+    img = json.dumps({"attachment": {"type": "image", "payload": {"url": url_imagem(BANNER_DIRECT), "is_reusable": True}}})
+    try:
+        r = pedido("POST", f"{PAGE}/messages", {"recipient": destino, "message": img})
+        c["banner_enviado_em"] = f"{agora():%Y-%m-%d %H:%M}"
+        c["banner_resultado"] = "banner (imagem)"
+    except ErroMeta as e1:
+        try:
+            pedido("POST", f"{PAGE}/messages", {"recipient": destino, "message": json.dumps({"text": TEXTO_PRIVADO})})
+            c["banner_enviado_em"] = f"{agora():%Y-%m-%d %H:%M}"
+            c["banner_resultado"] = f"só texto (a imagem foi recusada: {e1})"
+        except ErroMeta as e2:
+            c["banner_erro"] = f"{agora():%Y-%m-%d %H:%M} {e2}"
+    print(f"Direct {c.get('rede')} {c.get('alvo')}: {c.get('banner_resultado') or c.get('banner_erro')}")
+
+
+def ver_permissoes():
+    """Mostra as permissões do token (nunca o token) para confirmar o envio de Directs."""
+    try:
+        d = pedido("GET", "debug_token", {"input_token": TOKEN}).get("data", {})
+        print("Tipo:", d.get("type"), "| válido:", d.get("is_valid"), "| expira:", d.get("expires_at"))
+        print("Permissões:", ", ".join(sorted(d.get("scopes", []))))
+        faltam = [p for p in ("pages_messaging", "instagram_manage_messages") if p not in d.get("scopes", [])]
+        print("Para Directs faltam:", ", ".join(faltam) if faltam else "nada")
+    except ErroMeta as e:
+        print("Erro ao ler permissões:", e)
+
+
 def responder_aprovadas():
     feitas = []
     for caminho in sorted(glob.glob(os.path.join(COMENT, "pendentes", "*.json"))):
@@ -447,6 +490,7 @@ def responder_aprovadas():
                 c["respondido_em"] = f"{agora():%Y-%m-%d %H:%M}"
                 c["resposta_id"] = rid
                 destino = "respondidos"
+                enviar_banner_privado(c)
             except ErroMeta as e:
                 c["erro"] = f"{agora():%Y-%m-%d %H:%M} {e}"
                 c["aprovado"] = False
@@ -531,6 +575,9 @@ def main():
         return
     if modo == "perguntas":
         recolher_perguntas(forcar=True)
+        return
+    if modo == "permissoes":
+        ver_permissoes()
         return
     if modo == "comentarios":
         responder_aprovadas()
