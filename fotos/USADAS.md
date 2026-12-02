@@ -66,3 +66,6 @@ natal-mae-filha-troca.jpg (capa 12h30, história da Filipa), natal-menina-arvore
 
 ## 2026-12-01 (para 2 dez.)
 limitacoes-capacete-vermelho.jpg (capa carrossel 13h00 de 2 dez., direitos depois do acidente de trabalho); miguel-cover.jpg no fecho; não usadas: limitacoes-capacete-laranja.jpg (mesma modelo da capa — não usar), limitacoes-capacete-papel.jpg, limitacoes-engenheira.jpg, limitacoes-mulher-fabrica.jpg; NUNCA usar: limitacoes-mulher-pulso.jpg e limitacoes-mulher-mao-rosto.jpg (pulsos com fita adesiva, conotação errada)
+
+## 2026-12-02
+divorcio-mulher-anel-branco.jpg (10h30), teletrabalho-mae-bebe-secretaria.jpg (capa 12h30, história da Marta), inquilina-janela-planta.jpg (capa 20h, história da Inês); miguel-cover.jpg nos fechos das 12h30 e 20h; não usadas: teletrabalho-mae-filha-cadeira.jpg, divorcio-maos-juntas.jpg, inquilina-chaves-casas.jpg, inquilina-quarto-cama.jpg (tem um homem)
