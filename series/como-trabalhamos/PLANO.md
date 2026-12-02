@@ -36,7 +36,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 
 ## Calendário do feed (09h00)
 
-### 1. [ ] qua 2 dez · CARROSSEL · CONSULTA JURÍDICA — «Como funciona a consulta, passo a passo»
+### 1. [x] 2026-12-02 agenda/2026-12-02-0900-como-trabalhamos-consulta-passo-a-passo.json · qua 2 dez · CARROSSEL · CONSULTA JURÍDICA — «Como funciona a consulta, passo a passo»
 - S1 (foto: senhora ao telemóvel, ar decidido): «Precisa de um advogado. **O que acontece depois do primeiro contacto?**» · DESLIZE
 - S2: 1. Contacto — WhatsApp, telefone, e-mail ou formulário. Diga em poucas palavras o que se passa e se recebeu alguma carta com prazo.
 - S3: 2. Atendimento — confirmamos se o assunto é da nossa área e indicamos os documentos a enviar. 3. Pagamento da consulta — 100 €, por cartão, MB WAY, transferência ou numerário.

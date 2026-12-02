@@ -69,3 +69,6 @@ limitacoes-capacete-vermelho.jpg (capa carrossel 13h00 de 2 dez., direitos depoi
 
 ## 2026-12-02
 divorcio-mulher-anel-branco.jpg (10h30), teletrabalho-mae-bebe-secretaria.jpg (capa 12h30, história da Marta), inquilina-janela-planta.jpg (capa 20h, história da Inês); miguel-cover.jpg nos fechos das 12h30 e 20h; não usadas: teletrabalho-mae-filha-cadeira.jpg, divorcio-maos-juntas.jpg, inquilina-chaves-casas.jpg, inquilina-quarto-cama.jpg (tem um homem)
+
+## 2026-12-02 (Como trabalhamos 09h00)
+miguel-cover.jpg no fecho; capa com fundo navy desenhado (a Action «Descarregar fotografias» ficou presa a instalar o ffmpeg); pedidas e não usadas: consulta-mulher-telefone-janela.jpg, consulta-mulher-telefone-portatil.jpg, consulta-mulher-fato-telemovel.jpg (podem ser usadas noutra peça se chegarem)
