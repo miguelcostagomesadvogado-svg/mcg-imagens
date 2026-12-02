@@ -9,7 +9,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 
 ## Fontes (confirmar antes de cada peça; prevalecem sobre este plano se mudarem)
 - Avenças: https://mcgadvogado.pt/avencas.html (8 pacotes; ids #essential, #essential-plus, #certified-translations, #premium, #premium-emigrantes, #super-premium, #super-premium-emigrantes, #tailor-made). Se o valor ou uma condição no site for diferente do que está aqui, usa o do site e corrige este ficheiro.
-- Consulta jurídica: projeto «Secretaria MCG», `claude/Fluxo da consulta jurídica.md` (1 dez. 2026) e https://mcgadvogado.pt/#honorarios.
+- Consulta jurídica: projeto «Secretaria MCG», `claude/Fluxo da consulta jurídica.md` (1 dez. 2026) e https://mcgadvogado.pt/#honorarios. Valor da consulta jurídica: **100 €** (confirmado pelo Dr. Miguel a 2 dez. 2026).
 - Áreas: páginas de área e de situação de mcgadvogado.pt.
 
 ## Regras desta série (somam-se às da tarefa diária)
