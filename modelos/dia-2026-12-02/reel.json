@@ -1,0 +1,13 @@
+{
+  "clips": [
+    {"ficheiro": "videos/2026-12-02-reel-1.mp4", "inicio": 0.5, "dur": 5.0, "x": 0.4},
+    {"ficheiro": "videos/2026-12-02-reel-3.mp4", "inicio": 4.0, "dur": 6.0, "x": 0.42},
+    {"ficheiro": "videos/2026-12-02-reel-2.mp4", "inicio": 6.5, "dur": 3.5, "x": 0.5}
+  ],
+  "gancho": "A idade da reforma chega aos 67 anos e há quem possa sair mais cedo",
+  "dourado": 3,
+  "selo": "O ADVOGADO COMENTA",
+  "musica": "musica/mixkit-51.mp3",
+  "musica_inicio": "auto",
+  "saida": "reels/auto/2026-12-02-1800-idade-reforma.mp4"
+}
