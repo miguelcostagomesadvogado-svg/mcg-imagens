@@ -3,8 +3,10 @@
 Uso (a partir da raiz do repositório):
   python3 modelos/reel-auto/por_musica.py VIDEO_SEM_SOM.mp4 SAIDA.mp4 [musica/faixa.mp3]
 Sem faixa indicada, escolhe a que não foi usada há mais tempo (musica/USADAS.md) e regista o uso.
-Escolhe sozinho o trecho com mais energia, faz fade de saída, normaliza o volume (-14 LUFS), AAC 48 kHz,
-e verifica o resultado (duração, som, erros). Serve para os Reels de bom dia, «Como trabalho» e automáticos.
+Salta a introdução parada (não escolhe o trecho mais forte), faz fade de saída, normaliza o volume (-16 LUFS), AAC 48 kHz,
+e verifica o resultado (duração, som, erros).
+REGRA DA MÚSICA (Dr. Miguel, 2 dez. 2026): só faixas que transmitam confiança, calma, ponderação, estabilidade, ritmo e alegria.
+Nunca guitarra elétrica, rock, hip-hop, trap, EDM ou faixas estridentes. Ver musica/LISTA.md e modelos/reel-auto/LEIA-ME.md. Serve para os Reels de bom dia, «Como trabalho» e automáticos.
 """
 import datetime, glob, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,7 +18,7 @@ USADAS = 'musica/USADAS.md'
 def escolher():
     faixas = sorted(glob.glob('musica/*.mp3'))
     if not faixas:
-        sys.exit('ERRO: não há faixas em musica/ (pôr «musica-mixkit <url> 8» num ficheiro fetch)')
+        sys.exit('ERRO: não há faixas em musica/ (ver a regra da música em modelos/reel-auto/LEIA-ME.md)')
     texto = open(USADAS, encoding='utf-8').read() if os.path.exists(USADAS) else ''
     ultima = {}
     for n, linha in enumerate(texto.splitlines()):
@@ -33,7 +35,7 @@ def main():
     ini = inicio_musica(faixa, dur)
     corre(['ffmpeg', '-y', '-v', 'error', '-i', video, '-ss', str(ini), '-i', faixa,
            '-filter_complex', f'[1:a]atrim=duration={dur},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
-           f'afade=t=out:st={max(dur-1.2, 0)}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]',
+           f'afade=t=out:st={max(dur-1.2, 0)}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]',
            '-map', '0:v:0', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-ar', '48000',
            '-t', str(dur), '-movflags', '+faststart', saida])
     info = json.loads(corre(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,codec_name:format=duration',

@@ -7,7 +7,8 @@ Desde 1 dez. 2026 o Dr. Miguel não põe música nem publica nenhum Reel: os Ree
 ## Regras
 - 12 a 18 s, 2 a 3 planos com cortes secos, ritmo rápido. Vídeo real de pessoas em ação, nunca diapositivos nem colagens de cartões.
 - Vídeo: só do Mixkit com **Mixkit Stock Video Free License** (confirmar na página do vídeo; nunca «Restricted»). Coerente com o tema e com o género do texto; privilegiar senhoras; sem marcas, matrículas ou bandeiras visíveis; temas penais sem associar etnia ao crime; temas tristes sem pessoas a rir. Nunca repetir vídeos (`videos/USADOS.md` e `grep` do id em `fetch/*.txt`).
-- Música: `musica/` (Mixkit Stock Music Free License, lista em `musica/LISTA.md`). Rodar faixas (registo em `musica/USADAS.md`); `musica_inicio: "auto"` escolhe o trecho com mais energia.
+- Música: `musica/` (Mixkit Stock Music Free License, lista em `musica/LISTA.md`). Rodar faixas (registo em `musica/USADAS.md`); `musica_inicio: "auto"` salta a introdução parada, sem ir buscar o trecho mais forte.
+- **Regra da música (Dr. Miguel, 2 dez. 2026):** achou as primeiras faixas «horríveis, estridentes e irritantes» e não quer «guitarradas». A música tem de transmitir **confiança, calma, ponderação, estabilidade, ritmo e alegria** (piano, cordas, fundo institucional positivo), num volume discreto. **Proibido:** guitarra elétrica, rock, metal, hip-hop, trap, EDM/house/techno e as etiquetas Energetic, Powerful, Propulsive, Restless, Tension. Nunca descarregar uma etiqueta inteira às cegas (`musica-mixkit` já não se usa).
 - Gancho: 60 a 72 caracteres, 3 linhas, neutro (sem perguntas sobre atributos pessoais, por causa das regras da Meta), evitar palavras com hífen, últimas palavras a dourado.
 - Estatuto da OA: sem convite ao contacto, sem promessas, sem «especialista».
 
@@ -15,7 +16,7 @@ Desde 1 dez. 2026 o Dr. Miguel não põe música nem publica nenhum Reel: os Ree
 1. Vídeos: `WebFetch https://mixkit.co/free-stock-video/<termo-em-inglês>/` dá títulos e ids; na página de cada vídeo confirmar a licença. No ficheiro fetch do dia, uma linha por plano:
    `AAAA-MM-DD-reel-1.mp4 https://assets.mixkit.co/videos/<id>/<id>-1080.mp4`
    A Action «Descarregar fotografias» guarda em `videos/` (corta a 15 s, sem som; se não houver 1080p usa 720p).
-2. Música (só se `musica/` tiver menos de 6 faixas): linha `musica-mixkit https://mixkit.co/free-stock-music/tag/energetic/ 8`.
+2. Música nova (só se `musica/` tiver menos de 6 faixas): escolher faixa a faixa dentro da regra acima (género e ambiente de cada uma nas páginas `https://mixkit.co/free-stock-music/tag/piano/`, `/tag/uplifting/`, `/tag/corporate/`, `/tag/calm/`) e pôr uma linha por faixa: `mixkit-<id>.mp3 https://assets.mixkit.co/music/<id>/<id>.mp3`. Acrescentar a faixa a `musica/LISTA.md` com título, género e ambiente.
 3. Ver os planos (fotogramas com ffmpeg + Read) e escrever `peca.json` (ver docstring de `gen.py`; `x` = ponto de corte horizontal nos planos deitados).
 4. `python3 modelos/reel-auto/gen.py peca.json` → `reels/auto/AAAA-MM-DD-1800-<slug>.mp4` e a folha de fotogramas `….mp4.jpg`. Só serve se disser «verificação: OK»; ver a folha (Read) antes de agendar.
 5. Agenda (`agenda/README.md`, tipo `reel`): `"video"`, `"capa_ms": 1500`, legenda, `"comentario"`, `"aprovado": true`.

@@ -1,0 +1,11 @@
+# Faixas dos Reels (regra do Dr. Miguel, 2 dez. 2026: confiança, calma, ponderação, estabilidade, ritmo e alegria; nunca guitarra elétrica, rock, hip-hop ou EDM)
+- mixkit-834.mp3 · «It's Love» (Michael Ramir C.) · Corporate Music · institucional, inspirador e descontraído · https://assets.mixkit.co/music/834/834.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-32.mp3 · «Driving Ambition» (Ahjay Stelino) · Film Score · piano, positivo e motivador · https://assets.mixkit.co/music/32/32.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-31.mp3 · «Dreaming Big» (Ahjay Stelino) · Film Score · piano, inspirador e positivo · https://assets.mixkit.co/music/31/31.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-34.mp3 · «Raising Me Higher» (Ahjay Stelino) · Corporate Music · institucional, positivo e motivador · https://assets.mixkit.co/music/34/34.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-684.mp3 · «Classical vibes 4» (Grigoriy Nuzhny) · Film Score · piano clássico, alegre e inspirador · https://assets.mixkit.co/music/684/684.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-440.mp3 · «Infinity» (Arulo) · Corporate Music · institucional, calmo, com piano · https://assets.mixkit.co/music/440/440.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-480.mp3 · «Curiosity» (Diego Nava) · Chillout · descontraído e positivo, melódico · https://assets.mixkit.co/music/480/480.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-493.mp3 · «Beautiful Dream» (Diego Nava) · Jazz · jazz suave com piano · https://assets.mixkit.co/music/493/493.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-815.mp3 · «My Little Prince» (Michael Ramir C.) · Corporate Music · institucional e calmo · https://assets.mixkit.co/music/815/815.mp3 · Mixkit Stock Music Free License · 2026-12-02
+- mixkit-85.mp3 · «Break Away» (Ahjay Stelino) · Corporate Music · institucional e confiante · https://assets.mixkit.co/music/85/85.mp3 · Mixkit Stock Music Free License · 2026-12-02
