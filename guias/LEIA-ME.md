@@ -12,7 +12,7 @@ Quem comenta a palavra-chave de um guia numa publicação da MCG (Instagram ou F
 - **Só fica ativo depois de o Dr. Miguel aprovar o guia** e de o PDF estar publicado em `mcgadvogado.pt/guias/` (repositório mcg-advogado-site). Só então `"ativo": true`.
 
 ## Nas publicações
-- Reel: campo `"guia": "PALAVRA"` na peça (em vez de `"pergunta"`): o fecho passa a «Escreva «PALAVRA» nos comentários / e receba o guia por mensagem». O gerador recusa guias que não estejam ativos.
+- Reel: campo `"guia": "PALAVRA"` na peça (em vez de `"pergunta"`): o fecho passa a «Escreva «PALAVRA» e receba o guia / Escreva nos comentários». O gerador recusa guias que não estejam ativos.
 - Legenda e primeiro comentário das peças desse tema: «Comente PALAVRA e envio-lhe o guia.» (é oferta de informação pedida pela pessoa; nunca convite ao contacto).
 
 ## Guias

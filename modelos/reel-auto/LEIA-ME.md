@@ -8,7 +8,7 @@ Desde 1 dez. 2026 o Dr. Miguel não põe música nem publica nenhum Reel: os Ree
 - **Botão «Seguir @mcg.advogado» com a fotografia de perfil dentro do vídeo**, do princípio ao fim.
 - **Apelo final aos comentários**: nos últimos 3 s sai o gancho e entra o cartão «COMENTE» com uma pergunta curta e fácil de responder (até ~60 caracteres, ligada ao tema; pode ser a do primeiro comentário) e a pílula «Responda nos comentários».
 - Os geradores já os põem sozinhos (`reels/kit/marca.py`): `gen.py` exige o campo `"pergunta"` na peça; `reels/kit/render.sh` (bom dia) exige a pergunta no 8.º argumento; `modelos/reels-pesquisa/gen.py` («Como trabalho») usa o campo `"pergunta"` da entrada (uma linha, até ~48 caracteres). Um Reel feito por outro caminho (ex.: MCG Semanal) tem de usar `marca.seguir()` e `marca.comentarios()`.
-- **Temas com guia ativo** (`guias/guias.json`; hoje acidentes de trabalho → ACIDENTE): na peça usar `"guia": "ACIDENTE"` em vez de `"pergunta"`; o fecho passa a «Escreva «ACIDENTE» nos comentários / e receba o guia por mensagem» (ver `guias/LEIA-ME.md`).
+- **Temas com guia ativo** (`guias/guias.json`; hoje acidentes de trabalho → ACIDENTE): na peça usar `"guia": "ACIDENTE"` em vez de `"pergunta"`; o fecho passa a «Escreva «ACIDENTE» e receba o guia / Escreva nos comentários» (ver `guias/LEIA-ME.md`).
 - Na folha de fotogramas, confirmar sempre que o botão e o cartão final lá estão antes de agendar. O apelo é a comentar ou a seguir, nunca a contactar (Estatuto da OA).
 
 ## Regras
