@@ -307,8 +307,9 @@ def _ja_tratado(nome):
 
 # ---------- guias por palavra-chave (decisão do Dr. Miguel de 1 e 2 dez. 2026) ----------
 # Quem comenta a palavra-chave de um guia ATIVO (guias/guias.json) recebe-o sozinho:
-# 1.º por mensagem privada (Direct/Messenger; exige pages_messaging e instagram_manage_messages no token);
-# 2.º se a Meta recusar a mensagem privada, por resposta pública ao comentário com o endereço do guia.
+# só por mensagem privada (Direct/Messenger; exige pages_messaging e instagram_manage_messages no token), com uma
+# resposta pública a avisar que seguiu. Se a Meta recusar o Direct, NÃO se responde em público (regra do Dr. Miguel):
+# o comentário fica em comentarios/pendentes/ para se ver.
 # Fica registado em comentarios/guias-enviados/. Só guias com "ativo": true (aprovados pelo Dr. Miguel).
 GUIAS = _base("guias")
 
@@ -360,17 +361,17 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
             break
         except ErroMeta as e:
             reg["privado_erro"] = str(e)[:300]
-    if reg.get("privado") == "enviado":
-        publico = "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem."
-    else:
-        publico = f"Aqui tem o guia «{titulo}»: {link}"
+    # Regra do Dr. Miguel (2 dez. 2026): o guia só segue por Direct. Nunca responder em público com o endereço.
+    publico = "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem."
     try:
+        if reg.get("privado") != "enviado":
+            raise ErroMeta("mensagem privada não enviada; sem resposta pública")
         ponto = f"{item[0]}/replies" if rede == "instagram" else f"{item[0]}/comments"
         reg["resposta_id"] = pedido("POST", ponto, {"message": publico}).get("id")
         reg["resposta"] = publico
     except ErroMeta as e:
         reg["resposta_erro"] = str(e)[:300]
-    pasta = "guias-enviados" if (reg.get("privado") or reg.get("resposta_id")) else "pendentes"
+    pasta = "guias-enviados" if reg.get("privado") else "pendentes"
     if pasta == "pendentes":  # nada saiu: fica à vista para resposta à mão
         reg.update({"resposta": "", "aprovado": False})
     os.makedirs(os.path.join(COMENT, pasta), exist_ok=True)

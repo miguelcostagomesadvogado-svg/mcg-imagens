@@ -5,10 +5,8 @@ Quem comenta a palavra-chave de um guia numa publicação da MCG (Instagram ou F
 ## Como funciona
 - `guias.json`: um registo por guia (`palavra`, `aceita`, `titulo`, `ficheiro`, `link`, `ativo`).
 - O publicador (`publicar/publicar.py`, `guia_pedido` e `enviar_guia`) lê os comentários de 10 em 10 minutos. Num comentário curto (até 6 palavras) com a palavra-chave de um guia **ativo**:
-  1. tenta enviar o guia por **mensagem privada** (Direct/Messenger) e responde em público «Enviei-lhe o guia por mensagem privada…»;
-  2. se a Meta recusar a mensagem privada, responde em público ao comentário com o endereço do guia.
-  Regista tudo em `comentarios/guias-enviados/`.
-- **Mensagem privada:** a chave da Meta precisa de `pages_messaging` e `instagram_manage_messages`. A 2 dez. 2026 NÃO as tinha (Action «Ver permissões da Meta»). Até lá, funciona a resposta pública com o endereço.
+  envia o guia por **mensagem privada** (Direct/Messenger) e responde em público «Enviei-lhe o guia por mensagem privada…». Regista em `comentarios/guias-enviados/`.
+- **REGRA DO DR. MIGUEL (2 dez. 2026): o guia só segue por Direct, como fazem as outras contas. Nunca por resposta pública com o endereço, e nada de soluções de recurso.** Enquanto a chave da Meta não tiver `pages_messaging` e `instagram_manage_messages` (a 2 dez. 2026 não tinha), **nenhum guia fica ativo**, o PDF não se publica no site e as publicações e os Reels não falam em guias nem em palavras-chave: usam a pergunta habitual. Só se liga tudo depois de um envio por Direct testado.
 - **Só fica ativo depois de o Dr. Miguel aprovar o guia** e de o PDF estar publicado em `mcgadvogado.pt/guias/` (repositório mcg-advogado-site). Só então `"ativo": true`.
 
 ## Nas publicações
@@ -18,6 +16,6 @@ Quem comenta a palavra-chave de um guia numa publicação da MCG (Instagram ou F
 ## Guias
 | Palavra | Guia | Estado |
 |---|---|---|
-| ACIDENTE | Acidente de trabalho: o que a lei lhe garante (`acidente-de-trabalho.pdf`, fonte em `fonte/`) | **ATIVO** desde 2 dez. 2026 (aprovado pelo Dr. Miguel; PDF em https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf) |
+| ACIDENTE | Acidente de trabalho: o que a lei lhe garante (`acidente-de-trabalho.pdf`, fonte em `fonte/`) | aprovado pelo Dr. Miguel a 2 dez. 2026; **DESLIGADO** até o envio por Direct estar pronto e testado |
 
 Regras dos guias: 2 páginas A4, visual MCG (navy, creme, dourado), linguagem simples, artigos confirmados no texto da lei (na dúvida, não citar), sem convite ao contacto, sem promessas, sem «especialista», sem morada; contactos só como identificação; nota «Informação geral. Não dispensa a análise do caso concreto por um advogado.»
