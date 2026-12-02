@@ -6,7 +6,7 @@ peca.json (exemplo em exemplo.json):
   "clips": [{"ficheiro": "videos/x.mp4", "inicio": 0.5, "dur": 5.5, "x": 0.5}, ...],   # 2 a 3 planos, cortes secos
   "gancho": "Texto do gancho, 60 a 72 caracteres", "dourado": 2,
   "selo": "O ADVOGADO COMENTA",
-  "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" escolhe o trecho com mais energia
+  "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
   "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4"
 }
 "x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
@@ -30,17 +30,20 @@ def corre(cmd):
 
 
 def inicio_musica(ficheiro, total):
-    """Escolhe o trecho com mais energia (volume médio mais alto) nos primeiros 90 s, para não começar num silêncio ou numa introdução fraca."""
+    """Escolhe o primeiro trecho em que a música já está instalada (energia igual à mediana da faixa), nos primeiros 90 s.
+    Não vai buscar o trecho mais forte (regra do Dr. Miguel de 2 dez. 2026: música calma e confiante, nunca estridente);
+    só salta silêncios e introduções paradas."""
     import numpy as np
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-t', '90', '-i', ficheiro, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'],
                          capture_output=True).stdout
     a = np.frombuffer(raw, dtype=np.int16).astype(np.float32)
     if len(a) < 8000 * (total + 1):
         return 0.0
-    seg = (a.reshape(-1, 4000)[:len(a) // 4000] ** 2).mean(axis=1)  # energia por meio segundo
+    seg = (a[:len(a) // 4000 * 4000].reshape(-1, 4000) ** 2).mean(axis=1)  # energia por meio segundo
     janela = int(total * 2)
     somas = np.convolve(seg, np.ones(janela), 'valid')
-    return float(np.argmax(somas)) / 2
+    bons = np.nonzero(somas >= np.median(somas))[0]
+    return float(bons[0]) / 2 if len(bons) else 0.0
 
 
 def gancho(p, ov):
@@ -89,7 +92,7 @@ def main(spec):
     fc.append("[v2][ar]overlay=x=522:y='1328+8*abs(sin(t*5))':shortest=1[v3]")
     fc.append('[v3][som]overlay=0:0:shortest=1,format=yuv420p[v]')
     fc.append(f'[{n+4}:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
-              f'afade=t=out:st={total-1.2}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]')
+              f'afade=t=out:st={total-1.2}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]')
     cmd += ['-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[a]', '-t', str(total),
             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-g', '60', '-keyint_min', '60', '-sc_threshold', '0', '-pix_fmt', 'yuv420p',
             '-c:a', 'aac', '-b:a', '160k', '-ac', '2', '-ar', '48000', '-movflags', '+faststart', out]
