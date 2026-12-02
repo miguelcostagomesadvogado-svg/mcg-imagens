@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-02 13:02 (Lisboa)
-Publicadas nesta execução: 2026-12-02-1300-carrossel-limitacoes-acidente.json
+Última execução: 2026-12-02 18:02 (Lisboa)
+Publicadas nesta execução: 2026-12-02-1800-reel-comenta-idade-reforma.json
