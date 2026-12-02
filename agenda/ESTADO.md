@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-02 18:02 (Lisboa)
-Publicadas nesta execução: 2026-12-02-1800-reel-comenta-idade-reforma.json
+Última execução: 2026-12-02 20:01 (Lisboa)
+Publicadas nesta execução: 2026-12-02-2000-carrossel-ines-casa-vendida.json
