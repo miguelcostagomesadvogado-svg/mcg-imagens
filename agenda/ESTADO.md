@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-01 22:00 (Lisboa)
-Publicadas nesta execução: 2026-12-01-2200-story-divulgacao-b.json
+Última execução: 2026-12-02 09:02 (Lisboa)
+Publicadas nesta execução: 2026-12-02-0900-como-trabalhamos-consulta-passo-a-passo.json
