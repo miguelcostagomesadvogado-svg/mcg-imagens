@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Série de Reels "Como trabalho": pesquisa no telemóvel -> resultado MCG -> passo a passo
-depois do contacto -> fecho. 1080x1920, 30 fps, 17 s, sem som (a música junta-se no Instagram).
+depois do contacto -> fecho. 1080x1920, 30 fps, 23 s, sem som (a música entra com modelos/reel-auto/por_musica.py).
+Leva SEMPRE o botão «Seguir @mcg.advogado» em todas as cenas e, no fim, o apelo aos comentários: campo "pergunta" da entrada
+(uma linha, até ~48 caracteres; sem ele usa «E você, já passou por isto?»). Ver reels/kit/marca.py.
 Uso: python3 gen.py config.json saida.mp4   (config: ver series.json)"""
 import sys, json, math, subprocess, os
 import numpy as np
@@ -11,6 +13,8 @@ NAVY = (15, 31, 61); NAVY2 = (22, 44, 84); GOLD = (227, 193, 103); CREAM = (246,
 INTER = '/usr/share/fonts/opentype/inter/'
 def F(w, s): return ImageFont.truetype(INTER + {'r': 'Inter-Regular.otf', 's': 'Inter-SemiBold.otf', 'b': 'Inter-Bold.otf', 'd': 'InterDisplay-Bold.otf'}[w], s)
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+sys.path.insert(0, os.path.join(REPO, 'reels', 'kit'))
+import marca  # botão «Seguir» e apelo final aos comentários: obrigatórios em todos os Reels (Dr. Miguel, 1 e 2 dez. 2026)
 
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
 def seg(t, a, b): return ease((t - a) / (b - a))
@@ -67,6 +71,13 @@ def miguel_navy():
 class Reel:
     def __init__(s, cfg):
         s.c = cfg
+        tmp = Image.new('RGBA', (W, 80), (0, 0, 0, 0)); lg = marca.botao_seguir(tmp, 0, 0); s.seguir = tmp.crop((0, 0, round(lg) + 1, 73))
+        s.pergunta = ' '.join(str(cfg.get('pergunta') or 'E você, já passou por isto?').split())
+        dd = ImageDraw.Draw(tmp)
+        for tam in (42, 40, 38, 36, 34):
+            s.fperg = F('b', tam)
+            if dd.textlength(s.pergunta, font=s.fperg) <= 960: break
+        else: sys.exit('ERRO: a "pergunta" final é comprida demais (até ~48 caracteres, numa só linha): ' + s.pergunta)
         s.photo = cover(os.path.join(REPO, cfg['foto']), cfg.get('foco_y', 0.3), 1.12)
         s.shade = vgrad(H, (0, 0, 0), NAVY, 0.12, 0.9, 2.2)
         s.by = cfg.get('barra_y', 880)
@@ -107,6 +118,8 @@ class Reel:
         a = int(255 * seg(t, 0, .4))
         rr(d, ((W - tw) / 2 - 26, 150, (W + tw) / 2 + 26, 210), 30, fill=NAVY + (int(a * .9),), outline=GOLD + (a,), width=2)
         d.text(((W - tw) / 2, 162), lab, font=f, fill=GOLD + (a,))
+        sg = s.seguir.copy(); sg.putalpha(sg.getchannel('A').point(lambda v: int(v * a / 255)))
+        im.alpha_composite(sg, ((W - sg.width) // 2, 232 if s.by >= 400 else 1330)); d = ImageDraw.Draw(im)
         # barra de pesquisa (genérica, sem marcas)
         k = seg(t, .15, .6); y0 = s.by + (1 - k) * 80
         rr(d, (60, y0, W - 60, y0 + 130), 65, fill=(255, 255, 255, int(255 * k)))
@@ -153,6 +166,8 @@ class Reel:
         d.text((80, 160), k0, font=F('b', 34), fill=GOLD + (int(255 * a),))
         d.text((80, 210), l1, font=F('d', 80), fill=CREAM + (int(255 * a),))
         d.text((80, 298), l2, font=F('d', 80), fill=CREAM + (int(255 * a),))
+        sg = s.seguir.copy(); sg.putalpha(sg.getchannel('A').point(lambda v: int(v * a)))
+        im.alpha_composite(sg, (W - 40 - sg.width, 142)); d = ImageDraw.Draw(im)
         y0, gap, step = 440, 150, 1.1
         starts = [.3, .3] + [.3 + (i - 1) * step for i in range(2, 6)]
         cur = max(i for i in range(6) if t >= starts[i]) if t >= .3 else 0
@@ -174,7 +189,14 @@ class Reel:
         if t > 5.0:  # lema e pílula
             a2 = seg(t, 5.0, 5.4)
             d.text((W / 2, 1350), 'O Advogado é o escudo e a espada do seu Cliente.', font=F('s', 36), fill=GOLD + (int(255 * a2),), anchor='mm')
-            if t > 5.2: pill(d, W / 2, 1400, 'Saiba mais na legenda', F('s', 38))
+            if t > 5.2:  # apelo final aos comentários (substitui «Saiba mais na legenda»)
+                a3 = int(255 * seg(t, 5.2, 5.5))
+                d.text((W / 2, 1422), s.pergunta, font=s.fperg, fill=(255, 255, 255, a3), anchor='mm')
+                fp = F('b', 36); txt = 'Responda nos comentários'; lp = d.textlength(txt, font=fp); x0 = (W - lp - 126) / 2; py = 1462
+                rr(d, (x0, py, x0 + lp + 126, py + 72), 36, fill=GOLD + (a3,))
+                d.text((x0 + 36, py + 36), txt, font=fp, fill=NAVY + (a3,), anchor='lm')
+                ax = x0 + lp + 80; d.line((ax, py + 18, ax, py + 48), fill=NAVY + (a3,), width=7)
+                d.polygon([(ax - 15, py + 40), (ax + 15, py + 40), (ax, py + 58)], fill=NAVY + (a3,))
         return im.convert('RGB')
 
     # ---------- cena 1b: a primeira resposta (WhatsApp e Direct), mensagem completa da marca ----------
@@ -204,10 +226,12 @@ class Reel:
             d.rectangle((0, 0, W, 230), fill=(255, 255, 255)); d.line((0, 230, W, 230), fill=(219, 219, 219), width=2)
             im.alpha_composite(s.avatar.resize((96, 96), Image.LANCZOS), (50, 108))
             d.text((170, 112), 'mcg.advogado', font=F('b', 40), fill=(0, 0, 0)); d.text((170, 162), 'MCG Advogado', font=F('r', 28), fill=(115, 115, 115))
+            marca.botao_seguir(im, W - 216, 120, 'so_botao_ig'); d = ImageDraw.Draw(im)
         else:
             d.rectangle((0, 0, W, 230), fill=NAVY)
             im.alpha_composite(s.avatar.resize((96, 96), Image.LANCZOS), (50, 108))
             d.text((170, 112), 'MCG Advogado', font=F('b', 40), fill=(255, 255, 255)); d.text((170, 162), 'Advogado · C.P. 11209P', font=F('r', 28), fill=CREAM)
+            marca.botao_seguir(im, W - 216, 120, 'so_botao'); d = ImageDraw.Draw(im)
         f = F('b', 30); lab = 'A PRIMEIRA RESPOSTA · ' + ('NO DIRECT DO INSTAGRAM' if ig else 'NO WHATSAPP'); tw = d.textlength(lab, font=f)
         rr(d, ((W - tw) / 2 - 26, 252, (W + tw) / 2 + 26, 308), 28, fill=NAVY, outline=GOLD, width=2)
         d.text(((W - tw) / 2, 262), lab, font=f, fill=GOLD)

@@ -38,7 +38,8 @@
   "documentos": "Acordo ou sentença e despesas dos filhos",
   "foto": "fotos/reelpesq-alimentos-mae-sala.jpg",
   "foco_y": 0.25,
-  "mensagem": "Olá. A pensão de alimentos dos meus filhos já não chega para as despesas."
+  "mensagem": "Olá. A pensão de alimentos dos meus filhos já não chega para as despesas.",
+  "pergunta": "Sabia que a pensão de alimentos pode mudar?"
  },
  {
   "slug": "acidente-trabalho",
@@ -70,6 +71,7 @@
   "foto": "fotos/reelpesq-penal-mulher-noite.jpg",
   "foco_y": 0.0,
   "barra_y": 250,
-  "mensagem": "Boa noite. Fui constituída arguida e estou preocupada."
+  "mensagem": "Boa noite. Fui constituída arguida e estou preocupada.",
+  "pergunta": "Sabia o que é ser constituída arguida?"
  }
 ]

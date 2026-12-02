@@ -6,11 +6,14 @@ peca.json (exemplo em exemplo.json):
   "clips": [{"ficheiro": "videos/x.mp4", "inicio": 0.5, "dur": 5.5, "x": 0.5}, ...],   # 2 a 3 planos, cortes secos
   "gancho": "Texto do gancho, 60 a 72 caracteres", "dourado": 2,
   "selo": "O ADVOGADO COMENTA",
+  "pergunta": "Com que idade gostava de se reformar?",   # OBRIGATÓRIO: pergunta do apelo final aos comentários (até ~60 caracteres)
   "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
   "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4"
 }
 "x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
 Duração total entre 12 e 18 s (regra do Dr. Miguel: no máximo 18 s).
+O gerador põe SEMPRE (regra do Dr. Miguel): o botão «Seguir @mcg.advogado» com a fotografia de perfil, do princípio ao fim,
+e, nos últimos 3 s, o cartão «COMENTE» com a pergunta e «Responda nos comentários» (reels/kit/marca.py).
 Corre a partir da raiz do repositório. No fim verifica o vídeo e gera uma folha de fotogramas (saida + .jpg).
 """
 import json, os, subprocess, sys
@@ -19,7 +22,9 @@ from PIL import Image
 AQUI = os.path.dirname(os.path.abspath(__file__))
 KIT = os.path.join(AQUI, '..', '..', 'reels', 'kit')
 sys.path.insert(0, AQUI)
+sys.path.insert(0, KIT)
 from hook import desenhar
+import marca
 
 
 def corre(cmd):
@@ -63,8 +68,14 @@ def main(spec):
     if not 2 <= len(p['clips']) <= 4:
         sys.exit('ERRO: use 2 a 4 planos')
     out = p['saida']; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
+    if not str(p.get('pergunta', '')).strip():
+        sys.exit('ERRO: falta o campo "pergunta" (apelo final aos comentários, obrigatório em todos os Reels): '
+                 'uma pergunta curta e fácil de responder, ligada ao tema, até ~60 caracteres. Pode ser a do primeiro comentário.')
     ov = '/tmp/reel_auto_gancho.png'
     gancho(p, ov)
+    seg_png = marca.seguir('/tmp/reel_auto_seguir.png')
+    fecho_png = marca.comentarios(p['pergunta'], '/tmp/reel_auto_fecho.png')
+    sai = total - 3.3  # o gancho sai e entra o apelo aos comentários
     if p.get('musica_inicio', 'auto') == 'auto':
         p['musica_inicio'] = inicio_musica(p['musica'], total)
         print('música a partir de', p['musica_inicio'], 's')
@@ -76,6 +87,8 @@ def main(spec):
             '-loop', '1', '-i', os.path.join(KIT, 'cta2.png'),
             '-loop', '1', '-i', os.path.join(KIT, 'arrow2.png'),
             '-loop', '1', '-i', os.path.join(AQUI, 'som_auto.png'),
+            '-loop', '1', '-i', seg_png,
+            '-loop', '1', '-i', fecho_png,
             '-ss', str(p.get('musica_inicio', 0)), '-i', p['musica']]
     fc = []
     for i, c in enumerate(p['clips']):
@@ -84,14 +97,19 @@ def main(spec):
                   f"crop=1080:1920:(iw-1080)*{x}:(ih-1920)/2,setsar=1,fps=30,format=yuv420p,"
                   f"trim=duration={c['dur']},setpts=PTS-STARTPTS[c{i}]")
     fc.append(''.join(f'[c{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[b]')
-    fc.append(f'[{n+1}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1[cta]')
-    fc.append(f'[{n+2}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1[ar]')
+    fc.append(f'[{n}:v]format=rgba,fade=out:st={sai}:d=0.3:alpha=1[gan]')
+    fc.append(f'[{n+1}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1,fade=out:st={sai}:d=0.3:alpha=1[cta]')
+    fc.append(f'[{n+2}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1,fade=out:st={sai}:d=0.3:alpha=1[ar]')
     fc.append(f'[{n+3}:v]format=rgba,fade=in:st=0.2:d=0.3:alpha=1[som]')
-    fc.append(f'[b][{n}:v]overlay=0:0:shortest=1[v1]')
+    fc.append(f'[{n+4}:v]format=rgba,fade=in:st=0.2:d=0.3:alpha=1[seg]')
+    fc.append(f'[{n+5}:v]format=rgba,fade=in:st={sai+0.3}:d=0.3:alpha=1[fecho]')
+    fc.append('[b][gan]overlay=0:0:shortest=1[v1]')
     fc.append('[v1][cta]overlay=0:0:shortest=1[v2]')
     fc.append("[v2][ar]overlay=x=522:y='1328+8*abs(sin(t*5))':shortest=1[v3]")
-    fc.append('[v3][som]overlay=0:0:shortest=1,format=yuv420p[v]')
-    fc.append(f'[{n+4}:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
+    fc.append('[v3][som]overlay=0:0:shortest=1[v4]')
+    fc.append('[v4][seg]overlay=0:0:shortest=1[v5]')
+    fc.append('[v5][fecho]overlay=0:0:shortest=1,format=yuv420p[v]')
+    fc.append(f'[{n+6}:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
               f'afade=t=out:st={total-1.2}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]')
     cmd += ['-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[a]', '-t', str(total),
             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-g', '60', '-keyint_min', '60', '-sc_threshold', '0', '-pix_fmt', 'yuv420p',
@@ -115,7 +133,7 @@ def verificar(out, total):
     print(f"verificação: {'OK' if ok else 'FALHOU'} | {v['width']}x{v['height']} {v['codec_name']} | áudio {a[0]['codec_name'] if a else 'NENHUM'} "
           f"| {dur:.2f} s | {int(info['format']['size'])//1024} KB | volume médio {media[0] if media else '?'} | erros: {erros or 'nenhum'}")
     # folha de fotogramas para ver (Read): início, cada corte e fim
-    tempos = [0.3, 2.0, 3.0, total * 0.45, total * 0.7, total - 0.3]
+    tempos = [0.3, 3.0, total * 0.45, total * 0.7, total - 2.4, total - 0.3]
     fotos = []
     for i, t in enumerate(tempos):
         f = f'/tmp/reel_auto_f{i}.jpg'

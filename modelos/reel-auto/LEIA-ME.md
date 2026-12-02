@@ -4,6 +4,12 @@ Substitui a imagem única das 18h00 («O Advogado comenta»; ao sábado «Portug
 Sai sozinho pela Action «Publicar nas redes» (tipo `reel`), no Instagram e no Facebook, com música livre de direitos já no vídeo.
 Desde 1 dez. 2026 o Dr. Miguel não põe música nem publica nenhum Reel: os Reels de bom dia (08h30; de noite 21h45) e da série «Como trabalho» (19h30, dias ímpares) também levam música posta pelo Claude com `modelos/reel-auto/por_musica.py` e saem sozinhos pela agenda (tipo `reel`).
 
+## Obrigatório em TODOS os Reels (Dr. Miguel, 1 e 2 dez. 2026; faltou nos primeiros e ele reclamou)
+- **Botão «Seguir @mcg.advogado» com a fotografia de perfil dentro do vídeo**, do princípio ao fim.
+- **Apelo final aos comentários**: nos últimos 3 s sai o gancho e entra o cartão «COMENTE» com uma pergunta curta e fácil de responder (até ~60 caracteres, ligada ao tema; pode ser a do primeiro comentário) e a pílula «Responda nos comentários».
+- Os geradores já os põem sozinhos (`reels/kit/marca.py`): `gen.py` exige o campo `"pergunta"` na peça; `reels/kit/render.sh` (bom dia) exige a pergunta no 8.º argumento; `modelos/reels-pesquisa/gen.py` («Como trabalho») usa o campo `"pergunta"` da entrada (uma linha, até ~48 caracteres). Um Reel feito por outro caminho (ex.: MCG Semanal) tem de usar `marca.seguir()` e `marca.comentarios()`.
+- Na folha de fotogramas, confirmar sempre que o botão e o cartão final lá estão antes de agendar. O apelo é a comentar ou a seguir, nunca a contactar (Estatuto da OA).
+
 ## Regras
 - 12 a 18 s, 2 a 3 planos com cortes secos, ritmo rápido. Vídeo real de pessoas em ação, nunca diapositivos nem colagens de cartões.
 - Vídeo: só do Mixkit com **Mixkit Stock Video Free License** (confirmar na página do vídeo; nunca «Restricted»). Coerente com o tema e com o género do texto; privilegiar senhoras; sem marcas, matrículas ou bandeiras visíveis; temas penais sem associar etnia ao crime; temas tristes sem pessoas a rir. Nunca repetir vídeos (`videos/USADOS.md` e `grep` do id em `fetch/*.txt`).
