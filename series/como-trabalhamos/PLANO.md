@@ -25,6 +25,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
    - peças de avenças: «Informação geral. As condições completas constam do contrato e de mcgadvogado.pt/avencas.html»
    - restantes: «Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado.»
 10. Hashtags: exatamente 5 — #Portugal #DefendaOsSeusDireitos + as 3 indicadas. Primeiro comentário: o indicado (máx. 1 emoji); se já tiver sido usado noutra peça, escreve outro.
+11. **Heranças fora dos pacotes (decisão do Dr. Miguel, 3 dez. 2026):** nenhum pacote inclui heranças. No Super Premium Emigrantes nunca escrever «heranças simples», «habilitação de herdeiros», «partilha por acordo» nem «inventário». Esta regra prevalece sobre o site enquanto a página das avenças não for corrigida: não repor a frase a partir do site.
 
 ## Visual
 - Fundo navy (#0F1F3D → #172D5E), dourado #e3c167, nunca preto. Selo fixo no topo esquerdo: «COMO TRABALHAMOS» (dourado, Archivo Black), e por baixo a etiqueta da linha: «CONSULTA JURÍDICA», «AVENÇAS · n/8», «ÁREAS DE PRÁTICA» ou «O ESCRITÓRIO».
@@ -205,11 +206,11 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 ### 25. [ ] sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes
 - S1 (foto: senhora elegante num apartamento no estrangeiro, com vista urbana não identificável): «**Personal Lawyer Super Premium Emigrantes.** Representação em Portugal, com ações incluídas.»
 - S2: Inclui tudo o que o Super Premium inclui: até 4 horas por mês, 8 revisões de contratos, 4 ações por ano para o agregado.
-- S3: As 4 ações abrangem também heranças simples: habilitação de herdeiros e partilha por acordo. O inventário judicial fica de fora, com redução de 40 %.
+- S3: As 4 ações, uma por trimestre, são em família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º mês. (Sem heranças: ver regra 11.)
 - S4: Representação fiscal (sem a declaração de IRS) e representação global em Portugal. Deslocações em sua representação incluídas.
 - S5: Oposição à renovação também por e-mail, com recibo de leitura. 5.000 € por ano.
 - S6 (fecho): site + contactos.
-- Hashtags: #emigrantes #portuguesesnoestrangeiro #herança · Comentário: «Tem casa ou terreno em Portugal enquanto vive fora? Sim ou não?»
+- Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Tem casa ou terreno em Portugal enquanto vive fora? Sim ou não?»
 
 ### 26. [ ] dom 27 dez · CARROSSEL · ÁREAS — Defesa criminal
 - S1 (foto: senhora sentada, em silêncio, ambiente noturno; nunca associar etnia ao crime): «Defesa criminal. **Como trabalhamos.**»

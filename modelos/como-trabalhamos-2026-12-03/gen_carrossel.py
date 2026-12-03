@@ -112,7 +112,7 @@ S.append(pacote(6, 'av8-miguel-super-premium.jpg', 'center 12%', 'Personal Lawye
 S.append(('AVENÇAS · 7/8', f'''<div style="position:absolute;top:160px;left:50%;transform:translateX(-50%);width:648px;height:696px;background-image:url(file://{F}av8-miguel-super-premium-emigrantes-quadro.jpg);background-size:cover;background-position:center;outline:1px solid #e3c167;outline-offset:10px;box-shadow:0 18px 40px rgba(6,14,32,.55)"></div>
 <div class="bottom"><h2 style="font-size:40px;white-space:nowrap">Personal Lawyer Super Premium Emigrantes</h2>
 <div class="tag" style="font-size:30px;margin-top:8px">Representação em Portugal, com ações incluídas.</div>
-<ul style="margin-top:18px"><li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px">O que o Super Premium inclui, e <b>heranças simples</b> nas ações.</li>
+<ul style="margin-top:18px"><li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px">O que o Super Premium inclui, <b>para quem vive fora.</b></li>
 <li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px"><b>Representação fiscal</b> (sem IRS) e representação global.</li></ul>
 <div class="val" style="margin-top:16px"><span class="v" style="font-size:52px">5.000&nbsp;€<small>por ano</small></span></div></div>'''))
 S.append(pacote(8, 'av8-miguel-tailor-made.jpg', 'center 30%', 'Tailor-Made', 'Quando nenhum dos pacotes serve, uma proposta à medida.', [
