@@ -1,0 +1,6 @@
+avenca-pt-mulher-telefone-rua.jpg https://images.unsplash.com/photo-1755702864486-2d881a716a5b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-pt-mulher-azulejos.jpg https://images.unsplash.com/photo-1602350421224-cdf1772a9966?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-pt-mulher-eletricos.jpg https://images.unsplash.com/photo-1562250883-5b8fa0be26ab?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-paris-homem-torre.jpg https://images.unsplash.com/photo-1533053243120-fddba7ffdfc2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-paris-homem-frente-torre.jpg https://images.unsplash.com/photo-1702221294124-b0edba453106?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-paris-homem-parede.jpg https://images.unsplash.com/photo-1788999459297-3ee217645618?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
