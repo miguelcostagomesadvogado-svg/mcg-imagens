@@ -25,7 +25,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
    - peças de avenças: «Informação geral. As condições completas constam do contrato e de mcgadvogado.pt/avencas.html»
    - restantes: «Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado.»
 10. Hashtags: exatamente 5 — #Portugal #DefendaOsSeusDireitos + as 3 indicadas. Primeiro comentário: o indicado (máx. 1 emoji); se já tiver sido usado noutra peça, escreve outro.
-11. **Heranças fora dos pacotes (decisão do Dr. Miguel, 3 dez. 2026):** nenhum pacote inclui heranças. No Super Premium Emigrantes nunca escrever «heranças simples», «habilitação de herdeiros», «partilha por acordo» nem «inventário». Esta regra prevalece sobre o site enquanto a página das avenças não for corrigida: não repor a frase a partir do site.
+11. **Heranças fora dos pacotes (decisão do Dr. Miguel, 3 dez. 2026):** nenhum pacote inclui heranças. No Super Premium Emigrantes nunca escrever «heranças simples», «habilitação de herdeiros», «partilha por acordo» nem «inventário».
 
 ## Visual
 - Fundo navy (#0F1F3D → #172D5E), dourado #e3c167, nunca preto. Selo fixo no topo esquerdo: «COMO TRABALHAMOS» (dourado, Archivo Black), e por baixo a etiqueta da linha: «CONSULTA JURÍDICA», «AVENÇAS · n/8», «ÁREAS DE PRÁTICA» ou «O ESCRITÓRIO».
