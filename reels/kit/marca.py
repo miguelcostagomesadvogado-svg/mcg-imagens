@@ -26,8 +26,8 @@ def _f(peso, tam):
 
 
 def avatar(tam):
-    """Fotografia oficial do Dr. Miguel (fotos/miguel-oficial-secretaria.jpg), em círculo com aro dourado."""
-    im = Image.open(os.path.join(REPO, 'fotos', 'miguel-oficial-secretaria.jpg')).convert('RGB').crop((280, 115, 830, 665))
+    """Fotografia de perfil (a mesma das redes: fotos/miguel-cover.jpg), em círculo com aro dourado. Manter igual ao perfil (Dr. Miguel, 3 dez. 2026)."""
+    im = Image.open(os.path.join(REPO, 'fotos', 'miguel-cover.jpg')).convert('RGB').crop((530, 20, 1080, 570))
     g = 4 * tam
     im = im.resize((g, g), Image.LANCZOS).convert('RGBA')
     mk = Image.new('L', (g, g), 0); ImageDraw.Draw(mk).ellipse((0, 0, g - 1, g - 1), fill=255); im.putalpha(mk)
