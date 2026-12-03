@@ -40,7 +40,7 @@ BP.append(pslide(4,'''<div class="pw"><div class="k">A REGRA</div><div class="t"
 <div class="ref">CÓDIGO DO TRABALHO</div></div>'''))
 BP.append(pslide(5,'''<div class="pw"><div class="k">ATENÇÃO</div><div class="t">Leia antes <i>de aceitar.</i></div><div class="rule"></div>
 <div class="b">Veja a duração, a área abrangida e o valor da compensação. Se o pacto for válido e não o cumprir, pode ter de indemnizar a antiga empresa.</div></div>'''))
-BP.append(pslide(6,'''<div class="pbottom"><div class="k">O DIREITO DELA</div><div class="t" style="font-size:52px">A Leonor tinha o direito de saber até onde ia a cláusula. <i>E de escolher com essa certeza.</i></div>'''+CONTACT+'''<div class="mini">Guarde e partilhe. Caso ilustrativo, com nome fictício.</div></div>''','miguel-cover.jpg','center 30%'))
+BP.append(pslide(6,'''<div class="pbottom"><div class="k">O DIREITO DELA</div><div class="t" style="font-size:52px">A Leonor tinha o direito de saber até onde ia a cláusula. <i>E de escolher com essa certeza.</i></div>'''+CONTACT+'''<div class="mini">Guarde e partilhe. Caso ilustrativo, com nome fictício.</div></div>''','miguel-oficial-secretaria.jpg','center 0%'))
 for i,b in enumerate(BP,1): P[f'2000-carrossel-{i}']=doc(PAT,b+FOOT)
 # ===== 10h30 — Pode ou não pode =====
 KEY=""":root{--a1:#e3c167;--a2:#9fd8ff}"""

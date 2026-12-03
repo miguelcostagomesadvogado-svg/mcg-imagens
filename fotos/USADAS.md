@@ -9,7 +9,15 @@ Todas as fotografias do Unsplash já descarregadas estão registadas em `fetch/*
    (ex.: `photo-1758876201660-103984519266`).
 2. `grep -l "<identificador>" fetch/*.txt` — se aparecer, essa fotografia JÁ FOI USADA: escolhe outra.
 3. Não reutilizar ficheiros que já estão em `fotos/` em peças novas
-   (exceção: `fotos/miguel-cover.jpg`, a fotografia do próprio Dr. Miguel no diapositivo final).
+   (exceção: as fotografias oficiais do próprio Dr. Miguel, ver abaixo).
+
+## Fotografias oficiais do Dr. Miguel (regra de 3 dez. 2026)
+No diapositivo final dos carrosséis e **sempre que a imagem do Dr. Miguel for usada** (Reels, Stories, avatar,
+peça «Quem é o advogado», anúncios, site), usar só estas fotografias, enviadas por ele:
+- `fotos/miguel-oficial-secretaria.jpg` (1080x1350, retrato mais próximo, braços cruzados, no escritório): **fecho por omissão dos carrosséis**, com `'center 0%'`; também avatar e Reels.
+- `fotos/miguel-oficial-retrato.jpg` (1296x1616, corpo quase inteiro, de pé no escritório).
+- `fotos/miguel-oficial-emigrantes.jpg` (1296x1616, à secretária com portátil em videochamada, bandeira e globo): só em temas de emigrantes/avenças.
+`fotos/miguel-cover.jpg` (a selfie antiga) **já não se usa** em peças novas. Estas fotografias podem repetir-se.
 
 Evitar também repetir o mesmo modelo (a mesma pessoa) em fotografias diferentes da mesma série
 de fotógrafo. Privilegiar senhoras atraentes, com ar profissional, sempre coerentes com o tema.
@@ -99,3 +107,4 @@ Diapositivo 11 (3 dez., fotografia enviada pelo Dr. Miguel): av8-miguel-fecho-re
 
 ## 2026-12-03 — campanha «Consulta jurídica MCG» (anúncio Meta)
 consulta-mulher-frente-portatil.jpg (imagem do anúncio); não usadas: consulta-mulher-blazer-portatil.jpg (modelo desfocada, livro com rosto em primeiro plano), consulta-mulher-casaco-portatil.jpg (expressão aborrecida), consulta-mulher-loura-portatil.jpg, consulta-mulher-sofa-portatil.jpg
+- 2026-12-03 (12h55): fotografias oficiais do Dr. Miguel guardadas (miguel-oficial-secretaria/retrato/emigrantes.jpg); fecho do carrossel das 20h (Leonor) refeito com miguel-oficial-secretaria.jpg; Reels (modelos/reels-pesquisa/gen.py e reels/kit/marca.py) passam a usar a mesma fotografia.
