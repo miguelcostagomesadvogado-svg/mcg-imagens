@@ -75,3 +75,6 @@ consulta-mulher-telefone-janela.jpg (capa 09h00, consulta jurídica passo a pass
 
 2026-12-02 · ficha Google CJ1D · photo-1781888698628-4ad7bd799185 (7sRt1XGv9DY, Jonathan Borba) · mulher de branco no sofá com plantas de arquitetura (obras no condomínio)
 - 2026-12-03: heranca-natal-mulher-arvore.jpg, patrimonio-mulher-pensativa-vermelho.jpg, prenda-mulher-caixa-vermelha.jpg, dividas-mulher-mesa-rosto.jpg
+
+## 2026-12-03 (Como trabalhamos 09h00)
+avenca-mulher-oculos-documentos.jpg (photo-1752718066137-3f118f10dcc1, imagem 09h00, o que é uma avença); não usadas: avenca-mulher-telefone-sorriso.jpg, avenca-mulher-secretaria-telemovel.jpg (portátil com logótipo), avenca-mulher-fato-papeis.jpg; NÃO usar (já usadas antes, descarregadas por engano): avenca-mulher-telefone-janela.jpg (= consulta-mulher-telefone-janela.jpg), avenca-mulher-telefone-computador.jpg (= reelpesq-cand10.jpg)
