@@ -92,3 +92,5 @@ APLICADAS (3 dez., depois do «ok» do Dr. Miguel): av8-miguel-traducoes.jpg (5)
 Diapositivo 9 (3 dez., a pedido do Dr. Miguel): passa a usar av8-miguel-super-premium-emigrantes-quadro.jpg em moldura, fotografia quase inteira (bandeira e portátil à vista, por decisão dele) e texto reduzido a duas linhas.
 
 CORREÇÃO (3 dez.): a imagem do portátil, envelope e carta (avenca-capa-portatil-carta.jpg) era para o Essential (diapositivo 3), não para a capa. A capa voltou a avenca-pt-paris-capa.jpg; av8-essential-d.jpg deixou de ser usada.
+
+Diapositivo 7 (3 dez., fotografia enviada pelo Dr. Miguel): av8-miguel-premium-emigrantes-quadro.jpg em moldura (videochamada, pasta «Premium Emigrantes», globo e bandeira), texto em três linhas. avenca-paris-homem-parede.jpg deixou de ser usada no carrossel.

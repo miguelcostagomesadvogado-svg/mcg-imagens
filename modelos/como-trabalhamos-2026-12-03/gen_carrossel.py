@@ -98,11 +98,14 @@ S.append(pacote(4, 'av8-miguel-premium-videochamada.jpg', 'center 40%', 'Persona
  'Questões primeiro por escrito. WhatsApp respondido às terças e sextas, das 17h às 19h.',
  'Até 4&nbsp;chamadas agendadas e uma carta ou requerimento por mês. 4&nbsp;revisões de contratos por ano.',
  'Abrange o titular. Redução de 30&nbsp;% nos honorários fixos de ações.'], '1.200&nbsp;€<small>por ano</small>', 'ou 12&nbsp;×&nbsp;130&nbsp;€'))
-S.append(pacote(5, 'avenca-paris-homem-parede.jpg', 'center 34%', 'Personal Lawyer Premium Emigrantes', 'Um advogado em Portugal, onde quer que viva.', [
- 'O que o Personal Lawyer Premium inclui, <b>para quem vive fora.</b>',
- 'Inclui <b>representação fiscal</b> em Portugal e o tratamento das notificações das Finanças.',
- 'Contacto por WhatsApp, e&#8209;mail e videochamada.',
- 'Não inclui representação global nem ações judiciais.'], '1.200&nbsp;€<small>por ano</small>', 'ou 12&nbsp;×&nbsp;130&nbsp;€', h2=48))
+# 7. Premium Emigrantes: fotografia enviada pelo Dr. Miguel (3 dez.), quase inteira em moldura, texto em três linhas
+S.append(('AVENÇAS · 5/8', f'''<div style="position:absolute;top:160px;left:50%;transform:translateX(-50%);width:682px;height:640px;background-image:url(file://{F}av8-miguel-premium-emigrantes-quadro.jpg);background-size:cover;background-position:center;outline:1px solid #e3c167;outline-offset:10px;box-shadow:0 18px 40px rgba(6,14,32,.55)"></div>
+<div class="bottom"><h2 style="font-size:40px;white-space:nowrap">Personal Lawyer Premium Emigrantes</h2>
+<div class="tag" style="font-size:30px;margin-top:8px">Um advogado em Portugal, onde quer que viva.</div>
+<ul style="margin-top:18px"><li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px">O que o Personal Lawyer Premium inclui, <b>para quem vive fora.</b></li>
+<li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px"><b>Representação fiscal</b> e notificações das Finanças.</li>
+<li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px">Não inclui representação global nem ações judiciais.</li></ul>
+<div class="val" style="margin-top:16px"><span class="v" style="font-size:52px">1.200&nbsp;€<small>por ano</small></span><span class="o">ou 12&nbsp;×&nbsp;130&nbsp;€</span></div></div>'''))
 S.append(pacote(6, 'av8-miguel-super-premium.jpg', 'center 12%', 'Personal Lawyer Super Premium', 'Acompanhamento próximo, com ações em tribunal incluídas.', [
  'Utilização razoável <b>até 4&nbsp;horas por mês.</b> Contacto direto nos dias úteis, das 17h às 19h.',
  '<b>4&nbsp;ações em tribunal por ano,</b> uma por trimestre: família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º&nbsp;mês.',
