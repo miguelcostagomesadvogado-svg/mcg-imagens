@@ -59,8 +59,8 @@ def pacote(n, foto, pos, nome, tag, itens, valor, extra='', size='cover', h2=54,
     return (f'AVENÇAS · {n}/8', photo(foto, pos, size, mask) + f'<div class="bottom"><div class="rule s"></div><h2 style="font-size:{h2}px">{nome}</h2><div class="tag">{tag}</div><ul>{lis}</ul><div class="val"><span class="v">{valor}</span>{o}</div></div>')
 
 S = []
-# 1. Capa (imagem do portátil, envelope e carta, enviada pelo Dr. Miguel a 3 dez.; antes: avenca-pt-paris-capa.jpg)
-S.append(('AVENÇAS', f'<div class="photo" style="height:790px;background-image:url(file://{F}avenca-capa-portatil-carta.jpg);background-size:cover;background-position:left center;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 86%,transparent 100%)"></div><div class="scrim"></div>' + '''<div class="bottom" style="bottom:140px"><div class="rule s"></div>
+# 1. Capa (imagem Portugal/Paris enviada pelo Dr. Miguel, sem os dizeres)
+S.append(('AVENÇAS', f'<div class="photo" style="height:812px;background-image:url(file://{F}avenca-pt-paris-capa.jpg);background-size:100% auto;background-position:top center;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 76%,transparent 100%)"></div><div class="scrim"></div>' + '''<div class="bottom" style="bottom:140px"><div class="rule s"></div>
 <h1 style="font-size:62px">Uma avença é ter um advogado que <em>já conhece o seu caso.</em></h1>
 <p class="body" style="text-align:left">Há 8&nbsp;pacotes, para quem vive em Portugal e para quem vive fora. Vemos um a um.</p>
 <div class="swipe">DESLIZE ▶▶</div></div>'''))
@@ -79,11 +79,11 @@ S.append(('AVENÇAS', '''<div class="bottom" style="top:262px;bottom:auto"><div 
 <div><span>Tailor-Made</span><span>sob proposta</span></div>
 </div></div>'''))
 # 3-10. Pacotes
-S.append(pacote(1, 'av8-essential-d.jpg', 'center 36%', 'Essential', 'Uma questão por mês, respondida por escrito.', [
+S.append(pacote(1, 'avenca-capa-portatil-carta.jpg', '0 -130px;background-repeat:no-repeat', 'Essential', 'Uma questão por mês, respondida por escrito.', [
  '<b>12&nbsp;consultas escritas por ano.</b> As que não usar acumulam até três.',
  'Uma questão por consulta, sem anexos, enviada através do formulário do site.',
  'Abrange o titular, o cônjuge e os filhos que vivem consigo.',
- 'Redução de 10&nbsp;% nos honorários fixos de ações.'], '240&nbsp;€<small>por ano</small>'))
+ 'Redução de 10&nbsp;% nos honorários fixos de ações.'], '240&nbsp;€<small>por ano</small>', size='1080px 720px', mask='525px,transparent 590px,transparent 100'))
 S.append(pacote(2, 'av8-plus-a.jpg', 'center 72%', 'Essential Plus Videoconferência', 'Questões por escrito, documentos analisados e conversa por vídeo.', [
  'As <b>12&nbsp;consultas escritas</b> por ano do Essential.',
  '<b>12&nbsp;análises de documentos por ano:</b> um PDF até 10&nbsp;páginas, com parecer escrito.',
