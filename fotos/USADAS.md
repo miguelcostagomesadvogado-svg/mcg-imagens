@@ -86,3 +86,5 @@ avenca-pt-paris-capa.jpg (capa; recorte de avenca-pt-paris-montagem.jpg, imagem 
 Não usadas: av8-essential-a/b/e/f/g/h, av8-plus-b/c, av8-traducoes-a/b (b tem título de revista), av8-premiumemig-a e av8-superemig-a (a mesma modelo), av8-super-a/b, av8-superemig-b, av8-tailor-a/b, avenca-pt-mulher-eletricos.jpg, avenca-mulher-oculos-documentos.jpg. NÃO usar: av8-essential-c.jpg (t-shirt com letras, pouco profissional).
 
 ALTERAÇÃO (3 dez., a pedido do Dr. Miguel): a capa do carrossel das avenças passou a usar avenca-capa-portatil-carta.jpg (portátil, envelope com lacre e carta, enviada por ele); avenca-pt-paris-capa.jpg deixou de ser usada. Fotografias dele guardadas para os diapositivos 5, 6, 8, 9 e 10 (av8-miguel-*.jpg), ainda por aplicar.
+
+APLICADAS (3 dez., depois do «ok» do Dr. Miguel): av8-miguel-traducoes.jpg (5), av8-miguel-premium-videochamada.jpg (6), av8-miguel-super-premium.jpg (8), av8-miguel-super-premium-emigrantes.jpg (9, recortada: bandeira e logótipo do portátil ficam fora), av8-miguel-tailor-made.jpg (10). Deixaram de ser usadas: av8-traducoes-c, av8-premium-a, av8-premium-b, av8-premium-c, av8-tailor-c.

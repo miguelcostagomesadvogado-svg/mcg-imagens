@@ -51,11 +51,11 @@ p.body{{font-size:33px;line-height:1.5;text-align:justify;hyphens:none;margin-to
 """
 FOOT = '<div class="foot"><span>MIGUEL COSTA GOMES · ADVOGADO</span><span>@MCG.ADVOGADO</span></div>'
 def seal(lbl): return f'<div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">{lbl}</div></div>'
-def photo(f, pos, size='cover'): return f'<div class="photo" id="ph" style="background-image:url(file://{F}{f});background-position:{pos};background-size:{size}"></div><div class="scrim"></div>'
-def pacote(n, foto, pos, nome, tag, itens, valor, extra='', size='cover', h2=54):
+def photo(f, pos, size='cover', mask=62): return f'<div class="photo" id="ph" style="background-image:url(file://{F}{f});background-position:{pos};background-size:{size};-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 {mask}%,transparent 100%)"></div><div class="scrim"></div>'
+def pacote(n, foto, pos, nome, tag, itens, valor, extra='', size='cover', h2=54, mask=62):
     lis = ''.join(f'<li>{i}</li>' for i in itens)
     o = f'<span class="o">{extra}</span>' if extra else ''
-    return (f'AVENÇAS · {n}/8', photo(foto, pos, size) + f'<div class="bottom"><div class="rule s"></div><h2 style="font-size:{h2}px">{nome}</h2><div class="tag">{tag}</div><ul>{lis}</ul><div class="val"><span class="v">{valor}</span>{o}</div></div>')
+    return (f'AVENÇAS · {n}/8', photo(foto, pos, size, mask) + f'<div class="bottom"><div class="rule s"></div><h2 style="font-size:{h2}px">{nome}</h2><div class="tag">{tag}</div><ul>{lis}</ul><div class="val"><span class="v">{valor}</span>{o}</div></div>')
 
 S = []
 # 1. Capa (imagem do portátil, envelope e carta, enviada pelo Dr. Miguel a 3 dez.; antes: avenca-pt-paris-capa.jpg)
@@ -88,11 +88,11 @@ S.append(pacote(2, 'av8-plus-a.jpg', 'center 72%', 'Essential Plus Videoconferê
  '<b>12&nbsp;análises de documentos por ano:</b> um PDF até 10&nbsp;páginas, com parecer escrito.',
  'Se restarem dúvidas, videoconferência até 30&nbsp;minutos.',
  'Redução de 20&nbsp;% nos honorários fixos de ações.'], '480&nbsp;€<small>por ano</small>', h2=50))
-S.append(pacote(3, 'av8-traducoes-c.jpg', 'center 22%', 'Certified Translations', 'Traduções entre português e inglês, revistas e certificadas por advogado.', [
+S.append(pacote(3, 'av8-miguel-traducoes.jpg', 'center 100%', 'Certified Translations', 'Traduções entre português e inglês, revistas e certificadas por advogado.', [
  '<b>3&nbsp;documentos por trimestre.</b> Os que não usar não passam para o trimestre seguinte.',
  'Até 10&nbsp;páginas por documento. Cada bloco adicional de 10&nbsp;páginas conta como um documento.',
- 'Redução de 10&nbsp;% nos honorários fixos de ações.'], '600&nbsp;€<small>por ano</small>'))
-S.append(pacote(4, 'av8-premium-a.jpg', 'center 18%', 'Personal Lawyer Premium', 'Um advogado pessoal, cerca de 2&nbsp;horas por mês.', [
+ 'Redução de 10&nbsp;% nos honorários fixos de ações.'], '600&nbsp;€<small>por ano</small>', mask=74))
+S.append(pacote(4, 'av8-miguel-premium-videochamada.jpg', 'center 40%', 'Personal Lawyer Premium', 'Um advogado pessoal, cerca de 2&nbsp;horas por mês.', [
  '<b>Cerca de 2&nbsp;horas por mês,</b> em blocos de 15&nbsp;minutos que não acumulam.',
  'Questões primeiro por escrito. WhatsApp respondido às terças e sextas, das 17h às 19h.',
  'Até 4&nbsp;chamadas agendadas e uma carta ou requerimento por mês. 4&nbsp;revisões de contratos por ano.',
@@ -102,20 +102,20 @@ S.append(pacote(5, 'avenca-paris-homem-parede.jpg', 'center 34%', 'Personal Lawy
  'Inclui <b>representação fiscal</b> em Portugal e o tratamento das notificações das Finanças.',
  'Contacto por WhatsApp, e&#8209;mail e videochamada.',
  'Não inclui representação global nem ações judiciais.'], '1.200&nbsp;€<small>por ano</small>', 'ou 12&nbsp;×&nbsp;130&nbsp;€', h2=48))
-S.append(pacote(6, 'av8-premium-b.jpg', 'center 29%', 'Personal Lawyer Super Premium', 'Acompanhamento próximo, com ações em tribunal incluídas.', [
+S.append(pacote(6, 'av8-miguel-super-premium.jpg', 'center 12%', 'Personal Lawyer Super Premium', 'Acompanhamento próximo, com ações em tribunal incluídas.', [
  'Utilização razoável <b>até 4&nbsp;horas por mês.</b> Contacto direto nos dias úteis, das 17h às 19h.',
  '<b>4&nbsp;ações em tribunal por ano,</b> uma por trimestre: família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º&nbsp;mês.',
  'Contacto com o titular. Ações para o agregado familiar. Ficam de fora a cobrança de dívidas e a parte dos honorários que dependa do resultado.',
  '8&nbsp;revisões de contratos por ano. Redução de 40&nbsp;% nos honorários fixos das ações não incluídas.'], '5.000&nbsp;€<small>por ano</small>', h2=50))
-S.append(pacote(7, 'av8-premium-c.jpg', 'center 55%', 'Personal Lawyer Super Premium Emigrantes', 'Representação em Portugal, com ações incluídas.', [
+S.append(pacote(7, 'av8-miguel-super-premium-emigrantes.jpg', 'center 10%', 'Personal Lawyer Super Premium Emigrantes', 'Representação em Portugal, com ações incluídas.', [
  'O que o Super Premium inclui: até 4&nbsp;horas por mês e <b>4&nbsp;ações por ano.</b>',
  'As ações abrangem também <b>heranças simples:</b> habilitação de herdeiros e partilha por acordo. O inventário judicial fica de fora.',
  '<b>Representação fiscal</b> (sem a declaração de IRS) e também representação global em Portugal.',
  'Deslocações em sua representação incluídas.'], '5.000&nbsp;€<small>por ano</small>', h2=46))
-S.append(pacote(8, 'av8-tailor-c.jpg', 'center 30%', 'Tailor-Made', 'Quando nenhum dos pacotes serve, uma proposta à medida.', [
+S.append(pacote(8, 'av8-miguel-tailor-made.jpg', 'center 30%', 'Tailor-Made', 'Quando nenhum dos pacotes serve, uma proposta à medida.', [
  'Proposta feita para a sua situação.',
  'Sem valor mínimo.',
- 'Por um valor substancialmente inferior à soma dos serviços contratados à parte.'], 'Sob proposta'))
+ 'Por um valor substancialmente inferior à soma dos serviços contratados à parte.'], 'Sob proposta', mask=70))
 # 11. Fecho
 S.append(('AVENÇAS', photo('miguel-cover.jpg', 'center 4%') + '<div id="tint" style="position:absolute;left:0;right:0;top:0;height:900px;background:#12244a;mix-blend-mode:lighten"></div>' + '''<div class="bottom"><div class="rule s"></div>
 <h1 style="font-size:52px">Comum aos <em>8&nbsp;pacotes</em></h1>
