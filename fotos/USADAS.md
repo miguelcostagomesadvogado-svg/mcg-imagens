@@ -14,10 +14,10 @@ Todas as fotografias do Unsplash já descarregadas estão registadas em `fetch/*
 ## Fotografias oficiais do Dr. Miguel (regra de 3 dez. 2026)
 No diapositivo final dos carrosséis e **sempre que a imagem do Dr. Miguel for usada** (Reels, Stories, avatar,
 peça «Quem é o advogado», anúncios, site), usar só estas fotografias, enviadas por ele:
-- `fotos/miguel-oficial-secretaria.jpg` (1080x1350, retrato mais próximo, braços cruzados, no escritório): **fecho por omissão dos carrosséis**, com `'center 0%'`; também avatar e Reels.
+- `fotos/miguel-oficial-secretaria.jpg` (1080x1350, retrato mais próximo, braços cruzados, no escritório): **fecho por omissão dos carrosséis**, com `'center 0%'`; também nos Reels (cartão e cena final).
 - `fotos/miguel-oficial-retrato.jpg` (1296x1616, corpo quase inteiro, de pé no escritório).
 - `fotos/miguel-oficial-emigrantes.jpg` (1296x1616, à secretária com portátil em videochamada, bandeira e globo): só em temas de emigrantes/avenças.
-`fotos/miguel-cover.jpg` (a selfie antiga) **já não se usa** em peças novas. Estas fotografias podem repetir-se.
+`fotos/miguel-cover.jpg` (a fotografia de perfil das redes) fica **só para o avatar** (círculo pequeno nos Reels e botão «Seguir»), que tem de coincidir com o perfil; o Dr. Miguel não vai mudar a fotografia de perfil tão cedo. Estas fotografias podem repetir-se.
 
 Evitar também repetir o mesmo modelo (a mesma pessoa) em fotografias diferentes da mesma série
 de fotógrafo. Privilegiar senhoras atraentes, com ar profissional, sempre coerentes com o tema.
