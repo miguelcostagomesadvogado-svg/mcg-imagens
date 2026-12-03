@@ -40,6 +40,11 @@ if CAPA=='none':
 <rect x="170" y="60" width="260" height="340" rx="6" stroke-width="3"/><line x1="210" y1="130" x2="390" y2="130" stroke-width="3"/>
 <line x1="210" y1="180" x2="390" y2="180" stroke-width="2" opacity=".6"/><line x1="210" y1="220" x2="390" y2="220" stroke-width="2" opacity=".6"/>
 <line x1="210" y1="260" x2="340" y2="260" stroke-width="2" opacity=".6"/><circle cx="300" cy="230" r="250" stroke-width="1" opacity=".25"/></svg>'''
+elif CAPA=='montagem':
+    TOP=f'''<div class="photo" style="top:140px;height:660px;background-image:url(file://{F}avenca-pt-paris-montagem.jpg);background-size:1204px 1204px;background-position:-124px -324px"></div>
+<div class="navy" style="top:790px"></div>
+<div style="position:absolute;left:0;right:0;top:130px;height:690px;background:linear-gradient(180deg,#0f1f3d 0%,rgba(15,31,61,0) 6%,rgba(15,31,61,0) 62%,rgba(15,31,61,.9) 86%,#0f1f3d 96%)"></div>
+<div style="position:absolute;left:0;right:0;top:140px;height:1px;background:#e3c167;opacity:.8"></div>'''
 elif '|' in CAPA:
     a,b2=CAPA.split('|'); pa,pb=POS.split('|')
     TOP=f'''<div class="photo" style="right:auto;width:538px;background-image:url(file://{F}{a});background-position:{pa}"></div>
