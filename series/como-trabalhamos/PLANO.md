@@ -244,5 +244,5 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Hashtags: #avença #contratos #advogado · Comentário: «Lê sempre os contratos até ao fim antes de assinar? Seja sincero 🙂»
 
 ### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — Fim de ano
-- Foto: fotos/miguel-cover.jpg ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Em 2027, continuamos ao seu lado, esteja onde estiver.»
+- Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial) ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Em 2027, continuamos ao seu lado, esteja onde estiver.»
 - Hashtags: #advogado #direitos #anonovo · Comentário: «Qual é o seu desejo para 2027? Numa palavra.»
