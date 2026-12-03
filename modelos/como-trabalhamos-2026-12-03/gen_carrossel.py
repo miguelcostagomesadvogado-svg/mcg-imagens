@@ -58,8 +58,8 @@ def pacote(n, foto, pos, nome, tag, itens, valor, extra='', size='cover', h2=54)
     return (f'AVENÇAS · {n}/8', photo(foto, pos, size) + f'<div class="bottom"><div class="rule s"></div><h2 style="font-size:{h2}px">{nome}</h2><div class="tag">{tag}</div><ul>{lis}</ul><div class="val"><span class="v">{valor}</span>{o}</div></div>')
 
 S = []
-# 1. Capa (imagem enviada pelo Dr. Miguel, sem os dizeres)
-S.append(('AVENÇAS', f'<div class="photo" style="height:812px;background-image:url(file://{F}avenca-pt-paris-capa.jpg);background-size:100% auto;background-position:top center;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 76%,transparent 100%)"></div><div class="scrim"></div>' + '''<div class="bottom" style="bottom:140px"><div class="rule s"></div>
+# 1. Capa (imagem do portátil, envelope e carta, enviada pelo Dr. Miguel a 3 dez.; antes: avenca-pt-paris-capa.jpg)
+S.append(('AVENÇAS', f'<div class="photo" style="height:790px;background-image:url(file://{F}avenca-capa-portatil-carta.jpg);background-size:cover;background-position:left center;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 86%,transparent 100%)"></div><div class="scrim"></div>' + '''<div class="bottom" style="bottom:140px"><div class="rule s"></div>
 <h1 style="font-size:62px">Uma avença é ter um advogado que <em>já conhece o seu caso.</em></h1>
 <p class="body" style="text-align:left">Há 8&nbsp;pacotes, para quem vive em Portugal e para quem vive fora. Vemos um a um.</p>
 <div class="swipe">DESLIZE ▶▶</div></div>'''))
