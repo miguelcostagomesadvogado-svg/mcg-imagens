@@ -88,3 +88,5 @@ Não usadas: av8-essential-a/b/e/f/g/h, av8-plus-b/c, av8-traducoes-a/b (b tem t
 ALTERAÇÃO (3 dez., a pedido do Dr. Miguel): a capa do carrossel das avenças passou a usar avenca-capa-portatil-carta.jpg (portátil, envelope com lacre e carta, enviada por ele); avenca-pt-paris-capa.jpg deixou de ser usada. Fotografias dele guardadas para os diapositivos 5, 6, 8, 9 e 10 (av8-miguel-*.jpg), ainda por aplicar.
 
 APLICADAS (3 dez., depois do «ok» do Dr. Miguel): av8-miguel-traducoes.jpg (5), av8-miguel-premium-videochamada.jpg (6), av8-miguel-super-premium.jpg (8), av8-miguel-super-premium-emigrantes.jpg (9, recortada: bandeira e logótipo do portátil ficam fora), av8-miguel-tailor-made.jpg (10). Deixaram de ser usadas: av8-traducoes-c, av8-premium-a, av8-premium-b, av8-premium-c, av8-tailor-c.
+
+Diapositivo 9 (3 dez., a pedido do Dr. Miguel): passa a usar av8-miguel-super-premium-emigrantes-quadro.jpg em moldura, fotografia quase inteira (bandeira e portátil à vista, por decisão dele) e texto reduzido a duas linhas.

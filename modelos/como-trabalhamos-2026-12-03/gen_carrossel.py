@@ -34,6 +34,7 @@ ul{{list-style:none;margin-top:26px;border-top:1px solid rgba(227,193,103,.55)}}
 li{{position:relative;padding:15px 0 15px 34px;font-size:29px;line-height:1.38;text-align:justify;hyphens:none;border-bottom:1px solid rgba(227,193,103,.28)}}
 li:before{{content:'';position:absolute;left:4px;top:29px;width:9px;height:9px;background:#e3c167;transform:rotate(45deg)}}
 li b{{color:#fff;font-weight:600}}
+li.one:before{{top:24px}}
 .val{{margin-top:24px;display:flex;align-items:baseline;justify-content:space-between}}
 .val .v{{font-family:PF;font-weight:700;font-size:58px;color:#fff}}
 .val .v small{{font-family:PF;font-weight:400;font-style:italic;font-size:32px;color:#e3c167;margin-left:12px}}
@@ -107,11 +108,13 @@ S.append(pacote(6, 'av8-miguel-super-premium.jpg', 'center 12%', 'Personal Lawye
  '<b>4&nbsp;ações em tribunal por ano,</b> uma por trimestre: família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º&nbsp;mês.',
  'Contacto com o titular. Ações para o agregado familiar. Ficam de fora a cobrança de dívidas e a parte dos honorários que dependa do resultado.',
  '8&nbsp;revisões de contratos por ano. Redução de 40&nbsp;% nos honorários fixos das ações não incluídas.'], '5.000&nbsp;€<small>por ano</small>', h2=50))
-S.append(pacote(7, 'av8-miguel-super-premium-emigrantes.jpg', 'center 10%', 'Personal Lawyer Super Premium Emigrantes', 'Representação em Portugal, com ações incluídas.', [
- 'O que o Super Premium inclui: até 4&nbsp;horas por mês e <b>4&nbsp;ações por ano.</b>',
- 'As ações abrangem também <b>heranças simples:</b> habilitação de herdeiros e partilha por acordo. O inventário judicial fica de fora.',
- '<b>Representação fiscal</b> (sem a declaração de IRS) e também representação global em Portugal.',
- 'Deslocações em sua representação incluídas.'], '5.000&nbsp;€<small>por ano</small>', h2=46))
+# 9. Super Premium Emigrantes: a pedido do Dr. Miguel (3 dez.), fotografia quase inteira em moldura e texto reduzido a duas linhas
+S.append(('AVENÇAS · 7/8', f'''<div style="position:absolute;top:160px;left:50%;transform:translateX(-50%);width:648px;height:696px;background-image:url(file://{F}av8-miguel-super-premium-emigrantes-quadro.jpg);background-size:cover;background-position:center;outline:1px solid #e3c167;outline-offset:10px;box-shadow:0 18px 40px rgba(6,14,32,.55)"></div>
+<div class="bottom"><h2 style="font-size:40px;white-space:nowrap">Personal Lawyer Super Premium Emigrantes</h2>
+<div class="tag" style="font-size:30px;margin-top:8px">Representação em Portugal, com ações incluídas.</div>
+<ul style="margin-top:18px"><li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px">O que o Super Premium inclui, e <b>heranças simples</b> nas ações.</li>
+<li class="one" style="text-align:left;padding:11px 0 11px 34px;font-size:28px"><b>Representação fiscal</b> (sem IRS) e representação global.</li></ul>
+<div class="val" style="margin-top:16px"><span class="v" style="font-size:52px">5.000&nbsp;€<small>por ano</small></span></div></div>'''))
 S.append(pacote(8, 'av8-miguel-tailor-made.jpg', 'center 30%', 'Tailor-Made', 'Quando nenhum dos pacotes serve, uma proposta à medida.', [
  'Proposta feita para a sua situação.',
  'Sem valor mínimo.',
