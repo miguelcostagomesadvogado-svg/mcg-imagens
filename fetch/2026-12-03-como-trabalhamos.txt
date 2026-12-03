@@ -1,3 +1,4 @@
-avenca-mulher-telefone-janela.jpg https://images.unsplash.com/photo-1759903553693-844710c7b898?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-avenca-mulher-oculos-documentos.jpg https://images.unsplash.com/photo-1752718066137-3f118f10dcc1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-avenca-mulher-telefone-computador.jpg https://images.unsplash.com/photo-1689848693914-7ba25d9f3334?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+avenca-mulher-oculos-documentos.jpg https://images.unsplash.com/photo-1752718066137-3f118f10dcc1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-mulher-telefone-sorriso.jpg https://images.unsplash.com/photo-1640058909005-161a3a2db3b4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-mulher-secretaria-telemovel.jpg https://images.unsplash.com/photo-1623177579166-7029cf1d4d7e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+avenca-mulher-fato-papeis.jpg https://images.unsplash.com/photo-1774205884993-e173be870049?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
