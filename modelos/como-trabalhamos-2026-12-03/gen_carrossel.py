@@ -123,7 +123,7 @@ S.append(pacote(8, 'av8-miguel-tailor-made.jpg', 'center 30%', 'Tailor-Made', 'Q
  'Sem valor mínimo.',
  'Por um valor substancialmente inferior à soma dos serviços contratados à parte.'], 'Sob proposta', mask=70))
 # 11. Fecho
-S.append(('AVENÇAS', photo('miguel-cover.jpg', 'center 4%') + '<div id="tint" style="position:absolute;left:0;right:0;top:0;height:900px;background:#12244a;mix-blend-mode:lighten"></div>' + '''<div class="bottom"><div class="rule s"></div>
+S.append(('AVENÇAS', photo('av8-miguel-fecho-retrato.jpg', 'center 14%') + '''<div class="bottom"><div class="rule s"></div>
 <h1 style="font-size:52px">Comum aos <em>8&nbsp;pacotes</em></h1>
 <ul>
 <li>Contrato anual, renovado automaticamente.</li>
