@@ -63,10 +63,8 @@ def wrap(draw, text, font, maxw):
     out.append(line); return out
 
 def miguel_navy():
-    a = np.asarray(Image.open(os.path.join(REPO, 'fotos/miguel-cover.jpg')).convert('RGB')).astype(float)
-    L = a.mean(2, keepdims=True); c = a.max(2, keepdims=True) - a.min(2, keepdims=True)
-    w = np.clip((85 - L) / 60, 0, 1) * np.clip(1 - c / 45, 0, 1)
-    return Image.fromarray(np.clip(a + w * (np.array(NAVY, float) - 13), 0, 255).astype('uint8'))
+    # Fotografia oficial do Dr. Miguel (3 dez. 2026): usar sempre fotos/miguel-oficial-*.jpg, sem tingir.
+    return Image.open(os.path.join(REPO, 'fotos/miguel-oficial-secretaria.jpg')).convert('RGB')
 
 class Reel:
     def __init__(s, cfg):
@@ -87,7 +85,7 @@ class Reel:
         cr = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cartao-resposta.png')).convert('RGBA')
         s.cartao = cr.resize((900, round(cr.height * 900 / cr.width)), Image.LANCZOS)  # cartão da marca enviado na 1.ª resposta (sem morada)
         m = miguel_navy()
-        av = m.crop((560, 60, 1080, 580)).resize((104, 104), Image.LANCZOS).convert('RGBA')  # fotografia de perfil
+        av = m.crop((295, 130, 815, 650)).resize((104, 104), Image.LANCZOS).convert('RGBA')  # fotografia de perfil
         mk = Image.new('L', (416, 416), 0); ImageDraw.Draw(mk).ellipse((0, 0, 415, 415), fill=255)
         av.putalpha(mk.resize((104, 104), Image.LANCZOS)); s.avatar = av
         m = m.resize((W, round(m.height * W / m.width)), Image.LANCZOS)
