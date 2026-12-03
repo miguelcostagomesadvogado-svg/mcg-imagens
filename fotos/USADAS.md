@@ -96,3 +96,6 @@ CORREÇÃO (3 dez.): a imagem do portátil, envelope e carta (avenca-capa-portat
 Diapositivo 7 (3 dez., fotografia enviada pelo Dr. Miguel): av8-miguel-premium-emigrantes-quadro.jpg em moldura (videochamada, pasta «Premium Emigrantes», globo e bandeira), texto em três linhas. avenca-paris-homem-parede.jpg deixou de ser usada no carrossel.
 
 Diapositivo 11 (3 dez., fotografia enviada pelo Dr. Miguel): av8-miguel-fecho-retrato.jpg no fecho do carrossel das avenças, em vez de miguel-cover.jpg.
+
+## 2026-12-03 — campanha «Consulta jurídica MCG» (anúncio Meta)
+consulta-mulher-frente-portatil.jpg (imagem do anúncio); não usadas: consulta-mulher-blazer-portatil.jpg (modelo desfocada, livro com rosto em primeiro plano), consulta-mulher-casaco-portatil.jpg (expressão aborrecida), consulta-mulher-loura-portatil.jpg, consulta-mulher-sofa-portatil.jpg
