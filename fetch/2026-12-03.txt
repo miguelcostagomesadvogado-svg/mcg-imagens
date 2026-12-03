@@ -1,6 +1,6 @@
-heranca-natal-mulher-arvore.jpg https://images.unsplash.com/photo-1703959240817-7717d5a52361?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-patrimonio-mulher-pensativa-vermelho.jpg https://images.unsplash.com/photo-1583282079504-08e5c774b5c1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-prenda-mulher-caixa-vermelha.jpg https://images.unsplash.com/photo-1713693212310-c61025910d49?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-dividas-mulher-mesa-rosto.jpg https://images.unsplash.com/photo-1680759142415-a601f1e5da7a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-dividas-mulher-blazer-rosto.jpg https://images.unsplash.com/photo-1612469294038-81df3706f54a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
-prenda-mulher-caixa-escura.jpg https://images.unsplash.com/photo-1512911455673-5b69a621b1a0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+heranca-natal-mulher-arvore.jpg https://images.unsplash.com/photo-1703959240817-7717d5a52361?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+patrimonio-mulher-pensativa-vermelho.jpg https://images.unsplash.com/photo-1583282079504-08e5c774b5c1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+prenda-mulher-caixa-vermelha.jpg https://images.unsplash.com/photo-1713693212310-c61025910d49?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+dividas-mulher-mesa-rosto.jpg https://images.unsplash.com/photo-1680759142415-a601f1e5da7a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+dividas-mulher-blazer-rosto.jpg https://images.unsplash.com/photo-1612469294038-81df3706f54a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+prenda-mulher-caixa-escura.jpg https://images.unsplash.com/photo-1512911455673-5b69a621b1a0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
