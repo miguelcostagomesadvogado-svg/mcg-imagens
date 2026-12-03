@@ -29,6 +29,7 @@ h1{{font-family:PF;font-weight:700;font-size:57px;line-height:1.15;color:#fff}}
 h1 em{{font-style:italic;font-weight:400;color:#e3c167}}
 .bottom p{{font-size:33px;line-height:1.5;text-align:justify;hyphens:none;margin-top:26px;color:#e6e9f2}}
 .meta{{margin-top:30px;padding-top:20px;border-top:1px solid rgba(227,193,103,.7);display:flex;justify-content:space-between;font-family:PF;font-style:italic;font-size:27px;color:#e3c167}}
+.lab{{position:absolute;top:600px;z-index:4;font-family:PF;font-style:italic;font-size:31px;color:#fff;padding:5px 18px;border:1px solid #e3c167;background:rgba(15,31,61,.55)}}
 .foot{{position:absolute;left:70px;right:70px;bottom:44px;display:flex;justify-content:space-between;font-weight:600;font-size:21px;letter-spacing:4px;color:#b9c3dc;z-index:5}}
 .foot span:last-child{{color:#e3c167}}
 """
@@ -39,11 +40,18 @@ if CAPA=='none':
 <rect x="170" y="60" width="260" height="340" rx="6" stroke-width="3"/><line x1="210" y1="130" x2="390" y2="130" stroke-width="3"/>
 <line x1="210" y1="180" x2="390" y2="180" stroke-width="2" opacity=".6"/><line x1="210" y1="220" x2="390" y2="220" stroke-width="2" opacity=".6"/>
 <line x1="210" y1="260" x2="340" y2="260" stroke-width="2" opacity=".6"/><circle cx="300" cy="230" r="250" stroke-width="1" opacity=".25"/></svg>'''
+elif '|' in CAPA:
+    a,b2=CAPA.split('|'); pa,pb=POS.split('|')
+    TOP=f'''<div class="photo" style="right:auto;width:538px;background-image:url(file://{F}{a});background-position:{pa}"></div>
+<div class="photo" style="left:auto;width:538px;background-image:url(file://{F}{b2});background-position:{pb}"></div>
+<div style="position:absolute;left:539px;top:0;width:2px;height:760px;background:linear-gradient(180deg,rgba(227,193,103,.0),#e3c167 12%,#e3c167 70%,rgba(227,193,103,0))"></div>
+<div class="navy"></div><div class="shade"></div><div style="position:absolute;left:0;top:0;width:540px;height:260px;background:linear-gradient(180deg,rgba(15,31,61,.75),rgba(15,31,61,0));z-index:2"></div>
+<div class="lab" style="left:56px">Em Portugal</div><div class="lab" style="left:600px">Em Paris</div>'''
 else:
     TOP=f'<div class="photo" style="background-image:url(file://{F}{CAPA});background-position:{POS}"></div><div class="navy"></div><div class="shade"></div>'
 BODY=TOP+'''<div class="bottom"><div class="rule s"></div>
 <h1>Uma avença é ter um advogado que <em>já conhece o seu caso.</em></h1>
-<p>Paga um valor por ano e conta com acompanhamento jurídico continuado. Conforme o pacote, inclui questões por escrito, análise de documentos, revisão de contratos e redução nos honorários das ações. Há 8&nbsp;pacotes, para necessidades diferentes.</p>
+<p>Paga um valor por ano e conta com acompanhamento jurídico continuado. Conforme o pacote, inclui questões por escrito, análise de documentos, revisão de contratos e redução nos honorários das ações. Há 8&nbsp;pacotes, para quem vive em Portugal e para quem vive fora.</p>
 <div class="meta"><span>8 pacotes · valor anual</span><span>mcgadvogado.pt/avencas.html</span></div></div>'''
 html=f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{BODY}{SEAL}{FOOT}</body></html>'
 with sync_playwright() as p:
