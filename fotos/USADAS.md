@@ -78,3 +78,5 @@ consulta-mulher-telefone-janela.jpg (capa 09h00, consulta jurídica passo a pass
 
 ## 2026-12-03 (Como trabalhamos 09h00)
 avenca-pt-mulher-eletricos.jpg (photo-1562250883-5b8fa0be26ab, «Em Portugal») + avenca-paris-homem-parede.jpg (photo-1788999459297-3ee217645618, «Em Paris»), imagem dividida pedida pelo Dr. Miguel (portuguesa em Portugal, português em Paris); não usadas: avenca-mulher-oculos-documentos.jpg, avenca-pt-mulher-telefone-rua.jpg, avenca-pt-mulher-azulejos.jpg, avenca-paris-homem-torre.jpg, avenca-paris-homem-frente-torre.jpg, avenca-mulher-telefone-sorriso.jpg, avenca-mulher-secretaria-telemovel.jpg (portátil com logótipo), avenca-mulher-fato-papeis.jpg; NÃO usar (já usadas antes, descarregadas por engano): avenca-mulher-telefone-janela.jpg (= consulta-mulher-telefone-janela.jpg), avenca-mulher-telefone-computador.jpg (= reelpesq-cand10.jpg)
+
+SUBSTITUÍDA a pedido do Dr. Miguel (3 dez., 08h40): a imagem das 09h00 usa avenca-pt-paris-montagem.jpg (imagem enviada por ele, recortada sem os dizeres nem a bandeira); as fotos avenca-pt-mulher-eletricos.jpg e avenca-paris-homem-parede.jpg ficam por usar.
