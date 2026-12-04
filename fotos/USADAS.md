@@ -109,3 +109,6 @@ Diapositivo 11 (3 dez., fotografia enviada pelo Dr. Miguel): av8-miguel-fecho-re
 consulta-mulher-frente-portatil.jpg (imagem do anúncio); não usadas: consulta-mulher-blazer-portatil.jpg (modelo desfocada, livro com rosto em primeiro plano), consulta-mulher-casaco-portatil.jpg (expressão aborrecida), consulta-mulher-loura-portatil.jpg, consulta-mulher-sofa-portatil.jpg
 - 2026-12-03 (12h55): fotografias oficiais do Dr. Miguel guardadas (miguel-oficial-secretaria/retrato/emigrantes.jpg); fecho do carrossel das 20h (Leonor) refeito com miguel-oficial-secretaria.jpg; Reels (modelos/reels-pesquisa/gen.py e reels/kit/marca.py) passam a usar a mesma fotografia.
 - 2026-12-04 · senhorio-agua-mulher-torneira.jpg · despedimento-mulher-portatil.jpg · condominio-mulher-elevador.jpg · viacao-mulher-carro-cabeca.jpg
+
+## 2026-12-04 (Como trabalhamos 09h00 · acidentes de trabalho)
+acidtrab-fisioterapia-braco.jpg (photo-1772122028843, capa: fisioterapia ao braço); miguel-oficial-secretaria.jpg no fecho. Não usadas: acidtrab-mulher-cotovelo-dor.jpg (photo-1768839722722, top curto, pouco profissional), acidtrab-mulher-capacete.jpg (photo-1618674622492, a sorrir, horizontal).
