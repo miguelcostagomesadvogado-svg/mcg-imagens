@@ -52,7 +52,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Legenda: explicar a ideia (não ter de contar tudo de novo a cada problema), listar os 8 nomes e o valor anual de cada um (Essential 240 €; Essential Plus Videoconferência 480 €; Certified Translations 600 €; Personal Lawyer Premium 1.200 € ou 12 × 130 €; Premium Emigrantes 1.200 € ou 12 × 130 €; Super Premium 5.000 €; Super Premium Emigrantes 5.000 €; Tailor-Made sob proposta). «Nos próximos dias, explicamos cada um.»
 - Hashtags: #avença #advogado #apoiojurídico · Comentário: «Sabia que era possível ter um advogado por avença? Sim ou não?»
 
-### 3. [ ] sex 4 dez · CARROSSEL · ÁREAS — Acidentes de trabalho
+### 3. [x] 2026-12-04 agenda/2026-12-04-0900-como-trabalhamos-acidentes-de-trabalho.json · sex 4 dez · CARROSSEL · ÁREAS — Acidentes de trabalho
 - S1 (foto: trabalhadora com braço ao peito ou em fisioterapia, ar sério): «Acidente de trabalho. **Como acompanhamos o seu caso.**»
 - S2: Os acidentes de trabalho correm no Tribunal do Trabalho, com regras próprias. A seguradora não decide sozinha o que lhe é devido.
 - S3: O que reunir: participação do acidente, relatórios e boletins de alta, recibos de vencimento, despesas de deslocação e de saúde.
