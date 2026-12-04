@@ -112,3 +112,6 @@ consulta-mulher-frente-portatil.jpg (imagem do anúncio); não usadas: consulta-
 
 ## 2026-12-04 (Como trabalhamos 09h00 · acidentes de trabalho)
 acidtrab-fisioterapia-braco.jpg (photo-1772122028843, capa: fisioterapia ao braço); miguel-oficial-secretaria.jpg no fecho. Não usadas: acidtrab-mulher-cotovelo-dor.jpg (photo-1768839722722, top curto, pouco profissional), acidtrab-mulher-capacete.jpg (photo-1618674622492, a sorrir, horizontal).
+
+## 2026-12-05 (07h00 · carrossel «O Advogado comenta», 4 notícias)
+comenta5-capa-mulher-telemovel-b.jpg (photo-1599149535927, capa); comenta5-textil-mulher-costura.jpg (photo-1626784579980); comenta5-chaves-mulher-recebe.jpg (photo-1782332315764); comenta5-emigrar-mulher-aeroporto.jpg (photo-1603792835233); comenta5-conduzir-mulher-volante.jpg (photo-1529926290624); miguel-oficial-secretaria.jpg no fecho. Não usadas: comenta5-capa-mulher-telemovel-a.jpg (a rir, não condiz com notícias), comenta5-emigrar-mulher-mala-rua.jpg (de costas, escura); comenta5-chaves-mao-dinheiro.jpg e comenta5-conduzir-mulher-dia.jpg já tinham sido usadas noutras peças.
