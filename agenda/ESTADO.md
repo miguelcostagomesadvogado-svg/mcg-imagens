@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-04 18:01 (Lisboa)
-Publicadas nesta execução: 2026-12-04-1800-mito-elevador-condominio.json
+Última execução: 2026-12-04 20:02 (Lisboa)
+Publicadas nesta execução: 2026-12-04-2000-carrossel-catia-sem-seguro.json
