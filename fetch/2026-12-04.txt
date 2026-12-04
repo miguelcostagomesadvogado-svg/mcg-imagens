@@ -1,0 +1,4 @@
+senhorio-agua-mulher-torneira.jpg https://images.unsplash.com/photo-1756312177990-d771bfeaa030?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+despedimento-mulher-portatil.jpg https://images.unsplash.com/photo-1620809975674-10b8ff5f8e58?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+condominio-mulher-elevador.jpg https://images.unsplash.com/photo-1724360386348-63f04a157965?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+viacao-mulher-carro-cabeca.jpg https://images.unsplash.com/photo-1777293876067-68f7bed0e698?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
