@@ -1,0 +1,9 @@
+comenta5-capa-mulher-telemovel-a.jpg https://images.unsplash.com/photo-1573496782432-8690d8148c46?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-capa-mulher-telemovel-b.jpg https://images.unsplash.com/photo-1599149535927-36b3fc68a1d6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-textil-mulher-costura.jpg https://images.unsplash.com/photo-1626784579980-db39c1a13aa9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-chaves-mulher-recebe.jpg https://images.unsplash.com/photo-1782332315764-2f010d2a4974?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-emigrar-mulher-aeroporto.jpg https://images.unsplash.com/photo-1603792835233-f4f7c2497d4f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-emigrar-mulher-mala-rua.jpg https://images.unsplash.com/photo-1643216456371-555f8d1aa83f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-conduzir-mulher-volante.jpg https://images.unsplash.com/photo-1529926290624-b309403feeb6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-chaves-mao-dinheiro.jpg https://images.unsplash.com/photo-1742318592061-15c5f19e1e47?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+comenta5-conduzir-mulher-dia.jpg https://images.unsplash.com/photo-1584672202732-1308a6e909cf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
