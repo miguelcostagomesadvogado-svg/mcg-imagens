@@ -609,6 +609,7 @@ def mover(caminho, pasta):
 
 
 def estado(linhas):
+    linhas = list(linhas) + ([""] + NOTA_TOKEN if NOTA_TOKEN else [])
     with open(os.path.join(AGENDA, "ESTADO.md"), "w", encoding="utf-8") as f:
         f.write("# Estado da publicação automática\n\n" + "\n".join(linhas) + "\n")
 
@@ -637,12 +638,68 @@ def verificar():
     return ok
 
 
+NOTA_TOKEN = []
+
+
+def descobrir_conta():
+    """Só com o token, descobre a Página e o Instagram (aceita token de Página ou de utilizador).
+    Usado pela CJ1D: basta o segredo META_TOKEN_CJ1D; IG_USER_ID_CJ1D e FB_PAGE_ID_CJ1D passam a opcionais."""
+    global TOKEN, IG, PAGE
+    try:
+        d = pedido("GET", "debug_token", {"input_token": TOKEN}).get("data", {})
+    except ErroMeta:
+        d = {}
+    if (d.get("type") or "").upper() == "USER":
+        contas = pedido("GET", "me/accounts", {
+            "fields": "id,name,access_token,instagram_business_account{id,username}", "limit": 100}).get("data", [])
+        def pontos(c):
+            ig = (c.get("instagram_business_account") or {}).get("username", "")
+            nome = _norm(c.get("name", ""))
+            return (3 if PAGE and c.get("id") == PAGE else 0) + (2 if ig == "consultajuridica1dia" else 0) + \
+                   (1 if ("cj1d" in nome or "consulta juridica" in nome) else 0)
+        contas = sorted(contas, key=pontos, reverse=True)
+        if not contas or pontos(contas[0]) == 0:
+            nomes = ", ".join(c.get("name", "?") for c in contas) or "nenhuma"
+            raise ErroMeta(f"o token não dá acesso à Página CJ1D (Páginas visíveis: {nomes})")
+        c = contas[0]
+        TOKEN = c["access_token"]
+        PAGE = c["id"]
+        IG = IG or (c.get("instagram_business_account") or {}).get("id", "")
+        exp = d.get("expires_at") or 0
+        if exp:
+            NOTA_TOKEN.append(f"Atenção: o token é de utilizador e expira em {dt.datetime.fromtimestamp(exp, LX):%Y-%m-%d}. "
+                              "Convém trocá-lo por um token de Página (não expira).")
+    else:
+        eu = pedido("GET", "me", {"fields": "id,name,instagram_business_account{id,username}"})
+        PAGE = PAGE or eu.get("id", "")
+        IG = IG or (eu.get("instagram_business_account") or {}).get("id", "")
+    if not IG:
+        raise ErroMeta("a Página não tem uma conta profissional do Instagram associada")
+
+
+def _estado_ativo():
+    try:
+        with open(os.path.join(AGENDA, "ESTADO.md"), encoding="utf-8") as f:
+            return "Ligação à Meta: ATIVA" in f.read()
+    except OSError:
+        return False
+
+
 def main():
     modo = sys.argv[1] if len(sys.argv) > 1 else "publicar"
+    if CONTA_DIR and TOKEN and not (IG and PAGE):
+        try:
+            descobrir_conta()
+        except ErroMeta as e:
+            estado(["Ligação à Meta: COM ERRO", "", f"Última tentativa: {agora():%Y-%m-%d %H:%M} (Lisboa)", f"- {e}"])
+            print(f"Ligação à Meta com erro: {e}")
+            return
     if not (TOKEN and IG and PAGE):
+        sufixo = "_CJ1D" if CONTA_DIR else ""
         estado([
             "Ligação à Meta: NÃO CONFIGURADA",
             "",
+            f"Falta o segredo META_TOKEN{sufixo} no GitHub." if CONTA_DIR else
             "Faltam os segredos META_TOKEN, IG_USER_ID e FB_PAGE_ID no GitHub.",
             "As peças aprovadas ficam guardadas na agenda e saem quando a ligação estiver ativa.",
         ])
@@ -796,7 +853,7 @@ def main():
         linhas.append("Primeiro comentário NÃO publicado (a peça saiu): " + "; ".join(erros_coment))
     if glob.glob(os.path.join(AGENDA, "erros", "*.json")):
         linhas.append("Há peças em agenda/erros/ por resolver.")
-    if publicadas or erros or erros_coment:
+    if publicadas or erros or erros_coment or (CONTA_DIR and not _estado_ativo()):
         estado(linhas)
 
 
