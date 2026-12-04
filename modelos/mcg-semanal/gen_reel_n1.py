@@ -1,0 +1,46 @@
+"""Reel do MCG Semanal n.º 1: fotografia do tema em movimento lento de câmara (dois planos), gancho, botão Seguir e apelo final aos comentários."""
+import os, sys, subprocess, numpy as np
+from PIL import Image, ImageEnhance, ImageDraw
+REPO=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
+sys.path.insert(0, REPO+'/reels/kit'); sys.path.insert(0, REPO+'/modelos/reel-auto')
+import marca, hook
+W,H,FPS,DUR=1080,1920,30,15.0
+T=os.path.dirname(os.path.abspath(__file__))
+src=Image.open(REPO+'/fotos/comenta5-emigrar-mulher-mala-rua.jpg').convert('RGB')
+src=ImageEnhance.Brightness(src).enhance(1.22); src=ImageEnhance.Contrast(src).enhance(1.05)
+SW,SH=src.size
+# camadas
+hook.TOPO=330
+linhas,gaps,fundo=hook.desenhar('O que mudou na lei esta semana? Veja o resumo completo na legenda', 6, 62, 76, 'MCG SEMANAL · N.º 1', T+'/gancho.png')
+print('gancho',linhas,gaps,fundo)
+marca.seguir(T+'/seguir.png')
+marca.comentarios('Sabe que contrato coletivo se aplica ao seu trabalho?', T+'/fecho.png', topo=330, fundo_max=700)
+gancho=Image.open(T+'/gancho.png'); seguir=Image.open(T+'/seguir.png'); fecho=Image.open(T+'/fecho.png')
+# sombra no topo e na base para leitura
+grad=Image.new('RGBA',(W,H),(0,0,0,0)); gd=ImageDraw.Draw(grad)
+for y in range(0,420): gd.line((0,y,W,y),fill=(8,20,44,int(150*(1-y/420))))
+for y in range(1500,H): gd.line((0,y,W,y),fill=(8,20,44,int(170*((y-1500)/420))))
+def ease(t): return t*t*(3-2*t)
+def frame(cx,cy,z):
+    # z=1 -> enquadramento que cobre o ecrã; (cx,cy) centro em fração da imagem
+    sc=max(W/SW,H/SH)*z; cw,ch=W/sc,H/sc
+    x0=min(max(cx*SW-cw/2,0),SW-cw); y0=min(max(cy*SH-ch/2,0),SH-ch)
+    return src.transform((W,H),Image.AFFINE,(1/sc,0,x0,0,1/sc,y0),resample=Image.BICUBIC)
+out=T+'/base.mp4'
+p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','medium','-crf','23','-pix_fmt','yuv420p','-r',str(FPS),'-movflags','+faststart',out],stdin=subprocess.PIPE)
+N=int(DUR*FPS); CUT=int(7.0*FPS)
+for i in range(N):
+    t=i/FPS
+    if i<CUT:
+        u=i/CUT; im=frame(0.40+0.08*u, 0.60, 1.02+0.16*u)          # plano 1: aproxima-se devagar, da esquerda para o centro
+    else:
+        u=(i-CUT)/(N-CUT); im=frame(0.52-0.06*u, 0.70-0.05*u, 1.50+0.14*u)   # plano 2: mais perto das malas, a subir
+    im=im.convert('RGBA'); im.alpha_composite(grad)
+    if t<12.0:
+        a=min(1.0,max(0.0,(t-0.15)/0.35))*min(1.0,max(0.0,(12.0-t)/0.25))
+        g=gancho.copy(); g.putalpha(g.split()[3].point(lambda v:int(v*a))); im.alpha_composite(g)
+    else:
+        a=min(1.0,(t-12.0)/0.3); g=fecho.copy(); g.putalpha(g.split()[3].point(lambda v:int(v*a))); im.alpha_composite(g)
+    im.alpha_composite(seguir)
+    p.stdin.write(im.convert('RGB').tobytes())
+p.stdin.close(); p.wait(); print('base', p.returncode)

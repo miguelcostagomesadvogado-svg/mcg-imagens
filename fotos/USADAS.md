@@ -115,3 +115,6 @@ acidtrab-fisioterapia-braco.jpg (photo-1772122028843, capa: fisioterapia ao bra�
 
 ## 2026-12-05 (07h00 · carrossel «O Advogado comenta», 4 notícias)
 comenta5-capa-mulher-telemovel-b.jpg (photo-1599149535927, capa); comenta5-textil-mulher-costura.jpg (photo-1626784579980); comenta5-chaves-mulher-recebe.jpg (photo-1782332315764); comenta5-emigrar-mulher-aeroporto.jpg (photo-1603792835233); comenta5-conduzir-mulher-volante.jpg (photo-1529926290624); miguel-oficial-secretaria.jpg no fecho. Não usadas: comenta5-capa-mulher-telemovel-a.jpg (a rir, não condiz com notícias), comenta5-emigrar-mulher-mala-rua.jpg (de costas, escura); comenta5-chaves-mao-dinheiro.jpg e comenta5-conduzir-mulher-dia.jpg já tinham sido usadas noutras peças.
+
+## 2026-12-05 e 2026-12-06 (MCG Semanal n.º 1: carrossel de sábado 10h00 e Reel de domingo 19h30)
+comenta5-emigrar-mulher-mala-rua.jpg (photo-1643216456371, Reel de domingo, em movimento de câmara). O carrossel não leva fotografias de banco de imagens: usa a capa do n.º 1 (fotografia miguel_12 do Drive). Capa do PDF: miguel_12; editorial: miguel_07.
