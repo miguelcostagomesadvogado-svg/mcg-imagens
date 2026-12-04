@@ -28,7 +28,7 @@ S.append('<div class="photo" style="background-image:url(file://'+F+'comenta5-ca
 S.append(noticia('comenta5-textil-mulher-costura.jpg','center 28%','1 · INSOLVÊNCIA','Souberam da insolvência <em>por SMS.</em>',
  'Famalicão, 1&nbsp;dez.: os 43&nbsp;trabalhadores de uma têxtil foram avisados por mensagem, à noite.',
  'A insolvência não acaba, por si só, com os contratos de trabalho. Os salários, subsídios e compensações em dívida reclamam&#8209;se no processo, <b>dentro do prazo fixado na sentença.</b>',
- 'Código do Trabalho · Código da Insolvência'))
+ 'Código do Trabalho, art. 347.º · CIRE, art. 128.º'))
 S.append(noticia('comenta5-chaves-mulher-recebe.jpg','center 60%','2 · BURLAS','1.461 denúncias de <em>falso arrendamento.</em>',
  'PSP, 2&nbsp;dez.: de janeiro a outubro, as denúncias subiram cerca de 16%.',
  'Não pague sinal nem caução antes de visitar a casa e de confirmar, no registo predial, quem é o dono. Se for enganada, <b>apresente queixa depressa e avise logo o banco.</b>',
@@ -36,11 +36,11 @@ S.append(noticia('comenta5-chaves-mulher-recebe.jpg','center 60%','2 · BURLAS',
 S.append(noticia('comenta5-emigrar-mulher-aeroporto.jpg','center 40%','3 · EMIGRAÇÃO','Espanha volta a ser <em>o principal destino.</em>',
  'Observatório da Emigração, 2&nbsp;dez.: 11.514&nbsp;portugueses foram viver para Espanha em 2025.',
  'Quem vai viver para fora deve comunicar às Finanças a nova morada. Enquanto não o fizer, a mudança não conta perante o Fisco <b>e pode perder prazos sem dar por isso.</b>',
- 'Lei Geral Tributária'))
+ 'Lei Geral Tributária, art. 19.º'))
 S.append(noticia('comenta5-conduzir-mulher-volante.jpg','center 60%','4 · ESTRADA','Três condutores detidos <em>em três dias.</em>',
  'PSP, distrito de Braga, 2&nbsp;dez.: dois por álcool ao volante e um por recusar o teste.',
  'A partir de 1,2&nbsp;g/l, conduzir com álcool é crime. Além da pena, o tribunal proíbe de conduzir entre 3&nbsp;meses e 3&nbsp;anos. <b>Recusar o teste também é crime.</b>',
- 'Código Penal · Código da Estrada'))
+ 'Código Penal, arts. 292.º e 69.º'))
 S.append(photo('miguel-oficial-secretaria.jpg','center 30%')+"""<div class="bottom"><div class="lab">O ADVOGADO COMENTA</div>
 <h1 style="font-size:54px">Por trás de cada notícia <em>há direitos e prazos.</em></h1>"""+CONTACT+"""<div class="mini">Guarde e partilhe com quem precisa de saber.</div></div>""")
 P={f'0700-carrossel-{i}':doc(CSS,b+hud(i,AREA)+FOOT) for i,b in enumerate(S,1)}
