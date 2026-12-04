@@ -2,8 +2,8 @@
 
 Conta: Instagram @consultajuridica1dia e Página de Facebook CJ1D. Gestão 100% feita pelo Claude
 (pedido do Dr. Miguel Costa Gomes, 1 dez. 2026). Publicação pela mesma GitHub Action da MCG,
-com pasta própria (`cj1d/agenda/`) e segredos próprios (`META_TOKEN_CJ1D`, `IG_USER_ID_CJ1D`,
-`FB_PAGE_ID_CJ1D`). O estado da ligação fica em `cj1d/agenda/ESTADO.md`.
+com pasta própria (`cj1d/agenda/`) e segredo próprio `META_TOKEN_CJ1D` (os ids
+`IG_USER_ID_CJ1D` e `FB_PAGE_ID_CJ1D` são opcionais: o publicador descobre-os). O estado da ligação fica em `cj1d/agenda/ESTADO.md`.
 
 ## Posicionamento (diferente da MCG)
 - A CJ1D é a "linha branca" do escritório: respostas jurídicas simples, a baixo custo, para muita gente.
