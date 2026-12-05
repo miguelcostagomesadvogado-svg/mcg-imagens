@@ -44,6 +44,7 @@ Todas as peças (imagens, carrosséis e Reels, MCG e CJ1D) fecham com um apelo a
 - **Reel:** nos 2 a 3 segundos finais, uma caixa no ecrã com a pergunta e "Comente", ao lado do botão "Seguir @mcg.advogado"; a legenda fecha como acima.
 - A pergunta da legenda e a do primeiro comentário são diferentes entre si (a do primeiro comentário pode aprofundar a da legenda) e nunca repetidas de outra peça.
 - Mesmas regras do primeiro comentário: resposta de uma palavra, um número, sim/não ou uma opinião; nunca pedir o caso pessoal nem dados pessoais; sem convite ao contacto ("ligue", "envie mensagem", "fale connosco"), sem promessas, sem "especialista"; no máximo 1 emoji.
+- A legenda inteira não pode passar de 2.200 caracteres (limite do Instagram): contar o apelo no tamanho; se não couber, encurtar o texto, nunca tirar o apelo.
 - Enquanto os guias por palavra-chave estiverem desligados (secção abaixo), nunca "comente a palavra X para receber…".
 
 Resultado:
