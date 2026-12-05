@@ -31,3 +31,6 @@ Desde 1 dez. 2026 o Dr. Miguel não põe música nem publica nenhum Reel: os Ree
 
 ## Teste sem publicar
 Uma peça com `"tipo": "reel"` e `"teste": true` faz o publicador criar o contentor no Instagram e confirmar que o vídeo é aceite, sem publicar. Resultado em `agenda/testes/` (campo `teste_resultado`).
+
+## Apelo aos comentários no fim (5 dez. 2026)
+Obrigatório em todos os Reels: caixa final no ecrã com uma pergunta curta e "Comente", e a legenda a fechar com a pergunta e "Responda nos comentários." antes de "Guarde e partilhe.". Regras completas em `agenda/README.md`, secção "Apelo aos comentários no fim".

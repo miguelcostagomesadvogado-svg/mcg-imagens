@@ -35,6 +35,17 @@ Todos os carrosséis e imagens únicas levam o campo `comentario`, escolhido pel
 - Regras da OA: sem convite ao contacto (nada de "ligue", "envie mensagem", "fale connosco"), sem promessas, sem "especialista".
 - Português europeu, tom humano, sem vestígios de IA, no máximo 1 emoji, nunca igual à primeira frase da legenda nem repetido de outra peça.
 
+## Apelo aos comentários no fim — OBRIGATÓRIO (pedido do Dr. Miguel, 5 dez. 2026)
+
+Todas as peças (imagens, carrosséis e Reels, MCG e CJ1D) fecham com um apelo a comentar. Não substitui o primeiro comentário: junta-se a ele.
+
+- **Legenda:** a última linha antes do bloco de contactos é uma pergunta curta e fácil de responder, ligada ao tema, seguida de "Responda nos comentários." (ou variante natural: "Diga-nos nos comentários.", "Conte nos comentários."). Na linha seguinte fica "Guarde e partilhe." Exemplo: "Sabia que a pensão de alimentos pode ser atualizada todos os anos? Responda nos comentários.\n\nGuarde e partilhe."
+- **Carrossel:** o último diapositivo leva também, em destaque, uma linha "Comente:" com a mesma pergunta (ou versão mais curta), junto de "Guarde e partilhe".
+- **Reel:** nos 2 a 3 segundos finais, uma caixa no ecrã com a pergunta e "Comente", ao lado do botão "Seguir @mcg.advogado"; a legenda fecha como acima.
+- A pergunta da legenda e a do primeiro comentário são diferentes entre si (a do primeiro comentário pode aprofundar a da legenda) e nunca repetidas de outra peça.
+- Mesmas regras do primeiro comentário: resposta de uma palavra, um número, sim/não ou uma opinião; nunca pedir o caso pessoal nem dados pessoais; sem convite ao contacto ("ligue", "envie mensagem", "fale connosco"), sem promessas, sem "especialista"; no máximo 1 emoji.
+- Enquanto os guias por palavra-chave estiverem desligados (secção abaixo), nunca "comente a palavra X para receber…".
+
 Resultado:
 - `publicado/`: peças publicadas, com os ids de cada rede em `feito`.
 - `erros/`: peças que falharam 3 vezes (o erro fica no campo `erros`).
