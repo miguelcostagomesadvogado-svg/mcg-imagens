@@ -22,7 +22,7 @@ Legendas em `modelos/reel-lei/legendas.md`.
 Decisões do Dr. Miguel (5 dez. 2026, ao aprovar o 1.º exemplo: «Adorei, finalmente!»):
 - Temas penais com protagonista masculino (a maior parte dos arguidos são homens); texto no masculino. Nunca associar uma etnia ao crime.
 - Botão «Seguir» em baixo, à esquerda (y 1428), por cima da zona da legenda do Instagram; o texto acaba em y 1400.
-- Sempre que possível, o Reel inteiro com o mesmo protagonista (vários trechos e enquadramentos do mesmo plano; `espelho` para reaproveitar um trecho no fecho).
+- VÁRIAS CENAS (Dr. Miguel, 5 dez. 2026, depois de ver os três primeiros: o da arguida «estava muito melhor, com várias cenas»): cada Reel usa 4 a 5 planos DIFERENTES (cenas distintas: telefone, sala à noite, cama com portátil, janela…), todos coerentes com o tema e com o género do texto; podem ser pessoas diferentes. Nunca fazer o Reel todo com o mesmo plano. Referência: reels/lei/2026-12-05-arguida-silencio.mp4.
 
 ## Variante «Como trabalhamos» (modo passos)
 Mesma estética, com `"passos"` (6 pares [título, subtítulo], 2 por bloco), `"titulo_passos"` (ex.: «O QUE ACONTECE A SEGUIR») e
@@ -44,7 +44,7 @@ Ao fim de 3 dias, lista ordenada ao Dr. Miguel; ele partilha os melhores com tod
   texto no género da protagonista; temas tristes sem pessoas a rir; sem marcas, matrículas ou bandeiras.
 - Vídeos: só Mixkit com «Mixkit Stock Video Free License» (confirmar na página; quase metade é «Restricted»). Banco em `videos/BANCO.md`
   (ficheiro, id, pessoa, ambiente, temas a que serve). Nos Reels de teste pode-se reutilizar um plano noutro Reel, nunca no mesmo dia.
-  Sempre que possível, um só protagonista por Reel (trechos e enquadramentos diferentes do mesmo plano; `espelho` no fecho).
+  Cada Reel com 4 a 5 cenas diferentes (planos distintos), coerentes com o tema e o género; nunca o Reel todo com o mesmo plano.
 - Horas: 09:10, 10:30, 11:50, 13:10, 14:30, 15:50, 17:10, 18:30, 19:50, 21:10. Ficheiros `agenda/AAAA-MM-DD-HHMM-reel-teste-<slug>.json`.
 - Legenda: gancho; o texto (Mito ou lei?: o erro comum, a regra com os artigos confirmados, a exceção; Como trabalhamos: os 6 passos);
   pergunta + «Responda nos comentários.»; «Guarde e partilhe.»; bloco de contactos; nota; exatamente 5 hashtags. Primeiro comentário diferente
