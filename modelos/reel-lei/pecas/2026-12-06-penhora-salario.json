@@ -1,0 +1,53 @@
+{
+  "area": "DÍVIDAS",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 0.3,
+      "luz": 1.0,
+      "x": 0.32
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-5.mp4",
+      "inicio": 1.5,
+      "luz": 1.3,
+      "x": 0.55
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-1.mp4",
+      "inicio": 5.0,
+      "luz": 1.1
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-6.mp4",
+      "inicio": 3.0,
+      "luz": 1.2,
+      "x": 0.72
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 8.0,
+      "luz": 1.0,
+      "x": 0.56
+    }
+  ],
+  "gancho": [
+    "Uma dívida",
+    "pode levar",
+    "*o salário todo?*"
+  ],
+  "mito": "Com uma penhora, fico sem ordenado.",
+  "lei": "*Dois terços* da parte líquida do salário *são impenhoráveis*, por regra.",
+  "lei_fonte": "Código de Processo Civil, artigo 738.º, n.º 1",
+  "atencao": "Esta proteção tem um *limite máximo*: o valor de três salários mínimos.",
+  "atencao_fonte": "Código de Processo Civil, artigo 738.º, n.º 3",
+  "pergunta": "Conhecia esta proteção? Sim ou não?",
+  "saida": "reels/lei/2026-12-06-penhora-salario.mp4"
+}

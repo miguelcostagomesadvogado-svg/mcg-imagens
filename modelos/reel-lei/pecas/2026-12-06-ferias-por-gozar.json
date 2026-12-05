@@ -1,0 +1,53 @@
+{
+  "area": "TRABALHO",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-novo-2.mp4",
+      "inicio": 6.0,
+      "luz": 1.3
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 9.0,
+      "luz": 1.0,
+      "x": 0.56
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-5.mp4",
+      "inicio": 3.0,
+      "luz": 1.0,
+      "x": 0.72
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-7.mp4",
+      "inicio": 5.0,
+      "luz": 1.1,
+      "x": 0.45
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 2.0,
+      "luz": 1.0,
+      "x": 0.32
+    }
+  ],
+  "gancho": [
+    "Férias por gozar",
+    "no fim do contrato",
+    "*ficam perdidas?*"
+  ],
+  "mito": "Se não gozei as férias, perdi o direito a elas.",
+  "lei": "Quando o contrato acaba, o trabalhador tem direito a receber *a retribuição de férias e o subsídio.*",
+  "lei_fonte": "Código do Trabalho, artigo 245.º, n.º 1",
+  "atencao": "Confira estas parcelas nas *contas finais* antes de assinar a quitação.",
+  "atencao_fonte": "Código do Trabalho, artigo 245.º",
+  "pergunta": "Já saiu de um emprego com férias por gozar?",
+  "saida": "reels/lei/2026-12-06-ferias-por-gozar.mp4"
+}

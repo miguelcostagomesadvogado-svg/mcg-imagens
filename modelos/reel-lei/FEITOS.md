@@ -2,3 +2,13 @@
 - 2026-12-05 · 19:50 · arguido-silencio · Mito ou lei? · penal · direito ao silêncio do arguido (CPP 61.º e 343.º) · 4701
 - 2026-12-05 · 20:10 · ct-arrendamento · Como trabalhamos · arrendamento · inquilino que não paga · 39790
 - 2026-12-05 · 20:30 · arguida-silencio · Mito ou lei? · penal · direito ao silêncio (versão com senhora, pedida pelo Dr. Miguel) · 39790 51406 51404 51399
+- 2026-12-06 · 09:10 · penhora-salario · Mito ou lei? · dívidas · 2026-12-05-novo-4 2026-12-05-rt-5 2026-12-05-novo-1 2026-12-05-rt-6 2026-12-05-rt-2
+- 2026-12-06 · 10:30 · ct-avenca-essential · Como trabalhamos · avença essential · 2026-12-05-rt-2 2026-12-05-novo-5 2026-12-05-rt-8 2026-12-05-novo-4 2026-12-05-rt-4
+- 2026-12-06 · 11:50 · heranca-sem-testamento · Mito ou lei? · heranças · 2026-12-05-homem-1 2026-12-05-homem-7 2026-12-05-rt-10 2026-12-05-homem-1 2026-12-05-rt-11
+- 2026-12-06 · 13:10 · faturas-prescricao · Mito ou lei? · consumo · 2026-12-05-novo-4 2026-12-05-novo-2 2026-12-05-rt-5 2026-12-05-rt-4 2026-12-05-rt-2
+- 2026-12-06 · 14:30 · gravar-conversa · Mito ou lei? · penal · 2026-12-05-homem-1 2026-12-05-rt-12 2026-12-05-homem-7 2026-12-05-homem-1 2026-12-05-rt-11
+- 2026-12-06 · 15:50 · ct-acidente-viacao · Como trabalhamos · acidentes de viação · 2026-12-05-rt-2 2026-12-05-rt-8 2026-12-05-novo-3 2026-12-05-novo-4 2026-12-05-rt-6
+- 2026-12-06 · 17:10 · ferias-por-gozar · Mito ou lei? · trabalho · 2026-12-05-novo-2 2026-12-05-rt-2 2026-12-05-novo-5 2026-12-05-rt-7 2026-12-05-novo-4
+- 2026-12-06 · 18:30 · abandono-trabalho · Mito ou lei? · trabalho · 2026-12-05-rt-10 2026-12-05-homem-1 2026-12-05-rt-12 2026-12-05-homem-7 2026-12-05-rt-9
+- 2026-12-06 · 19:50 · alimentos-aos-pais · Mito ou lei? · família · 2026-12-05-rt-6 2026-12-05-novo-1 2026-12-05-rt-2 2026-12-05-rt-8 2026-12-05-novo-4
+- 2026-12-06 · 21:10 · ct-avenca-premium · Como trabalhamos · premium · 2026-12-05-novo-4 2026-12-05-novo-5 2026-12-05-rt-2 2026-12-05-rt-8 2026-12-05-rt-4
