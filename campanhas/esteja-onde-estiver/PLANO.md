@@ -19,6 +19,7 @@ Uma campanha, dois conjuntos de anúncios com orçamento próprio e vitalício, 
 - Total: 30,00 € (limite máximo; o orçamento vitalício não deixa passar).
 - Objetivo: Tráfego, otimizado para visualizações da página de destino (com botão para o site, a Meta não deixa otimizar para visitas ao perfil). Métricas: custo por visita à página da consulta e, à parte, seguidores trazidos (custo por seguidor, skill «anuncios-meta-mcg»).
 - Posicionamentos: Instagram (feed, explorar) e Facebook (feed).
+- Horário dos anúncios (programação, só possível com orçamento vitalício), segundo os horários de maior atividade vistos no Metricool (agenda/README.md, 5 dez. 2026): todos os dias das 10h00 às 13h00 e das 17h00 às 22h00. Conjunto Portugal na hora de Lisboa; conjunto Emigrantes na «hora do espectador», para apanhar as mesmas horas no país onde cada pessoa vive.
 - Botão: «Saber mais» → https://mcgadvogado.pt/consulta-juridica.html?utm_source=meta&utm_medium=anuncio&utm_campaign=esteja-onde-estiver (decisão do Dr. Miguel, 5 dez. 2026). Nunca «Enviar mensagem», «Ligar» nem «Marcar».
 - Público Emigrantes: usar o público guardado com esse nome; se não existir, criá-lo e guardá-lo como «Emigrantes»: portugueses a viver fora (França, Suíça, Luxemburgo, Reino Unido, Alemanha, Bélgica, Espanha), língua portuguesa, 25–65+.
 
