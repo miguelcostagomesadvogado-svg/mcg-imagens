@@ -146,6 +146,11 @@ def ig_publicar(peca):
 def ig_contentor_reel(peca, leg):
     """Cria o contentor do Reel no Instagram e espera que o vídeo fique processado (até ~10 min)."""
     dados = {"media_type": "REELS", "video_url": url_imagem(peca["video"]), "caption": leg, "share_to_feed": "true"}
+    if peca.get("reel_teste"):
+        # Reel de teste (decisão do Dr. Miguel, 5 dez. 2026): só é mostrado a quem não segue a conta e não aparece
+        # no perfil. Passagem ao perfil MANUAL: é o Dr. Miguel que carrega em «Partilhar com todos» na aplicação.
+        dados.pop("share_to_feed")
+        dados["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
     if peca.get("capa_ms") is not None:
         dados["thumb_offset"] = str(int(peca["capa_ms"]))
     c = pedido("POST", f"{IG}/media", dados)["id"]
@@ -597,6 +602,57 @@ def responder_aprovadas():
     return feitas
 
 
+# ---------- métricas dos Reels de teste ----------
+
+METRICAS_REEL = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time"]
+
+
+def metricas_reels_teste():
+    """Vai buscar as métricas dos Reels de teste publicados há 6 h a 7 dias (no máximo de 3 em 3 horas por Reel)
+    e guarda-as na própria peça (campo "metricas"), para o relatório diário ordenado."""
+    for caminho in sorted(glob.glob(os.path.join(AGENDA, "publicado", "*.json"))):
+        with open(caminho, encoding="utf-8") as f:
+            peca = json.load(f)
+        mid = (peca.get("feito") or {}).get("instagram")
+        if not (peca.get("reel_teste") and mid and peca.get("publicado_em")):
+            continue
+        try:
+            pub = dt.datetime.strptime(peca["publicado_em"], "%Y-%m-%d %H:%M").replace(tzinfo=LX)
+        except ValueError:
+            continue
+        idade_h = (agora() - pub).total_seconds() / 3600
+        if not 6 <= idade_h <= 24 * 7:
+            continue
+        ant = (peca.get("metricas") or {}).get("em")
+        if ant:
+            try:
+                if (agora() - dt.datetime.strptime(ant, "%Y-%m-%d %H:%M").replace(tzinfo=LX)).total_seconds() < 3 * 3600:
+                    continue
+            except ValueError:
+                pass
+        valores, lista = {}, list(METRICAS_REEL)
+        while lista:
+            try:
+                r = pedido("GET", f"{mid}/insights", {"metric": ",".join(lista)})
+                for m in r.get("data", []):
+                    v = (m.get("values") or [{}])[0].get("value", m.get("total_value", {}).get("value"))
+                    valores[m["name"]] = v
+                break
+            except ErroMeta as e:
+                # uma métrica não suportada faz falhar o pedido todo: tira a última e tenta de novo
+                print(f"Métricas {os.path.basename(caminho)}: {e}")
+                lista.pop()
+        if not peca.get("link"):
+            try:
+                peca["link"] = pedido("GET", mid, {"fields": "permalink"}).get("permalink", "")
+            except ErroMeta:
+                pass
+        valores["em"] = f"{agora():%Y-%m-%d %H:%M}"
+        valores["horas"] = round(idade_h)
+        peca["metricas"] = valores
+        guardar(caminho, peca)
+
+
 # ---------- ciclo principal ----------
 
 def ler_hora(txt):
@@ -874,6 +930,10 @@ def main():
         recolher_perguntas()
     except Exception as e:  # a recolha nunca pode travar a publicação
         print(f"Perguntas: erro {e}")
+    try:
+        metricas_reels_teste()
+    except Exception as e:  # as métricas nunca podem travar a publicação
+        print(f"Métricas dos Reels de teste: erro {e}")
     for func in (responder_aprovadas, recolher_comentarios):
         try:
             func()
