@@ -22,7 +22,7 @@ Legendas em `modelos/reel-lei/legendas.md`.
 Decisões do Dr. Miguel (5 dez. 2026, ao aprovar o 1.º exemplo: «Adorei, finalmente!»):
 - Temas penais com protagonista masculino (a maior parte dos arguidos são homens); texto no masculino. Nunca associar uma etnia ao crime.
 - Botão «Seguir» em baixo, à esquerda (y 1428), por cima da zona da legenda do Instagram; o texto acaba em y 1400.
-- VÁRIAS CENAS (Dr. Miguel, 5 dez. 2026, depois de ver os três primeiros: o da arguida «estava muito melhor, com várias cenas»): cada Reel usa 4 a 5 planos DIFERENTES (cenas distintas: telefone, sala à noite, cama com portátil, janela…), todos coerentes com o tema e com o género do texto; podem ser pessoas diferentes. Nunca fazer o Reel todo com o mesmo plano. Referência: reels/lei/2026-12-05-arguida-silencio.mp4.
+- VÁRIAS CENAS (Dr. Miguel, 5 dez. 2026, depois de ver os três primeiros: o da arguida «estava muito melhor, com várias cenas»): cada Reel usa 4 a 5 planos DIFERENTES (cenas distintas: telefone, sala à noite, cama com portátil, janela…), todos coerentes com o tema e com o género do texto; podem ser pessoas diferentes. Nunca fazer o Reel todo com o mesmo plano. REEL-MODELO PARA TODOS (Dr. Miguel, 5 dez. 2026): reels/lei/2026-12-05-arguida-silencio.mp4 (peça pecas/2026-12-05-arguida-silencio.json), com o botão «Seguir» em baixo à esquerda: cenas diferentes, senhoras, texto no feminino.
 
 ## Variante «Como trabalhamos» (modo passos)
 Mesma estética, com `"passos"` (6 pares [título, subtítulo], 2 por bloco), `"titulo_passos"` (ex.: «O QUE ACONTECE A SEGUIR») e
