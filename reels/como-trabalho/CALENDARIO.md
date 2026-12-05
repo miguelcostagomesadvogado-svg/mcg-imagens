@@ -1,5 +1,7 @@
 # Reels «Como trabalho» — calendário (decidido a 20 nov. 2026)
 
+**SÉRIE CANCELADA a 5 dez. 2026 (decisão do Dr. Miguel): não gerar, não agendar nem acrescentar Reels desta série. A tarefa agendada «Reels Como trabalhamos» foi desligada. Vão ser feitos Reels novos, noutro formato.**
+
 Um Reel de 2 em 2 dias, para não cansar (são parecidos entre si). Desde 1 dez. 2026 o Claude põe a
 música (modelos/reel-auto/por_musica.py, ficheiro *-musica.mp4) e o Reel SAI SOZINHO às 19h30 pela agenda
 (tipo reel, Instagram e Facebook), com a legenda e o primeiro comentário de `modelos/reels-pesquisa/legendas.json`.
