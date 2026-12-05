@@ -27,3 +27,32 @@ Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado
 #Portugal #DefendaOsSeusDireitos #DireitoPenal #arguido #direitos
 
 Primeiro comentário: Ficar em silêncio ou explicar tudo logo: o que faria? 🤔
+
+## 2026-12-05 · ct-arrendamento (Como trabalhamos)
+
+O inquilino deixou de pagar a renda e não sabe por onde começar?
+
+Antes do primeiro passo, é bom saber como tudo se processa:
+
+1. Contacto por WhatsApp, telefone ou e-mail.
+2. Atendimento: indicamos os documentos a enviar.
+3. Pagamento da consulta, por cartão, MB WAY ou transferência.
+4. Envio dos documentos: contrato e recibos de renda.
+5. Parecer escrito, com a posição, as opções e o passo seguinte.
+6. Esclarecimento de dúvidas, se precisar, por videochamada, WhatsApp ou presencialmente.
+
+Já teve um inquilino que deixou de pagar? Responda nos comentários.
+
+Guarde e partilhe.
+
+Miguel Costa Gomes · Advogado · C.P. 11209P
++20 anos de experiência como Advogado
+E-mail: miguelcostagomes-11209P@adv.oa.pt
+Telefone / WhatsApp: +351 960 225 890
+Contacto presencial ou por videoconferência (WhatsApp)
+
+Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado.
+
+#Portugal #DefendaOsSeusDireitos #arrendamento #senhorio #rendas
+
+Primeiro comentário: Senhorio ou inquilino: de que lado está mais vezes?
