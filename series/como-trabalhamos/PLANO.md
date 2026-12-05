@@ -2,7 +2,7 @@
 
 Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório trabalha, em que áreas, a consulta jurídica e cada uma das avenças, bem explicada.
 
-- **Feed (carrossel ou imagem única):** uma peça por dia às **09h00**, Instagram e Facebook, publicada automaticamente pela tarefa «Série Como trabalhamos» (lê este ficheiro, faz a peça do dia, agenda-a em `agenda/` com `"aprovado": true`).
+- **Feed (carrossel ou imagem única):** uma peça por dia às **10h00** (ao sábado às **11h00**, porque às 10h00 sai o MCG Semanal; decisão do Dr. Miguel de 5 dez. 2026, para apanhar o pico do Facebook às 10h; até 5 dez. saía às 09h00), Instagram e Facebook, publicada automaticamente pela tarefa «Série Como trabalhamos» (lê este ficheiro, faz a peça do dia, agenda-a em `agenda/` com `"aprovado": true`).
 - **Reels:** um de 2 em 2 dias (dias ímpares), feitos com `modelos/reels-pesquisa/gen.py` a partir de `reels.json` desta pasta; enviados ao Dr. Miguel às 19h13 com legenda e primeiro comentário; é ele que junta a música e publica à mão (decisão de 20 nov. 2026).
 - Estado de cada peça: `[ ]` por fazer · `[x] AAAA-MM-DD agenda/<ficheiro>` feita. A tarefa marca-as.
 - Quando faltarem 5 peças, a tarefa acrescenta mais 14 no fim, com o mesmo equilíbrio (avenças, consulta, áreas, forma de trabalhar), ângulos novos e sem repetir nenhuma ideia desta lista.
@@ -36,7 +36,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 
 ---
 
-## Calendário do feed (09h00)
+## Calendário do feed (10h00; sábado 11h00)
 
 ### 1. [x] 2026-12-02 agenda/2026-12-02-0900-como-trabalhamos-consulta-passo-a-passo.json · qua 2 dez · CARROSSEL · CONSULTA JURÍDICA — «Como funciona a consulta, passo a passo»
 - S1 (foto: senhora ao telemóvel, ar decidido): «Precisa de um advogado. **O que acontece depois do primeiro contacto?**» · DESLIZE
