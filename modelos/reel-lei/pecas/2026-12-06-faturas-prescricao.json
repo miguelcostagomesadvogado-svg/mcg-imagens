@@ -1,0 +1,53 @@
+{
+  "area": "CONSUMO",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 6.0,
+      "luz": 1.0,
+      "x": 0.45
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-2.mp4",
+      "inicio": 2.0,
+      "luz": 1.3
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-5.mp4",
+      "inicio": 7.0,
+      "luz": 1.3,
+      "x": 0.55
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-4.mp4",
+      "inicio": 8.0,
+      "luz": 1.1,
+      "x": 0.38
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 5.5,
+      "luz": 1.0,
+      "x": 0.56
+    }
+  ],
+  "gancho": [
+    "Uma fatura antiga",
+    "da luz ou da água",
+    "*ainda se paga?*"
+  ],
+  "mito": "Uma fatura de serviços paga-se sempre, seja de quando for.",
+  "lei": "O direito a cobrar o preço do serviço *prescreve seis meses* depois de ser prestado.",
+  "lei_fonte": "Lei n.º 23/96, artigo 10.º, n.º 1",
+  "atencao": "Guarde as *faturas* e os *comprovativos* dos pagamentos feitos.",
+  "atencao_fonte": "Lei dos serviços públicos essenciais",
+  "pergunta": "Já recebeu uma fatura muito antiga?",
+  "saida": "reels/lei/2026-12-06-faturas-prescricao.mp4"
+}

@@ -1,0 +1,54 @@
+{
+  "area": "HERANÇAS",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-homem-1.mp4",
+      "inicio": 0.2,
+      "luz": 1.0,
+      "x": 0.76
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-7.mp4",
+      "inicio": 2.0,
+      "luz": 1.0,
+      "x": 0.66
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-10.mp4",
+      "inicio": 2.0,
+      "luz": 1.0,
+      "x": 0.48
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-1.mp4",
+      "inicio": 7.5,
+      "luz": 0.95,
+      "x": 0.76
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-11.mp4",
+      "inicio": 1.0,
+      "luz": 1.0,
+      "x": 0.42
+    }
+  ],
+  "gancho": [
+    "Sem testamento,",
+    "a herança vai",
+    "*para o Estado?*"
+  ],
+  "mito": "Quem morre sem testamento deixa a herança toda ao Estado.",
+  "lei": "A lei chama primeiro *o cônjuge e os descendentes*, depois ascendentes, irmãos e outros parentes.",
+  "lei_fonte": "Código Civil, artigo 2133.º",
+  "atencao": "O Estado *só herda* se não houver cônjuge nem parentes sucessíveis.",
+  "atencao_fonte": "Código Civil, artigo 2152.º",
+  "pergunta": "Já pensou em fazer testamento?",
+  "saida": "reels/lei/2026-12-06-heranca-sem-testamento.mp4"
+}

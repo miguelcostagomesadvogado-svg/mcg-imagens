@@ -1,0 +1,54 @@
+{
+  "area": "PENAL",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-homem-1.mp4",
+      "inicio": 3.6,
+      "luz": 1.0,
+      "x": 0.76
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-12.mp4",
+      "inicio": 1.0,
+      "luz": 1.0,
+      "x": 0.45
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-7.mp4",
+      "inicio": 6.0,
+      "luz": 1.0,
+      "x": 0.42
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-1.mp4",
+      "inicio": 11.0,
+      "luz": 0.95,
+      "x": 0.74
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-11.mp4",
+      "inicio": 5.0,
+      "luz": 1.0,
+      "x": 0.42
+    }
+  ],
+  "gancho": [
+    "Gravar",
+    "uma conversa",
+    "*é sempre legal?*"
+  ],
+  "mito": "Se a conversa é comigo, posso gravá-la à vontade.",
+  "lei": "Gravar sem consentimento palavras *não destinadas ao público* é crime, *mesmo que lhe sejam dirigidas.*",
+  "lei_fonte": "Código Penal, artigo 199.º, n.º 1, alínea a)",
+  "atencao": "*Usar* essa gravação também é crime, mesmo que tenha sido feita licitamente.",
+  "atencao_fonte": "Código Penal, artigo 199.º, n.º 1, alínea b)",
+  "pergunta": "Achava que gravar era sempre permitido?",
+  "saida": "reels/lei/2026-12-06-gravar-conversa.mp4"
+}

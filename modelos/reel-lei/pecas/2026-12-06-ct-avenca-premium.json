@@ -1,0 +1,76 @@
+{
+  "area": "PREMIUM",
+  "titulo_passos": "O QUE INCLUI",
+  "tempos": [
+    3.3,
+    3.6,
+    3.6,
+    3.6,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 3.5,
+      "luz": 1.0,
+      "x": 0.36
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-5.mp4",
+      "inicio": 4.0,
+      "luz": 1.0,
+      "x": 0.72
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 1.5,
+      "luz": 1.0,
+      "x": 0.56
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-8.mp4",
+      "inicio": 9.0,
+      "luz": 1.3,
+      "x": 0.58
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-4.mp4",
+      "inicio": 11.0,
+      "luz": 1.1,
+      "x": 0.38
+    }
+  ],
+  "gancho": [
+    "Um advogado",
+    "pessoal, cerca de",
+    "*2 horas por mês*"
+  ],
+  "passos": [
+    [
+      "Cerca de 2 horas por mês",
+      "Em blocos de 15 minutos"
+    ],
+    [
+      "Até 4 chamadas por mês",
+      "Agendadas"
+    ],
+    [
+      "Uma carta por mês",
+      "Até 2 páginas"
+    ],
+    [
+      "Reuniões e videochamadas",
+      "Contam nas 2 horas"
+    ],
+    [
+      "Só o titular",
+      "Avença individual"
+    ],
+    [
+      "Redução de 30 %",
+      "Nos honorários fixos"
+    ]
+  ],
+  "pergunta": "Um advogado pessoal fazia-lhe sentido?",
+  "saida": "reels/lei/2026-12-06-ct-avenca-premium.mp4"
+}

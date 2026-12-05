@@ -1,0 +1,53 @@
+{
+  "area": "FAMÍLIA",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-rt-6.mp4",
+      "inicio": 1.0,
+      "luz": 1.2,
+      "x": 0.72
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-1.mp4",
+      "inicio": 1.0,
+      "luz": 1.1
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 7.5,
+      "luz": 1.0,
+      "x": 0.56
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-8.mp4",
+      "inicio": 1.0,
+      "x": 0.58,
+      "luz": 1.35
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 6.0,
+      "x": 0.45,
+      "luz": 1.0
+    }
+  ],
+  "gancho": [
+    "Os filhos",
+    "têm de ajudar",
+    "*os pais?*"
+  ],
+  "mito": "Ajudar os pais é uma questão de consciência, não de lei.",
+  "lei": "Os descendentes *estão obrigados a prestar alimentos*, logo a seguir ao cônjuge ou ex-cônjuge.",
+  "lei_fonte": "Código Civil, artigo 2009.º, n.º 1",
+  "atencao": "A lei segue uma *ordem*: cônjuge, filhos, depois ascendentes e irmãos.",
+  "atencao_fonte": "Código Civil, artigo 2009.º, n.º 1",
+  "pergunta": "Achava que era só uma obrigação moral?",
+  "saida": "reels/lei/2026-12-06-alimentos-aos-pais.mp4"
+}

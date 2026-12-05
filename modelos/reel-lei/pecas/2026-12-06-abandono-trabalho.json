@@ -1,0 +1,54 @@
+{
+  "area": "TRABALHO",
+  "tempos": [
+    3.3,
+    3.5,
+    4.4,
+    2.7,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-rt-10.mp4",
+      "inicio": 5.0,
+      "luz": 1.0,
+      "x": 0.48
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-1.mp4",
+      "inicio": 11.0,
+      "luz": 0.95,
+      "x": 0.76
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-12.mp4",
+      "inicio": 5.0,
+      "luz": 1.0,
+      "x": 0.45
+    },
+    {
+      "ficheiro": "videos/2026-12-05-homem-7.mp4",
+      "inicio": 9.5,
+      "luz": 1.0,
+      "x": 0.4
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-9.mp4",
+      "inicio": 3.0,
+      "luz": 1.0,
+      "x": 0.5
+    }
+  ],
+  "gancho": [
+    "Deixar de ir",
+    "trabalhar",
+    "*é despedimento?*"
+  ],
+  "mito": "Se eu deixar de ir trabalhar, a empresa é obrigada a despedir-me.",
+  "lei": "*10 dias úteis seguidos* de ausência, sem avisar o motivo, *fazem presumir o abandono do trabalho.*",
+  "lei_fonte": "Código do Trabalho, artigo 403.º, n.º 2",
+  "atencao": "O abandono *vale como denúncia* do contrato, após carta registada da empresa ao trabalhador.",
+  "atencao_fonte": "Código do Trabalho, artigo 403.º, n.º 3",
+  "pergunta": "Conhecia a regra dos 10 dias úteis?",
+  "saida": "reels/lei/2026-12-06-abandono-trabalho.mp4"
+}

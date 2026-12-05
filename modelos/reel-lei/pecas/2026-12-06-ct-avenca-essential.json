@@ -1,0 +1,76 @@
+{
+  "area": "AVENÇA ESSENTIAL",
+  "titulo_passos": "O QUE INCLUI",
+  "tempos": [
+    3.3,
+    3.6,
+    3.6,
+    3.6,
+    3.1
+  ],
+  "planos": [
+    {
+      "ficheiro": "videos/2026-12-05-rt-2.mp4",
+      "inicio": 0.5,
+      "luz": 1.0,
+      "x": 0.56
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-5.mp4",
+      "inicio": 0.5,
+      "luz": 1.0,
+      "x": 0.72
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-8.mp4",
+      "inicio": 2.0,
+      "luz": 1.3,
+      "x": 0.58
+    },
+    {
+      "ficheiro": "videos/2026-12-05-novo-4.mp4",
+      "inicio": 4.0,
+      "luz": 1.0,
+      "x": 0.4
+    },
+    {
+      "ficheiro": "videos/2026-12-05-rt-4.mp4",
+      "inicio": 4.0,
+      "luz": 1.1,
+      "x": 0.38
+    }
+  ],
+  "gancho": [
+    "Um advogado",
+    "a quem perguntar,",
+    "*uma vez por mês*"
+  ],
+  "passos": [
+    [
+      "12 consultas por ano",
+      "Uma por mês, por escrito"
+    ],
+    [
+      "Acumulam até três",
+      "As que não usar"
+    ],
+    [
+      "Uma questão por consulta",
+      "Pelo formulário do site"
+    ],
+    [
+      "Resposta por escrito",
+      "Clara e direta"
+    ],
+    [
+      "Para a família",
+      "Titular, cônjuge e filhos"
+    ],
+    [
+      "Redução de 10 %",
+      "Nos honorários fixos de ações"
+    ]
+  ],
+  "pergunta": "Uma consulta por mês chegava-lhe?",
+  "saida": "reels/lei/2026-12-06-ct-avenca-essential.mp4"
+}

@@ -208,7 +208,7 @@ def main(caminho):
     marca.botao_seguir(fixa, 40, SEGUIR_Y)
     serie = etiqueta(p.get('serie', 'COMO TRABALHAMOS' if PASSOS else 'MITO OU LEI?')); area = etiqueta('· ' + p['area'].upper(), IVORY)
     fixa.alpha_composite(serie, (32, 222)); fixa.alpha_composite(area, (32 + serie.width - 16, 222))
-    fecho = Image.open(marca.comentarios(p['pergunta'], '/tmp/_fecho_lei.png', topo=880, fundo_max=1240)).convert('RGBA')
+    fecho = Image.open(marca.comentarios(p['pergunta'], '/tmp/_fecho_' + os.path.basename(p['saida']) + '.png', topo=880, fundo_max=1240)).convert('RGBA')
 
     # blocos de texto
     fg = playfair(88, 'Bold')
@@ -344,7 +344,7 @@ def verificar(saida, total, lim):
     momentos = [0.25, lim[0] + 2.6, lim[1] + 2.6, lim[2] + 3.6, lim[3] + 2.2, total - 0.3]
     fotos = []
     for k, m in enumerate(momentos):
-        f = f'/tmp/_lei_{k}.png'
+        f = f'/tmp/_lei_{os.path.basename(saida)}_{k}.png'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{m:.2f}', '-i', saida, '-frames:v', '1', '-vf', 'scale=360:640', f])
         fotos.append(Image.open(f))
     folha = Image.new('RGB', (360 * len(fotos), 640))
