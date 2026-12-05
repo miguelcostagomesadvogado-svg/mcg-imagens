@@ -13,13 +13,16 @@
   "via": "github",
   "comentario": "Videochamada ou conversa cara a cara: qual prefere?",
   "feito": {
-    "facebook": "649405248528469_2053247809063459"
+    "facebook": "649405248528469_2053247809063459",
+    "instagram": "17884204269632339"
   },
   "erros": [
     "2026-12-05 09:01 instagram: 17841461136494724/media_publish: Media ID is not available"
   ],
   "comentado": {
-    "facebook": "2053247809063459_1501583255213420"
+    "facebook": "2053247809063459_1501583255213420",
+    "instagram": "18118830455124950"
   },
-  "tentativas": 1
+  "tentativas": 1,
+  "publicado_em": "2026-12-05 09:04"
 }
