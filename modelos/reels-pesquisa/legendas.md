@@ -232,3 +232,6 @@ Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado
 ```
 Antes deste vídeo, sabia o que significa ser constituído arguido? Sim ou não?
 ```
+
+## Apelo aos comentários no fim (5 dez. 2026)
+Obrigatório em todos os Reels: caixa final no ecrã com uma pergunta curta e "Comente", e a legenda a fechar com a pergunta e "Responda nos comentários." antes de "Guarde e partilhe.". Regras completas em `agenda/README.md`, secção "Apelo aos comentários no fim".
