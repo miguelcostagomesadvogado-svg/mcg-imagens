@@ -26,6 +26,15 @@ Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Ac
 - `comentario` (opcional, carrosséis e imagens): texto do primeiro comentário, publicado pela própria página logo a seguir à peça, no Instagram e no Facebook. A API não permite fixar comentários: o Dr. Miguel fixa-o à mão quando puder. Se o comentário falhar, a peça fica publicada na mesma e o erro aparece em `erros_comentario` e no `ESTADO.md`.
 - `publicar_atrasado` (opcional): `true` para publicar mesmo com mais de 6 h de atraso. Sem isso, uma peça atrasada mais de 6 h vai para `atrasadas/` e não sai.
 
+## Horas por rede (decidido pelo Dr. Miguel, 5 dez. 2026)
+
+Dados do Metricool sobre a atividade dos seguidores (hora de Lisboa): no **Instagram** o pico é das 19h às 21h (máximo às 20h), com um segundo pico às 12h; segunda e terça são os dias mais fortes. No **Facebook** o pico é às 10h e às 12h, mantém-se bom até às 18h e cai a partir das 20h; ao fim de semana desce para cerca de metade. As 07h são fracas nas duas redes.
+
+- O publicador aplica sozinho `publicar/horarios.json`: uma peça marcada para as **20:00** nas duas redes sai no **Facebook às 17:00** e no **Instagram às 20:00**. As tarefas continuam a escrever `"quando": "…T20:00"`; não é preciso mais nada. Entre as 17h e as 20h o ficheiro fica em `agenda/` com `feito.facebook` preenchido: é normal, não mexer.
+- Para dar a uma peça uma hora própria numa rede: campo opcional `"quando_facebook"` ou `"quando_instagram"` (mesmo formato de `quando`).
+- Peças extra (fora do plano diário): usar as 11h00, as 16h00 ou as 19h00. Nunca antes das 09h00.
+- As peças mais fortes da semana (a que se vai promover, «Como trabalhamos», histórias) ficam de preferência à segunda ou à terça.
+
 ## Primeiro comentário — OBRIGATÓRIO (pedido do Dr. Miguel, 16 nov. 2026)
 
 Todos os carrosséis e imagens únicas levam o campo `comentario`, escolhido pelo Claude (o Dr. Miguel confia no critério e não quer escolher). Os stories não levam.

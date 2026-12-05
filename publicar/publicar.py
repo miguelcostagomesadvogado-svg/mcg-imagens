@@ -31,6 +31,13 @@ _base = (lambda x: os.path.join(CONTA_DIR, x) if CONTA_DIR else x)
 AGENDA = _base("agenda")
 MAX_ATRASO_H = 6  # peças com mais atraso não saem sozinhas (vão para agenda/atrasadas)
 MAX_TENTATIVAS = 3
+# Horas por rede (publicar/horarios.json, só MCG): {"facebook": {"20:00": "17:00"}} faz com que
+# uma peça marcada para as 20:00 nas duas redes saia no Facebook às 17:00 e no Instagram às 20:00.
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "horarios.json"), encoding="utf-8") as _f:
+        HORARIOS = {} if CONTA_DIR else json.load(_f)
+except (OSError, ValueError):
+    HORARIOS = {}
 
 def _limpar_token(t):
     """Aceita o token mesmo que tenha sido colado com aspas, vírgula ou com o prefixo "access_token":."""
@@ -597,6 +604,22 @@ def ler_hora(txt):
     return t if t.tzinfo else t.replace(tzinfo=LX)
 
 
+def hora_rede(peca, rede):
+    """Hora de saída da peça numa rede: campo "quando_<rede>" da peça, senão a regra de
+    horarios.json para a hora de "quando" (só em peças com as duas redes), senão "quando"."""
+    quando = ler_hora(peca["quando"])
+    try:
+        if peca.get("quando_" + rede):
+            return ler_hora(peca["quando_" + rede])
+        regra = (HORARIOS.get(rede) or {}).get(f"{quando:%H:%M}")
+        if regra and len(peca.get("redes", [])) > 1:
+            h, m = str(regra).split(":")
+            return quando.replace(hour=int(h), minute=int(m))
+    except (ValueError, TypeError, AttributeError):
+        pass
+    return quando
+
+
 def guardar(caminho, peca):
     with open(caminho, "w", encoding="utf-8") as f:
         json.dump(peca, f, ensure_ascii=False, indent=2)
@@ -756,7 +779,9 @@ def main():
         if not peca.get("aprovado"):
             continue
         quando = ler_hora(peca["quando"])
-        if quando > agora():
+        redes = peca.get("redes", ["instagram", "facebook"])
+        horas = {r: hora_rede(peca, r) for r in redes}
+        if min(horas.values(), default=quando) > agora():
             continue
         atraso = (agora() - quando).total_seconds() / 3600
         if atraso > MAX_ATRASO_H and not peca.get("publicar_atrasado"):
@@ -765,30 +790,43 @@ def main():
             mover(caminho, "atrasadas")
             continue
         feito = peca.setdefault("feito", {})
-        for rede in peca.get("redes", ["instagram", "facebook"]):
-            if rede in feito:
+        novo = falhou = False
+        for rede in redes:
+            if rede in feito or horas[rede] > agora():
                 continue
+            if quando > agora() and peca.get("tentativas_cedo", 0) >= MAX_TENTATIVAS:
+                continue  # falhou 3 vezes antes da hora principal: volta a tentar a essa hora
             try:
                 rid = ig_publicar(peca) if rede == "instagram" else fb_publicar(peca)
                 feito[rede] = rid or "não aplicável"
+                novo = True
                 print(f"OK {os.path.basename(caminho)} {rede} {rid}")
                 erro_c = comentar(peca, rede, rid)
                 if erro_c:
                     erros_coment.append(f"{os.path.basename(caminho)} — {erro_c}")
             except ErroMeta as e:
                 peca.setdefault("erros", []).append(f"{agora():%Y-%m-%d %H:%M} {rede}: {e}")
+                falhou = True
                 print(f"ERRO {os.path.basename(caminho)} {rede}: {e}")
         if all(r in feito for r in peca.get("redes", [])):
             peca["publicado_em"] = f"{agora():%Y-%m-%d %H:%M}"
             guardar(caminho, peca)
             mover(caminho, "publicado")
             publicadas.append(os.path.basename(caminho))
-        else:
+        elif falhou and quando > agora():
+            # Falhou numa rede com hora antecipada: não conta para as 3 tentativas da peça.
+            peca["tentativas_cedo"] = peca.get("tentativas_cedo", 0) + 1
+            guardar(caminho, peca)
+        elif falhou:
             peca["tentativas"] = peca.get("tentativas", 0) + 1
             guardar(caminho, peca)
             if peca["tentativas"] >= MAX_TENTATIVAS:
                 mover(caminho, "erros")
                 erros.append(os.path.basename(caminho))
+        elif novo:
+            # Saiu numa rede; a outra tem hora própria mais tarde (hora_rede).
+            guardar(caminho, peca)
+            publicadas.append(f"{os.path.basename(caminho)} ({', '.join(sorted(feito))}; falta a outra rede à hora dela)")
 
     # Peças já publicadas nas últimas 12 h que ficaram sem o primeiro comentário
     # (ex.: publicadas por uma versão antiga do script): comenta agora, uma única tentativa.
