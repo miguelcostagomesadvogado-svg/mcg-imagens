@@ -17,7 +17,7 @@ Uma campanha, dois conjuntos de anúncios com orçamento próprio e vitalício, 
 | B · Emigrantes | portugueses a viver no estrangeiro (público «Emigrantes») | 15,00 € | 5 dez. → 10 dez. 2026 |
 
 - Total: 30,00 € (limite máximo; o orçamento vitalício não deixa passar).
-- Objetivo: visitas ao perfil do Instagram (métrica de análise: custo por seguidor; ver skill «anuncios-meta-mcg»).
+- Objetivo: Tráfego, otimizado para visualizações da página de destino (com botão para o site, a Meta não deixa otimizar para visitas ao perfil). Métricas: custo por visita à página da consulta e, à parte, seguidores trazidos (custo por seguidor, skill «anuncios-meta-mcg»).
 - Posicionamentos: Instagram (feed, explorar) e Facebook (feed).
 - Botão: «Saber mais» → https://mcgadvogado.pt/consulta-juridica.html?utm_source=meta&utm_medium=anuncio&utm_campaign=esteja-onde-estiver (decisão do Dr. Miguel, 5 dez. 2026). Nunca «Enviar mensagem», «Ligar» nem «Marcar».
 - Público Emigrantes: usar o público guardado com esse nome; se não existir, criá-lo e guardá-lo como «Emigrantes»: portugueses a viver fora (França, Suíça, Luxemburgo, Reino Unido, Alemanha, Bélgica, Espanha), língua portuguesa, 25–65+.
