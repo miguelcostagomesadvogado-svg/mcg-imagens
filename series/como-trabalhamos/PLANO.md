@@ -62,7 +62,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Acompanhamos o processo da participação à junta médica, também por videochamada.» + contactos.
 - Hashtags: #acidentedetrabalho #seguradora #trabalhadores · Comentário: «Já teve um acidente de trabalho? Responda só com sim ou não.»
 
-### 4. [ ] sáb 5 dez · IMAGEM · O ESCRITÓRIO — «Esteja onde estiver, estamos ao seu lado.»
+### 4. [x] 2026-12-05 agenda/2026-12-05-0900-como-trabalhamos-esteja-onde-estiver.json · sáb 5 dez · IMAGEM · O ESCRITÓRIO — «Esteja onde estiver, estamos ao seu lado.»
 - Foto: senhora numa videochamada no portátil, em casa. Texto: «Contacto por videochamada, WhatsApp ou e-mail, em todo o país e no estrangeiro. Presencialmente, se preferir. O que conta é a proximidade e a prontidão com que estamos ao seu lado.» (sem «rápido»).
 - Legenda: o processo pode ser tratado sem deslocações; documentos por e-mail ou WhatsApp; assinaturas e procurações tratadas à distância quando a lei o permite.
 - Hashtags: #videochamada #advogado #emigrantes · Comentário: «De onde nos está a ler? 🌍»

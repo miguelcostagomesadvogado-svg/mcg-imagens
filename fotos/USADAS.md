@@ -119,3 +119,6 @@ comenta5-capa-mulher-telemovel-b.jpg (photo-1599149535927, capa); comenta5-texti
 ## 2026-12-05 e 2026-12-06 (MCG Semanal n.º 1: carrossel de sábado 10h00 e Reel de domingo 19h30)
 comenta5-emigrar-mulher-mala-rua.jpg (photo-1643216456371, Reel de domingo, em movimento de câmara). O carrossel não leva fotografias de banco de imagens: usa a capa do n.º 1 (fotografia miguel_12 do Drive). Capa do PDF: miguel_12; editorial: miguel_07.
 - 2026-12-05: 2026-12-05-burla.jpg (photo-1653762379954), 2026-12-05-horas.jpg (photo-1713946598572), 2026-12-05-heranca.jpg (photo-1756312177607), 2026-12-05-reforma.jpg (photo-1643216456371)
+
+## 2026-12-05 (Como trabalhamos 09h00 · «Esteja onde estiver», imagem)
+ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em videochamada no portátil). Não usadas: ct-distancia-videoconferencia.jpg (photo-1760346547318, de costas, rosto não visível), ct-distancia-auscultadores.jpg (photo-1759984782172, t-shirt, menos profissional).
