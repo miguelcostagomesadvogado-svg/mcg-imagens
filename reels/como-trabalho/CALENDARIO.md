@@ -12,7 +12,7 @@ música (modelos/reel-auto/por_musica.py, ficheiro *-musica.mp4) e o Reel SAI SO
 | dom. 29 nov. 2026 | reel-pesquisa-divorcio.mp4 |
 | ter. 1 dez. 2026 | reel-pesquisa-despedimento-musica.mp4 (agendado 19h30) |
 | qui. 3 dez. 2026 | reel-pesquisa-alimentos-musica.mp4 (agendado 19h30) |
-| sáb. 5 dez. 2026 | reel-pesquisa-penal-musica.mp4 (agendado 19h30) |
+| sáb. 5 dez. 2026 | reel-pesquisa-penal-musica.mp4 (CANCELADO) |
 | seg. 7 dez. 2026 | reel-pesquisa-arrendamento.mp4 (série «Como trabalhamos») |
 | qua. 9 dez. 2026 | reel-pesquisa-avenca-essential.mp4 |
 | sex. 11 dez. 2026 | reel-pesquisa-acidente-viacao.mp4 |
