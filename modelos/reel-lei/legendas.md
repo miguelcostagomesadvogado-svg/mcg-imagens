@@ -1,10 +1,10 @@
 # Legendas «MITO OU LEI?»
 
-## 2026-12-05 · arguida-silencio (exemplo do formato, para aprovação)
+## 2026-12-05 · arguido-silencio (exemplo do formato, aprovado pelo Dr. Miguel; versão com homem)
 
-Ser arguida obriga a responder a tudo?
+Ser arguido obriga a responder a tudo?
 
-Muita gente pensa que ficar em silêncio é admitir a culpa. A lei diz outra coisa.
+Muita gente pensa que ficar calado é admitir a culpa. A lei diz outra coisa.
 
 Quem é constituído arguido tem o direito de não responder a perguntas sobre os factos que lhe são imputados (Código de Processo Penal, artigo 61.º, n.º 1, alínea d)). Tem também o direito de ser assistido por defensor nos atos em que participar (alínea f)).
 
