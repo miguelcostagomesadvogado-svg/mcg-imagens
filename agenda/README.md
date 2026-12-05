@@ -81,3 +81,10 @@ Regras:
 
 ## Guias por palavra-chave — AINDA DESLIGADO (Dr. Miguel, 2 dez. 2026)
 Não pôr nas legendas, nos primeiros comentários nem nos Reels qualquer apelo a comentar uma palavra para receber um guia. Só quando `guias/guias.json` tiver um guia com `"ativo": true` (envio por Direct pronto e testado; ver `guias/LEIA-ME.md`). Até lá, usa-se sempre a pergunta habitual.
+
+## Reels de teste do Instagram (decidido pelo Dr. Miguel, 5 dez. 2026)
+
+Campo `"reel_teste": true` numa peça `"tipo": "reel"` com `"redes": ["instagram"]`: o Reel sai como **Reel de teste** (opção `trial_params` da Meta), mostrado só a quem não segue @mcg.advogado e fora do perfil. A passagem ao perfil é **manual**: o Dr. Miguel abre o Reel na aplicação e carrega em «Partilhar com todos» (depois promove-o, se quiser). O Facebook não tem Reels de teste: estas peças vão só ao Instagram.
+- Os Reels de teste são sem música (formato «Mito ou lei?» e «Como trabalhamos», `modelos/reel-lei/`), 10 por dia.
+- O publicador vai buscar as métricas (visualizações, alcance, gostos, comentários, partilhas, guardados, tempo médio de visualização) entre as 6 h e os 7 dias de vida, de 3 em 3 horas, e guarda-as no campo `metricas` da peça em `agenda/publicado/`, com o `link`.
+- Ao fim de 3 dias, a tarefa diária envia ao Dr. Miguel a lista ordenada.
