@@ -1,0 +1,19 @@
+{
+  "area": "PENAL",
+  "planos": [
+    {"ficheiro": "videos/2026-12-05-homem-1.mp4", "inicio": 0.2, "x": 0.76, "luz": 1.0, "zoom": "in"},
+    {"ficheiro": "videos/2026-12-05-homem-1.mp4", "inicio": 3.5, "x": 0.76, "luz": 0.95, "zoom": "out"},
+    {"ficheiro": "videos/2026-12-05-homem-1.mp4", "inicio": 7.0, "x": 0.76, "luz": 0.95, "zoom": "in"},
+    {"ficheiro": "videos/2026-12-05-homem-1.mp4", "inicio": 11.4, "x": 0.74, "luz": 0.95, "zoom": "out"},
+    {"ficheiro": "videos/2026-12-05-homem-1.mp4", "inicio": 0.6, "x": 0.72, "luz": 1.0, "zoom": "in", "espelho": true}
+  ],
+  "tempos": [3.3, 3.5, 4.4, 2.7, 3.1],
+  "gancho": ["Ser arguido", "obriga a", "*responder a tudo?*"],
+  "mito": "Quem fica calado é porque tem culpa.",
+  "lei": "Tem o direito de *não responder sobre os factos.* No julgamento, *o silêncio não o pode prejudicar.*",
+  "lei_fonte": "Código de Processo Penal, artigos 61.º e 343.º",
+  "atencao": "Sobre a sua *identidade*, tem de responder com verdade.",
+  "atencao_fonte": "Código de Processo Penal, artigo 61.º, n.º 6",
+  "pergunta": "Já conhecia este direito? Sim ou não?",
+  "saida": "reels/lei/2026-12-05-arguido-silencio.mp4"
+}

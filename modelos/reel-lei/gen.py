@@ -8,7 +8,7 @@ Estrutura (16 a 18 s, 1080x1920, 30 fps), sempre vídeo real com gradação de c
   3. LEI      — «O que diz a lei»: a regra em linguagem simples (palavras-chave a dourado) e a fonte legal
   4. ATENÇÃO  — o cuidado a ter, com a fonte legal
   5. FECHO    — cartão «COMENTE» (reels/kit/marca.py) nos últimos 3 s
-Sempre: botão «Seguir @mcg.advogado», etiqueta da série com a área e barra de progresso em 4 segmentos.
+Sempre: botão «Seguir @mcg.advogado» em baixo à esquerda, etiqueta da série com a área e barra de progresso em 4 segmentos.
 
 peca.json:
 {
@@ -22,7 +22,7 @@ peca.json:
   "pergunta": "Pergunta curta do apelo final?",
   "saida": "reels/lei/AAAA-MM-DD-slug.mp4"
 }
-x (0 a 1): ponto de corte horizontal nos planos deitados. luz: multiplicador de brilho (planos escuros: 1.15 a 1.35).
+x (0 a 1): ponto de corte horizontal nos planos deitados. espelho: true inverte o plano (para reaproveitar um trecho). luz: multiplicador de brilho (planos escuros: 1.15 a 1.35).
 Fontes legais: só artigos confirmados no texto oficial no próprio dia (regra do Dr. Miguel).
 """
 import json, math, os, subprocess, sys
@@ -39,7 +39,8 @@ PF = os.path.join(AQUI, 'fonts', 'PlayfairDisplay[wght].ttf')
 PFI = os.path.join(AQUI, 'fonts', 'PlayfairDisplay-Italic[wght].ttf')
 INTER = '/usr/share/fonts/opentype/inter/'
 X0, X1 = 72, 900            # coluna de texto (à direita ficam os ícones do Instagram)
-FUNDO_MAX = 1470            # nada abaixo disto (legenda e botões do Instagram)
+FUNDO_MAX = 1400            # fim do texto; por baixo fica o botão «Seguir» (y 1428 a 1500) e depois a legenda do Instagram
+SEGUIR_Y = 1428             # botão «Seguir» em baixo, à esquerda (pedido do Dr. Miguel, 5 dez. 2026)
 
 
 def playfair(tam, peso='Bold', italico=False):
@@ -146,7 +147,7 @@ def ler_plano(p, dur):
     else:
         ch = iw * 16 / 9
         crop = f'crop={iw}:{int(ch)}:0:{int((ih - ch) / 2)},' if ih > ch + 2 else ''
-    vf = f'fps={FPS},{crop}scale={BW}:{BH}:flags=lanczos'
+    vf = f'fps={FPS},{crop}scale={BW}:{BH}:flags=lanczos' + (',hflip' if p.get('espelho') else '')
     cmd = ['ffmpeg', '-v', 'error', '-ss', str(p.get('inicio', 0)), '-i', p['ficheiro'], '-t', str(dur + 0.5),
            '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
     raw = subprocess.run(cmd, capture_output=True).stdout
@@ -160,8 +161,8 @@ def ler_plano(p, dur):
 
 _yy = np.linspace(0, 1, H, dtype=np.float32)[:, None]
 _xx = np.linspace(-1, 1, W, dtype=np.float32)[None, :]
-GRAD = np.clip((_yy - 0.42) / 0.40, 0, 1) ** 1.3 * 0.88          # navy por baixo do texto
-GRAD = np.maximum(GRAD, np.clip((0.16 - _yy) / 0.16, 0, 1) * 0.55)   # e um pouco no topo (botão e etiqueta)
+GRAD = np.clip((_yy - 0.38) / 0.40, 0, 1) ** 1.3 * 0.88          # navy por baixo do texto
+GRAD = np.maximum(GRAD, np.clip((0.19 - _yy) / 0.19, 0, 1) * 0.55)   # e um pouco no topo (botão e etiqueta)
 VIG = 1 - 0.28 * (np.abs(_xx) ** 2.2) * np.ones_like(_yy)
 NAVYF = np.array(NAVY, np.float32) / 255
 
@@ -201,10 +202,10 @@ def main(caminho):
 
     # camadas fixas
     fixa = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    marca.botao_seguir(fixa, 40, 213)
+    marca.botao_seguir(fixa, 40, SEGUIR_Y)
     serie = etiqueta('MITO OU LEI?'); area = etiqueta('· ' + p['area'].upper(), IVORY)
-    fixa.alpha_composite(serie, (32, 300)); fixa.alpha_composite(area, (32 + serie.width - 16, 300))
-    fecho = Image.open(marca.comentarios(p['pergunta'], '/tmp/_fecho_lei.png')).convert('RGBA')
+    fixa.alpha_composite(serie, (32, 222)); fixa.alpha_composite(area, (32 + serie.width - 16, 222))
+    fecho = Image.open(marca.comentarios(p['pergunta'], '/tmp/_fecho_lei.png', topo=880, fundo_max=1240)).convert('RGBA')
 
     # blocos de texto
     fg = playfair(88, 'Bold')
@@ -225,7 +226,7 @@ def main(caminho):
 
     def coluna(linhas, entre, topo_extra=0, rodape=None):
         """Posições y para que o bloco acabe acima de FUNDO_MAX."""
-        alt = entre * len(linhas) + (70 if rodape is not None else 0)
+        alt = entre * len(linhas) + (rodape if isinstance(rodape, int) else 70 if rodape is not None else 0)
         y0 = FUNDO_MAX - alt - 20 + topo_extra
         return y0
 
@@ -247,7 +248,7 @@ def main(caminho):
             # barra de progresso (4 segmentos: gancho, mito, lei, atenção)
             seg_w = (X1 - X0 - 3 * 12) / 4
             for s in range(4):
-                sx = X0 - 40 + s * (seg_w + 12); sy = 380
+                sx = X0 - 40 + s * (seg_w + 12); sy = 296
                 d.rounded_rectangle((sx, sy, sx + seg_w, sy + 6), radius=3, fill=(255, 255, 255, 70))
                 prog = 1.0 if (s < b or b == 4) else (t / dur if s == b else 0.0)
                 if prog > 0:
@@ -265,7 +266,7 @@ def main(caminho):
                     fr.alpha_composite(gi, (X0 - 20, int(y - 20 + k * 112 + (1 - e) * 46)))
             elif b in (1, 2, 3):
                 linhas, entre, rod = {1: (mito, e_m, None), 2: (lei, e_l, fonte_lei), 3: (aten, e_a, fonte_aten)}[b]
-                y = coluna(linhas, entre, rodape=rod)
+                y = coluna(linhas, entre, rodape=(smito.height + 26) if b == 1 else rod)
                 el = ease(t / 0.35)
                 li = lab[b].copy(); li.putalpha(li.split()[3].point(lambda v, a=el * (1 - sai): int(v * a)))
                 fr.alpha_composite(li, (X0 - 10, int(y - 74 + (1 - el) * 20)))
