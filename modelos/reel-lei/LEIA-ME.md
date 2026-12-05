@@ -40,7 +40,7 @@ Ao fim de 3 dias, lista ordenada ao Dr. Miguel; ele partilha os melhores com tod
   Áreas variadas no mesmo dia (trabalho, acidentes, família, heranças, arrendamento, consumo, penal, emigrantes). Nada de temas já feitos
   em Reel de teste nos últimos 30 dias (`FEITOS.md`).
 - Gancho: pergunta neutra, sem «você foi…» sobre atributos pessoais (regras da Meta: registo criminal, saúde, finanças, etc.).
-- Protagonistas: penal sempre homem; nunca associar uma etnia ao crime; senhoras atraentes e cuidadas nos outros temas, coerentes com o tema;
+- Protagonistas (Dr. Miguel, 5 dez. 2026): temas penais sempre homens; nos restantes, cerca de 80% senhoras e 20% homens (em 10 Reels: ~8 com senhoras, ~2 com homens, contando só os não penais); nunca associar uma etnia ao crime; senhoras atraentes e cuidadas nos outros temas, coerentes com o tema;
   texto no género da protagonista; temas tristes sem pessoas a rir; sem marcas, matrículas ou bandeiras.
 - Vídeos: só Mixkit com «Mixkit Stock Video Free License» (confirmar na página; quase metade é «Restricted»). Banco em `videos/BANCO.md`
   (ficheiro, id, pessoa, ambiente, temas a que serve). Nos Reels de teste pode-se reutilizar um plano noutro Reel, nunca no mesmo dia.
