@@ -13,8 +13,8 @@ Uma campanha, dois conjuntos de anúncios com orçamento próprio e vitalício, 
 
 | Conjunto | Público | Orçamento vitalício | Datas |
 |---|---|---|---|
-| A · Portugal | Portugal, 25–65+, todos os géneros | 15,00 € | 5 dez. → 10 dez. 2026 |
-| B · Emigrantes | portugueses a viver no estrangeiro (público «Emigrantes») | 15,00 € | 5 dez. → 10 dez. 2026 |
+| A · Portugal | Portugal, 25–65+, todos os géneros | 15,00 € | 5 dias a contar do lançamento (previsto: seg. 7 dez. → sáb. 12 dez. 2026) |
+| B · Emigrantes | portugueses a viver no estrangeiro (público «Emigrantes») | 15,00 € | 5 dias a contar do lançamento (previsto: seg. 7 dez. → sáb. 12 dez. 2026) |
 
 - Total: 30,00 € (limite máximo; o orçamento vitalício não deixa passar).
 - Objetivo: Tráfego, otimizado para visualizações da página de destino (com botão para o site, a Meta não deixa otimizar para visitas ao perfil). Métricas: custo por visita à página da consulta e, à parte, seguidores trazidos (custo por seguidor, skill «anuncios-meta-mcg»).
@@ -23,8 +23,8 @@ Uma campanha, dois conjuntos de anúncios com orçamento próprio e vitalício, 
 - Público Emigrantes: usar o público guardado com esse nome; se não existir, criá-lo e guardá-lo como «Emigrantes»: portugueses a viver fora (França, Suíça, Luxemburgo, Reino Unido, Alemanha, Bélgica, Espanha), língua portuguesa, 25–65+.
 
 ## Acompanhamento
-- Segunda, 7 dez., na análise semanal: custo por seguidor de cada conjunto. Se um estiver acima de 0,30 € por seguidor, ou com 0 seguidores e 3 € gastos, propor passar o resto para o outro. Só com o «sim» dele.
-- Fim, 10 dez.: registar na folha «Anúncios MCG · registo».
+- Análise semanal seguinte (seg. 14 dez.), ou antes se ele pedir: custo por seguidor de cada conjunto. Se um estiver acima de 0,30 € por seguidor, ou com 0 seguidores e 3 € gastos, propor passar o resto para o outro. Só com o «sim» dele.
+- Fim da campanha: registar na folha «Anúncios MCG · registo».
 
 ## Estado
-- [ ] Criada no Gestor de Anúncios (falta: sessão com Chrome no PC do escritório; a sessão de 5 dez. corria na nuvem, sem acesso ao browser nem à conta de anúncios).
+- [ ] Criada no Gestor de Anúncios (o Dr. Miguel combinou lançá-la na segunda, 7 dez., no PC do escritório com o Chrome).
