@@ -1,0 +1,23 @@
+{
+  "area": "ARRENDAMENTO",
+  "titulo_passos": "O QUE ACONTECE A SEGUIR",
+  "planos": [
+    {"ficheiro": "videos/2026-12-05-novo-4.mp4", "inicio": 0.3, "x": 0.30, "zoom": "in"},
+    {"ficheiro": "videos/2026-12-05-novo-4.mp4", "inicio": 3.6, "x": 0.42, "zoom": "out"},
+    {"ficheiro": "videos/2026-12-05-novo-4.mp4", "inicio": 7.2, "x": 0.50, "zoom": "in"},
+    {"ficheiro": "videos/2026-12-05-novo-4.mp4", "inicio": 1.0, "x": 0.34, "zoom": "out", "espelho": true},
+    {"ficheiro": "videos/2026-12-05-novo-4.mp4", "inicio": 9.6, "x": 0.60, "zoom": "in"}
+  ],
+  "tempos": [3.3, 3.6, 3.6, 3.6, 3.1],
+  "gancho": ["O inquilino", "deixou de pagar", "*a renda?*"],
+  "passos": [
+    ["Contacto", "WhatsApp, telefone ou e-mail"],
+    ["Atendimento", "Indicamos os documentos a enviar"],
+    ["Pagamento da consulta", "Cartão, MB WAY ou transferência"],
+    ["Documentos", "Contrato e recibos de renda"],
+    ["Parecer escrito", "Posição, opções e passo seguinte"],
+    ["Esclarecimento", "Vídeo, WhatsApp ou presencial"]
+  ],
+  "pergunta": "Já teve um inquilino que deixou de pagar?",
+  "saida": "reels/lei/2026-12-05-ct-arrendamento.mp4"
+}

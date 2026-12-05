@@ -196,14 +196,17 @@ def main(caminho):
     if not 15 <= total <= 18:
         sys.exit(f'ERRO: duração {total:.1f} s (tem de ficar entre 15 e 18 s)')
     if len(p['planos']) != 5 or len(tempos) != 5:
-        sys.exit('ERRO: são precisos 5 planos e 5 tempos (gancho, mito, lei, atenção, fecho)')
+        sys.exit('ERRO: são precisos 5 planos e 5 tempos (gancho, 3 blocos, fecho)')
+    PASSOS = bool(p.get('passos'))
+    if PASSOS and len(p['passos']) != 6:
+        sys.exit('ERRO: no modo «Como trabalhamos» são precisos 6 passos [título, subtítulo]')
     lim = [0]
     for t in tempos: lim.append(lim[-1] + t)
 
     # camadas fixas
     fixa = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     marca.botao_seguir(fixa, 40, SEGUIR_Y)
-    serie = etiqueta('MITO OU LEI?'); area = etiqueta('· ' + p['area'].upper(), IVORY)
+    serie = etiqueta(p.get('serie', 'COMO TRABALHAMOS' if PASSOS else 'MITO OU LEI?')); area = etiqueta('· ' + p['area'].upper(), IVORY)
     fixa.alpha_composite(serie, (32, 222)); fixa.alpha_composite(area, (32 + serie.width - 16, 222))
     fecho = Image.open(marca.comentarios(p['pergunta'], '/tmp/_fecho_lei.png', topo=880, fundo_max=1240)).convert('RGBA')
 
@@ -212,6 +215,20 @@ def main(caminho):
     gancho = [linha_img(tokens(l), fg) for l in p['gancho']]
     if any(g.width - 40 > X1 - X0 + 40 for g in gancho):
         sys.exit('ERRO: uma linha do gancho é larga demais; encurte-a')
+    if PASSOS:
+        fpt = playfair(58, 'SemiBold'); fps_ = inter('m', 33)
+        passos = []
+        for k, (tit, sub) in enumerate(p['passos']):
+            num = Image.new('RGBA', (84, 84), (0, 0, 0, 0)); dn = ImageDraw.Draw(num)
+            dn.ellipse((2, 2, 81, 81), fill=NAVY + (210,), outline=GOLD + (255,), width=4)
+            dn.text((42, 42), str(k + 1), font=inter('b', 38), fill=GOLD + (255,), anchor='mm')
+            ti = linha_img(tokens(tit), fpt); su = linha_img([(sub, False)], fps_, MIST)
+            if ti.width - 40 > X1 - X0 - 100 or su.width - 40 > X1 - X0 - 100:
+                sys.exit(f'ERRO: o passo {k + 1} é largo demais: {tit!r} / {sub!r}')
+            passos.append((num, ti, su))
+        lab_p = etiqueta(p.get('titulo_passos', 'COMO FUNCIONA'))
+        p.setdefault('mito', 'x'); p.setdefault('lei', 'x y'); p.setdefault('atencao', 'x y')
+        p.setdefault('lei_fonte', ''); p.setdefault('atencao_fonte', '')
     fm = playfair(66, 'SemiBold', italico=True)
     mito, e_m = bloco('«' + p['mito'] + '»', fm, 84)
     fl = playfair(62, 'SemiBold')
@@ -264,6 +281,19 @@ def main(caminho):
                     al = e * (1 - sai)
                     gi = g.copy(); gi.putalpha(gi.split()[3].point(lambda v, al=al: int(v * al)))
                     fr.alpha_composite(gi, (X0 - 20, int(y - 20 + k * 112 + (1 - e) * 46)))
+            elif b in (1, 2, 3) and PASSOS:
+                y = FUNDO_MAX - 2 * 170 - 10
+                el = ease(t / 0.35)
+                li = lab_p.copy(); li.putalpha(li.split()[3].point(lambda v, a=el * (1 - sai): int(v * a)))
+                fr.alpha_composite(li, (X0 - 10, int(y - 74 + (1 - el) * 20)))
+                for j in range(2):
+                    num, ti, su = passos[(b - 1) * 2 + j]
+                    e = ease((t - 0.15 - 0.45 * j) / 0.45)
+                    if e <= 0: continue
+                    al = e * (1 - sai); yy = int(y + j * 170 + (1 - e) * 40)
+                    for im_, xy in ((num, (X0 - 6, yy + 4)), (ti, (X0 + 92, yy - 20)), (su, (X0 + 94, yy + 62))):
+                        c = im_.copy(); c.putalpha(c.split()[3].point(lambda v, al=al: int(v * al)))
+                        fr.alpha_composite(c, xy)
             elif b in (1, 2, 3):
                 linhas, entre, rod = {1: (mito, e_m, None), 2: (lei, e_l, fonte_lei), 3: (aten, e_a, fonte_aten)}[b]
                 y = coluna(linhas, entre, rodape=(smito.height + 26) if b == 1 else rod)
