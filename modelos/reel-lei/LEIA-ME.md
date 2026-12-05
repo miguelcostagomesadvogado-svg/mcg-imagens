@@ -23,3 +23,30 @@ Decisões do Dr. Miguel (5 dez. 2026, ao aprovar o 1.º exemplo: «Adorei, final
 - Temas penais com protagonista masculino (a maior parte dos arguidos são homens); texto no masculino. Nunca associar uma etnia ao crime.
 - Botão «Seguir» em baixo, à esquerda (y 1428), por cima da zona da legenda do Instagram; o texto acaba em y 1400.
 - Sempre que possível, o Reel inteiro com o mesmo protagonista (vários trechos e enquadramentos do mesmo plano; `espelho` para reaproveitar um trecho no fecho).
+
+## Variante «Como trabalhamos» (modo passos)
+Mesma estética, com `"passos"` (6 pares [título, subtítulo], 2 por bloco), `"titulo_passos"` (ex.: «O QUE ACONTECE A SEGUIR») e
+`"tempos": [3.3, 3.6, 3.6, 3.6, 3.1]`. A etiqueta passa a «COMO TRABALHAMOS · ÁREA». Conteúdo: `series/como-trabalhamos/reels.json`
+(áreas e consulta: os 6 passos do fluxo da consulta, com os documentos da área no passo 4; avenças: os `passos` da entrada;
+valores das avenças só na legenda e só como em https://mcgadvogado.pt/avencas.html, confirmado no dia). Exemplo: `pecas/2026-12-05-ct-arrendamento.json`.
+
+## Produção diária de Reels de teste (decisão do Dr. Miguel, 5 dez. 2026)
+10 por dia, sem música, publicados como **Reels de teste do Instagram** (`"reel_teste": true`, só Instagram; ver agenda/README.md).
+Ao fim de 3 dias, lista ordenada ao Dr. Miguel; ele partilha os melhores com todos e promove-os.
+
+- Mistura diária: 7 «Mito ou lei?» + 3 «Como trabalhamos».
+- Temas «Mito ou lei?»: regras jurídicas já tratadas nas peças publicadas (`agenda/publicado/`: pode-, mito-, carrossel-, comenta-, estrangeiro-, noite-),
+  que já tiveram verificação; o artigo volta a ser confirmado no texto oficial (PGDL/DRE) no próprio dia antes de entrar no vídeo.
+  Áreas variadas no mesmo dia (trabalho, acidentes, família, heranças, arrendamento, consumo, penal, emigrantes). Nada de temas já feitos
+  em Reel de teste nos últimos 30 dias (`FEITOS.md`).
+- Gancho: pergunta neutra, sem «você foi…» sobre atributos pessoais (regras da Meta: registo criminal, saúde, finanças, etc.).
+- Protagonistas: penal sempre homem; nunca associar uma etnia ao crime; senhoras atraentes e cuidadas nos outros temas, coerentes com o tema;
+  texto no género da protagonista; temas tristes sem pessoas a rir; sem marcas, matrículas ou bandeiras.
+- Vídeos: só Mixkit com «Mixkit Stock Video Free License» (confirmar na página; quase metade é «Restricted»). Banco em `videos/BANCO.md`
+  (ficheiro, id, pessoa, ambiente, temas a que serve). Nos Reels de teste pode-se reutilizar um plano noutro Reel, nunca no mesmo dia.
+  Sempre que possível, um só protagonista por Reel (trechos e enquadramentos diferentes do mesmo plano; `espelho` no fecho).
+- Horas: 09:10, 10:30, 11:50, 13:10, 14:30, 15:50, 17:10, 18:30, 19:50, 21:10. Ficheiros `agenda/AAAA-MM-DD-HHMM-reel-teste-<slug>.json`.
+- Legenda: gancho; o texto (Mito ou lei?: o erro comum, a regra com os artigos confirmados, a exceção; Como trabalhamos: os 6 passos);
+  pergunta + «Responda nos comentários.»; «Guarde e partilhe.»; bloco de contactos; nota; exatamente 5 hashtags. Primeiro comentário diferente
+  da pergunta, nunca repetido (grep em agenda/), máx. 1 emoji. Regras da Ordem como sempre.
+- Registo: `FEITOS.md` (data, hora, slug, série, área, tema, planos usados).
