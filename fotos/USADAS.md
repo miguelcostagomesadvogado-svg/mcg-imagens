@@ -122,3 +122,4 @@ comenta5-emigrar-mulher-mala-rua.jpg (photo-1643216456371, Reel de domingo, em m
 
 ## 2026-12-05 (Como trabalhamos 09h00 · «Esteja onde estiver», imagem)
 ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em videochamada no portátil). Não usadas: ct-distancia-videoconferencia.jpg (photo-1760346547318, de costas, rosto não visível), ct-distancia-auscultadores.jpg (photo-1759984782172, t-shirt, menos profissional).
+- 2026-12-06 · 2026-12-06-pode-chefe.jpg (photo-1758521540356) · 2026-12-06-a-cuidadora.jpg (photo-1762955911431) · 2026-12-06-b-patrimonio.jpg (photo-1709231968060) · 2026-12-06-mito-filho.jpg (photo-1758598738288) · não usada: 2026-12-06-a-mae.jpg (photo-1675179181640)
