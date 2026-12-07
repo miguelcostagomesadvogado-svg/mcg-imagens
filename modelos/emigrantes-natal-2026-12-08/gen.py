@@ -8,8 +8,8 @@ src=open(M+'dia-2026-11-22/gen.py').read()
 exec(src[:src.index('P={}')].replace("2026-11-22/","2026-12-08/").replace("build/d22/","build/e08/"))
 s23=open(M+'dia-2026-11-23/gen.py').read()
 exec(s23[s23.index('XM="""'):s23.index("BA='")])
-FOTO=sys.argv[1] if len(sys.argv)>1 else '2026-12-08-emig-mala-rosa.jpg'
-POS=sys.argv[2] if len(sys.argv)>2 else 'center 100%;background-size:125% auto'
+FOTO=sys.argv[1] if len(sys.argv)>1 else '2026-12-08-emig-janela-aviao.jpg'
+POS=sys.argv[2] if len(sys.argv)>2 else '30% 75%;background-size:125% auto'
 def luzes(op=1):
     import random,math
     random.seed(21); b='<path d="M-20 140 Q270 260 540 150 T1100 160" stroke="#e3c167" stroke-width="3" fill="none"/>'
@@ -27,8 +27,8 @@ S.append(photo(FOTO,POS)+"""<div class="bottom"><div class="sticker" style="marg
 <h1 style="font-size:62px">Vem a Portugal no Natal? <em>5 assuntos para tratar enquanto cá está.</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
 S.append(luzes()+"""<div class="wrap"><div class="lab">1 · PROCURAÇÃO</div><h1>Deixe alguém <em>a tratar por si.</em></h1>
 <p>Vender uma casa, tratar das Finanças ou de uma partilha sem ter de voltar cá. <b>A procuração tem de ter a forma que a lei exige para o negócio:</b> para vender um imóvel, não serve um papel qualquer.</p><div class="law">Código Civil, art. 262.º, n.º 2</div></div>""")
-S.append(luzes()+"""<div class="wrap"><div class="lab">2 · HERANÇA</div><h1>A família está toda <em>à mesma mesa.</em></h1>
-<p>É a altura certa para falar da herança dos pais ou dos avós: quem são os herdeiros, que bens existem e se há acordo para partilhar.</p>
+S.append(luzes()+"""<div class="wrap"><div class="lab">2 · HERANÇA</div><h1>Tempo com a família. <em>Aproveite para matar saudades.</em></h1>
+<p>E, com calma, para esclarecer o que está pendente: <b>uma herança por partilhar, quem são os herdeiros, que bens existem.</b></p>
 <div class="warn">Havendo acordo entre todos, <b>a partilha pode fazer-se sem tribunal.</b></div></div>""")
 S.append(luzes(.7)+"""<div class="wrap"><div class="lab">3 E 4 · A CASA</div><h1>A casa está mesmo <em>em seu nome?</em></h1>
 <p>Confirme o registo predial e a caderneta nas Finanças. Se a casa está arrendada, <b>o contrato deve estar escrito e comunicado às Finanças.</b></p>
@@ -37,7 +37,7 @@ S.append(luzes(.7)+"""<div class="wrap"><div class="lab">5 · FINANÇAS</div><h1
 <p>Confirme a morada fiscal e a senha do Portal das Finanças. <b>É por aí que chegam avisos, prazos e notificações.</b></p>
 <div class="warn">Um aviso que ninguém lê <b>pode acabar em coima.</b></div></div>""")
 S.append(photo('miguel-oficial-emigrantes.jpg','center 20%')+"""<div class="bottom"><div class="lab">ANTES DE VOLTAR</div>
-<h1 style="font-size:50px">Tempo com a família. <em>Assuntos em ordem.</em></h1>"""+COM+CONTACT+"""<div class="mini">Guarde e partilhe.</div></div>""")
+<h1 style="font-size:50px">Boas festas. <em>E bom regresso a casa.</em></h1>"""+COM+CONTACT+"""<div class="mini">Guarde e partilhe.</div></div>""")
 P={}
 for i,b in enumerate(S,1): P[f'1900-carrossel-{i}']=doc(XM.replace('--a2:#ff8a8a','--a2:#9fd8ff'),b+hud(i,AREA)+FOOT)
 os.makedirs(OUT,exist_ok=True); os.makedirs(B,exist_ok=True)
