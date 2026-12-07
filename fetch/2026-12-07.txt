@@ -1,0 +1,6 @@
+2026-12-07-pode-telemovel.jpg https://images.unsplash.com/photo-1711843295008-beaeb8fb3e9d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-07-a-obra.jpg https://images.unsplash.com/photo-1553946550-4b8f3eea5451?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-07-a-obra2.jpg https://images.unsplash.com/photo-1659353588817-1b417bf1aa40?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-07-b-avo.jpg https://images.unsplash.com/photo-1577048982771-1960014bde8b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-07-b-avo2.jpg https://images.unsplash.com/photo-1706510410403-07c24abac948?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-07-termo.jpg https://images.unsplash.com/photo-1698047681465-a75bcf38379e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
