@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-06 21:11 (Lisboa)
-Publicadas nesta execução: 2026-12-06-2110-reel-teste-ct-avenca-premium.json
+Última execução: 2026-12-07 10:30 (Lisboa)
+Publicadas nesta execução: 2026-12-07-1030-pode-telemovel-conduzir.json
