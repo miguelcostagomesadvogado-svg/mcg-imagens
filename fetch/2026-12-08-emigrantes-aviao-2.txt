@@ -1,0 +1,3 @@
+2026-12-08-emig-mangas.jpg https://images.unsplash.com/photo-1734591379327-f72aa29a6a24?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-08-emig-escada.jpg https://images.unsplash.com/photo-1694287080825-ce9b66eaa35c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-08-emig-casaco.jpg https://images.unsplash.com/photo-1610870156666-059617e8e149?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
