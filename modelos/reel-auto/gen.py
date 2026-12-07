@@ -9,7 +9,8 @@ peca.json (exemplo em exemplo.json):
   "pergunta": "Com que idade gostava de se reformar?",   # OBRIGATÓRIO: pergunta do apelo final aos comentários (até ~60 caracteres)
   "guia": "ACIDENTE",   # em vez da pergunta, quando o tema tem um guia ATIVO em guias/guias.json: «Escreva ACIDENTE nos comentários e receba o guia»
   "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
-  "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4"
+  "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4",
+  "curto": true   # opcional: Reel curto de 6 a 9 s (1 ou 2 planos); "lento" (ex.: 1.4) em cada plano abranda-o (5 s -> 7 s)
 }
 "x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
 Duração total entre 12 e 18 s (regra do Dr. Miguel: no máximo 18 s).
@@ -63,16 +64,24 @@ def gancho(p, ov):
 
 def main(spec):
     p = json.load(open(spec, encoding='utf-8'))
-    total = sum(c['dur'] for c in p['clips'])
-    if not 12 <= total <= 18:
-        sys.exit(f'ERRO: duração total {total} s (tem de estar entre 12 e 18 s)')
-    if not 2 <= len(p['clips']) <= 4:
-        sys.exit('ERRO: use 2 a 4 planos')
+    total = round(sum(c['dur'] * c.get('lento', 1) for c in p['clips']), 2)
+    if p.get('curto'):  # Reel curto (decidido pelo Dr. Miguel a 7 dez. 2026): 1 cena de ~5 s, abrandada para 6 a 9 s
+        if not 6 <= total <= 9:
+            sys.exit(f'ERRO: Reel curto com {total} s (tem de estar entre 6 e 9 s)')
+        if not 1 <= len(p['clips']) <= 2:
+            sys.exit('ERRO: Reel curto usa 1 ou 2 planos')
+    else:
+        if not 12 <= total <= 18:
+            sys.exit(f'ERRO: duração total {total} s (tem de estar entre 12 e 18 s)')
+        if not 2 <= len(p['clips']) <= 4:
+            sys.exit('ERRO: use 2 a 4 planos')
     out = p['saida']; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
     if not str(p.get('pergunta', '')).strip() and not p.get('guia'):
         sys.exit('ERRO: falta o campo "pergunta" (apelo final aos comentários, obrigatório em todos os Reels): '
                  'uma pergunta curta e fácil de responder, ligada ao tema, até ~60 caracteres. Pode ser a do primeiro comentário.')
     ov = '/tmp/reel_auto_gancho.png'
+    vazio = '/tmp/reel_auto_vazio.png'
+    Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)).save(vazio)
     gancho(p, ov)
     seg_png = marca.seguir('/tmp/reel_auto_seguir.png')
     fecho_png = (marca.comentarios_guia(p['guia'], '/tmp/reel_auto_fecho.png') if p.get('guia')
@@ -88,7 +97,7 @@ def main(spec):
     cmd += ['-loop', '1', '-i', ov,
             '-loop', '1', '-i', os.path.join(KIT, 'cta2.png'),
             '-loop', '1', '-i', os.path.join(KIT, 'arrow2.png'),
-            '-loop', '1', '-i', os.path.join(AQUI, 'som_auto.png'),
+            '-loop', '1', '-i', os.path.join(AQUI, 'som_auto.png') if p.get('ligue_o_som') else vazio,  # «Ligue o som» só nos Reels de bom dia (Dr. Miguel, 7 dez. 2026)
             '-loop', '1', '-i', seg_png,
             '-loop', '1', '-i', fecho_png,
             '-ss', str(p.get('musica_inicio', 0)), '-i', p['musica']]
@@ -97,7 +106,7 @@ def main(spec):
         x = float(c.get('x', 0.5))
         fc.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=increase,"
                   f"crop=1080:1920:(iw-1080)*{x}:(ih-1920)/2,setsar=1,fps=30,format=yuv420p,"
-                  f"trim=duration={c['dur']},setpts=PTS-STARTPTS[c{i}]")
+                  f"setpts=(PTS-STARTPTS)*{c.get('lento', 1)},trim=duration={c['dur'] * c.get('lento', 1)},setpts=PTS-STARTPTS[c{i}]")
     fc.append(''.join(f'[c{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=0[b]')
     fc.append(f'[{n}:v]format=rgba,fade=out:st={sai}:d=0.3:alpha=1[gan]')
     fc.append(f'[{n+1}:v]format=rgba,fade=in:st=2.4:d=0.35:alpha=1,fade=out:st={sai}:d=0.3:alpha=1[cta]')
@@ -135,7 +144,7 @@ def verificar(out, total):
     print(f"verificação: {'OK' if ok else 'FALHOU'} | {v['width']}x{v['height']} {v['codec_name']} | áudio {a[0]['codec_name'] if a else 'NENHUM'} "
           f"| {dur:.2f} s | {int(info['format']['size'])//1024} KB | volume médio {media[0] if media else '?'} | erros: {erros or 'nenhum'}")
     # folha de fotogramas para ver (Read): início, cada corte e fim
-    tempos = [0.3, 3.0, total * 0.45, total * 0.7, total - 2.4, total - 0.3]
+    tempos = [0.3, min(3.0, total * 0.4), total * 0.45, total * 0.7, total - 2.4, total - 0.3]
     fotos = []
     for i, t in enumerate(tempos):
         f = f'/tmp/reel_auto_f{i}.jpg'
