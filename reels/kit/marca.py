@@ -3,7 +3,7 @@
 2. apelo final aos comentários (uma pergunta fácil de responder + «Responda nos comentários»).
 
 Uso como módulo (reel-auto/gen.py, reels-pesquisa/gen.py):
-  seguir(saida.png)                       -> camada 1080x1920 com o botão no canto superior esquerdo
+  seguir(saida.png)                       -> camada 1080x1920 com o botão no canto inferior esquerdo (y 1450)
   botao_seguir(im, x, y, estilo)          -> desenha o botão numa imagem RGBA (estilos: 'pilula', 'so_botao', 'so_botao_ig')
   comentarios(pergunta, saida.png)        -> camada 1080x1920 com o cartão final (no lugar da caixa do gancho)
 Uso na linha de comandos (render.sh dos Reels de bom dia):
@@ -60,7 +60,7 @@ def botao_seguir(im, x, y, estilo='pilula'):
     return larg
 
 
-def seguir(saida, x=40, y=213):
+def seguir(saida, x=40, y=1450):  # em baixo à esquerda, por baixo do gancho e acima da zona da legenda do Instagram (Dr. Miguel, 7 dez. 2026; antes y=213, em cima)
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     larg = botao_seguir(im, x, y)
     if x + larg > 570:  # tem de caber à esquerda do ícone «Ligue o som» (começa em x 581 nos Reels de bom dia)
