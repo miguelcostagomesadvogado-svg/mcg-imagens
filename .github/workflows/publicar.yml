@@ -12,6 +12,7 @@ on:
         default: 'ciclo'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: publicar
   cancel-in-progress: false
@@ -47,3 +48,10 @@ jobs:
             git commit -m "Agenda: resultado da publicação"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
+      # Corrente: no fim de cada ciclo, arranca logo o seguinte. O cron do GitHub
+      # chegou a falhar 8 horas seguidas (8 dez. 2026) e a agenda ficou sem vigia.
+      - name: Arrancar o ciclo seguinte
+        if: always() && (github.event.inputs.modo || 'ciclo') == 'ciclo'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publicar.yml --ref main -f modo=ciclo -R "${{ github.repository }}" || true
