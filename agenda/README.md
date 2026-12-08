@@ -1,5 +1,7 @@
 > **Temas aprovados à espera de carrossel:** ler sempre `temas/pendentes.md` antes de escolher os temas do dia.
 
+> **Formato e ângulo (Dr. Miguel, 8 dez. 2026):** cada peça leva os campos `"formato"` e `"angulo"`, escolhidos pelas regras de `agenda/CRIATIVOS-META.md` (guia de criativos da Meta adaptado ao Estatuto da OA). Antes de cada push, correr `python3 publicar/variedade.py` e corrigir os avisos.
+
 # Agenda de publicações
 
 Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Action
@@ -22,6 +24,7 @@ Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Ac
 - `tipo`: `carrossel` (2 a 20 imagens 1080x1350), `imagem` (1 imagem), `story` (1 ou mais imagens 1080x1920, cada uma publicada como story), `texto` (só Facebook, sem imagens), `reel` (campo `video` com o MP4 1080x1920 de 12 a 18 s, com música; `capa_ms` opcional = instante da capa em milissegundos). Reel automático diário: ver `modelos/reel-auto/LEIA-ME.md`.
 - `imagens`: caminhos no repositório, pela ordem, sempre JPEG.
 - `legenda`: vazia nos stories. **No máximo 5 hashtags** (limite do Instagram): sempre #Portugal #DefendaOsSeusDireitos e mais 3 do tema, com acentos corretos, sem localidades nem países. O publicador corta automaticamente o que passar de 5, mas a legenda deve já vir certa.
+- `formato` e `angulo`: obrigatórios desde 9 dez. 2026; valores e regras em `agenda/CRIATIVOS-META.md`. O publicador ignora-os; servem para variar formatos e motivos e para o ranking semanal.
 - `aprovado`: só passa a `true` depois do "sim" do Dr. Miguel.
 - `comentario` (opcional, carrosséis e imagens): texto do primeiro comentário, publicado pela própria página logo a seguir à peça, no Instagram e no Facebook. A API não permite fixar comentários: o Dr. Miguel fixa-o à mão quando puder. Se o comentário falhar, a peça fica publicada na mesma e o erro aparece em `erros_comentario` e no `ESTADO.md`.
 - `publicar_atrasado` (opcional): `true` para publicar mesmo com mais de 6 h de atraso. Sem isso, uma peça atrasada mais de 6 h vai para `atrasadas/` e não sai.
