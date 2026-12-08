@@ -50,3 +50,6 @@ Ao fim de 3 dias, lista ordenada ao Dr. Miguel; ele partilha os melhores com tod
   pergunta + «Responda nos comentários.»; «Guarde e partilhe.»; bloco de contactos; nota; exatamente 5 hashtags. Primeiro comentário diferente
   da pergunta, nunca repetido (grep em agenda/), máx. 1 emoji. Regras da Ordem como sempre.
 - Registo: `FEITOS.md` (data, hora, slug, série, área, tema, planos usados).
+
+## Guia de criativos da Meta (8 dez. 2026)
+Seguir também `agenda/CRIATIVOS-META.md`: peças com `"formato": "mito-ou-lei"` (ou `"como-trabalhamos"`) e um `"angulo"`; nos 10 Reels de teste do dia, usar os seis ângulos, para o ranking mostrar qual motivo o público prefere. Continuam sem música (decisão de 5 dez.).
