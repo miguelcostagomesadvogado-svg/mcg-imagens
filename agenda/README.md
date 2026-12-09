@@ -96,3 +96,7 @@ Campo `"reel_teste": true` numa peça `"tipo": "reel"` com `"redes": ["instagram
 
 - A imagem leva, **em grande e em destaque, a primeira página do jornal** (o cabeçalho com o logótipo do jornal e o título da notícia, tal como saiu), a partir da foto que o Dr. Miguel enviar: «uma primeira página tem muito mais impacto». Não serve um recorte pequeno só com o título. Ficam de fora as outras fotografias, notícias e anúncios da página.
 - **Menos texto** na imagem: título + no máximo duas linhas curtas («O que decidiu o tribunal» e «Para si»). A explicação completa vai na legenda, que também deve ser mais curta do que a de 9 dez. (motos de água).
+
+## Apagar ou substituir uma publicação já feita (só a pedido expresso do Dr. Miguel)
+
+Ficheiro em `agenda/` com `"tipo": "apagar"`, `"aprovado": true` e `"ids": {"facebook": "<id em feito>", "instagram": "<id em feito>"}`. O publicador apaga a do **Facebook**; a do **Instagram** a API da Meta não deixa apagar: apaga-se pelo Chrome do escritório (publicação → «…» → Eliminar). Para substituir: publicar primeiro a nova, confirmar que saiu e só depois apagar a antiga.
