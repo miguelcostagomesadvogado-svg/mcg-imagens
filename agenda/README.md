@@ -91,3 +91,8 @@ Campo `"reel_teste": true` numa peça `"tipo": "reel"` com `"redes": ["instagram
 - Os Reels de teste são sem música (formato «Mito ou lei?» e «Como trabalhamos», `modelos/reel-lei/`), 10 por dia.
 - O publicador vai buscar as métricas (visualizações, alcance, gostos, comentários, partilhas, guardados, tempo médio de visualização) entre as 6 h e os 7 dias de vida, de 3 em 3 horas, e guarda-as no campo `metricas` da peça em `agenda/publicado/`, com o `link`.
 - Ao fim de 3 dias, a tarefa diária envia ao Dr. Miguel a lista ordenada.
+
+## «O Advogado comenta» a partir de uma notícia de jornal (pedido do Dr. Miguel, 9 dez. 2026)
+
+- A imagem leva um **pequeno recorte da notícia** (só o título, tal como saiu no jornal, a partir da foto que o Dr. Miguel enviar ou da capa do dia), com o nome do jornal e a data, para as pessoas perceberem logo do que se trata. O recorte fica pequeno, sobre a fotografia ou ao lado do título, nunca a página inteira.
+- **Menos texto** na imagem: título + no máximo duas linhas curtas («O que decidiu o tribunal» e «Para si»). A explicação completa vai na legenda, que também deve ser mais curta do que a de 9 dez. (motos de água).
