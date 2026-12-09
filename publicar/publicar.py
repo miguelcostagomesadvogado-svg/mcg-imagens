@@ -834,6 +834,24 @@ def main():
             continue
         if not peca.get("aprovado"):
             continue
+        if peca.get("tipo") == "apagar":
+            # Apaga publicações já feitas (só a pedido expresso do Dr. Miguel): "ids": {"facebook": "...", "instagram": "..."}.
+            # Uma única tentativa por rede; o resultado fica em "apagado".
+            res = peca.setdefault("apagado", {})
+            for rede, rid in (peca.get("ids") or {}).items():
+                if rede in res:
+                    continue
+                try:
+                    pedido("POST", str(rid), {"method": "delete"})
+                    res[rede] = "apagado"
+                except ErroMeta as e:
+                    res[rede] = f"ERRO: {e}"
+                print(f"APAGAR {os.path.basename(caminho)} {rede}: {res[rede]}")
+            peca["apagado_em"] = f"{agora():%Y-%m-%d %H:%M}"
+            guardar(caminho, peca)
+            mover(caminho, "publicado")
+            publicadas.append(os.path.basename(caminho) + " (apagar)")
+            continue
         quando = ler_hora(peca["quando"])
         redes = peca.get("redes", ["instagram", "facebook"])
         horas = {r: hora_rede(peca, r) for r in redes}
