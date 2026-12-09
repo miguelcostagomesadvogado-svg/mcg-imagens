@@ -18,5 +18,11 @@
     "facebook"
   ],
   "aprovado": true,
-  "via": "github"
+  "via": "github",
+  "feito": {
+    "facebook": "649405248528469_2058963288491911"
+  },
+  "comentado": {
+    "facebook": "2058963288491911_1576885187794679"
+  }
 }
