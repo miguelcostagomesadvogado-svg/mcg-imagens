@@ -4,3 +4,4 @@
 - 44752 · 51429 · 51392 · 51389 · 51403 · 51386 · 10455 · 8757 · 44745 · 44746 · 2026-12-06 · 10 Reels de teste (reutilizáveis noutros Reels de teste)
 - 4830 · 101398 · 2026-12-07 · Reel «Como funciona a nossa consulta» (aprovado, agendado 7 dez. 19h30)
 - hf-acidente · hf-pensao · hf-heranca (Higgsfield Seedance 2.0 Fast) · 2026-12-07 · 3 Reels curtos agendados 8-10 dez.
+- 32182 · 25486 · 2026-12-09 · Reel 18h suplemento das pensões (descarregado e não usado: 32837)

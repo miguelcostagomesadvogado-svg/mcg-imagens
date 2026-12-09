@@ -1,0 +1,31 @@
+{
+ "clips": [
+  {
+   "ficheiro": "videos/2026-12-09-reel-2.mp4",
+   "inicio": 0.3,
+   "dur": 4.0,
+   "x": 0.42,
+   "lento": 1.3
+  },
+  {
+   "ficheiro": "videos/2026-12-09-reel-2.mp4",
+   "inicio": 4.3,
+   "dur": 3.8,
+   "x": 0.85,
+   "lento": 1.3
+  },
+  {
+   "ficheiro": "videos/2026-12-09-reel-3.mp4",
+   "inicio": 3.0,
+   "dur": 3.2,
+   "x": 0.3
+  }
+ ],
+ "gancho": "O suplemento de até 200 euros chega com a pensão sem ter de o pedir",
+ "dourado": 3,
+ "selo": "O ADVOGADO COMENTA",
+ "pergunta": "Já recebeu o suplemento deste mês?",
+ "musica": "musica/mixkit-85.mp3",
+ "musica_inicio": "auto",
+ "saida": "reels/auto/2026-12-09-1800-suplemento-pensoes.mp4"
+}
