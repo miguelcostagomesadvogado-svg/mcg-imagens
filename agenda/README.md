@@ -94,5 +94,5 @@ Campo `"reel_teste": true` numa peça `"tipo": "reel"` com `"redes": ["instagram
 
 ## «O Advogado comenta» a partir de uma notícia de jornal (pedido do Dr. Miguel, 9 dez. 2026)
 
-- A imagem leva um **pequeno recorte da notícia** (só o título, tal como saiu no jornal, a partir da foto que o Dr. Miguel enviar ou da capa do dia), com o nome do jornal e a data, para as pessoas perceberem logo do que se trata. O recorte fica pequeno, sobre a fotografia ou ao lado do título, nunca a página inteira.
+- A imagem leva, **em grande e em destaque, a primeira página do jornal** (o cabeçalho com o logótipo do jornal e o título da notícia, tal como saiu), a partir da foto que o Dr. Miguel enviar: «uma primeira página tem muito mais impacto». Não serve um recorte pequeno só com o título. Ficam de fora as outras fotografias, notícias e anúncios da página.
 - **Menos texto** na imagem: título + no máximo duas linhas curtas («O que decidiu o tribunal» e «Para si»). A explicação completa vai na legenda, que também deve ser mais curta do que a de 9 dez. (motos de água).
