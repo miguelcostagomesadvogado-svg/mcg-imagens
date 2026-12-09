@@ -19,10 +19,10 @@ com pasta própria (`cj1d/agenda/`) e segredo próprio `META_TOKEN_CJ1D` (os ids
   titular, cônjuge e filhos que vivem consigo. Confirmar sempre em https://mcgadvogado.pt/avencas.html.
 - Pagamento: MB WAY ou transferência. Nunca IBAN nas redes.
 
-## Rotina diária (3 peças, todas a sair sozinhas)
-- 08h30 Story: capa da peça do dia (1080x1920).
+## Rotina diária (1 peça, a sair sozinha)
 - 12h30 Publicação principal no feed (Instagram e Facebook): carrossel de 5 diapositivos ou imagem única, alternando.
-- 20h30 Story: cartão do serviço (passos, valor ou Essential), diferente do da manhã.
+- SEM STORIES (decisão do Dr. Miguel, 1 dez. 2026): não criar, renderizar nem agendar Stories. Reavaliar só aos
+  10.000 seguidores. Os Stories que estavam agendados até 21 dez. foram retirados da agenda a 9 dez. 2026.
 
 ## Conteúdo: SÓ o serviço CJ1D (decisão do Dr. Miguel, 1 dez. 2026)
 As consultas da CJ1D podem ser sobre QUALQUER assunto jurídico (trabalho, família, heranças, arrendamento, acidentes,
