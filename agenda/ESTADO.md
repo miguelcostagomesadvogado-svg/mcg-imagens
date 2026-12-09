@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-08 20:02 (Lisboa)
-Publicadas nesta execução: 2026-12-08-2000-carrossel-patrimonio-estragos-inquilino.json
+Última execução: 2026-12-09 08:48 (Lisboa)
+Publicadas nesta execução: 2026-12-09-0850-comenta-motos-agua-acidente-trabalho.json
