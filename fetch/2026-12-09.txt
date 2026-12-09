@@ -1,0 +1,9 @@
+2026-12-09-a-luzes.jpg https://images.unsplash.com/photo-1763256340515-9a5603d4bc03?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-a-arvore.jpg https://images.unsplash.com/photo-1670787223448-365a41da9d85?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-a-loja.jpg https://images.unsplash.com/photo-1733282176062-76a6ce0e6a7f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-pode-noiva.jpg https://images.unsplash.com/photo-1748040073588-5020544d4f84?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-pode-casal.jpg https://images.unsplash.com/photo-1743017523548-540a7a0b682b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-b-chaves.jpg https://images.unsplash.com/photo-1743487014165-c26c868b8186?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-09-reel-1.mp4 https://assets.mixkit.co/videos/32837/32837-1080.mp4
+2026-12-09-reel-2.mp4 https://assets.mixkit.co/videos/32182/32182-1080.mp4
+2026-12-09-reel-3.mp4 https://assets.mixkit.co/videos/25486/25486-1080.mp4
