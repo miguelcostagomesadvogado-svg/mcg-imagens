@@ -5,3 +5,6 @@
 - 4830 · 101398 · 2026-12-07 · Reel «Como funciona a nossa consulta» (aprovado, agendado 7 dez. 19h30)
 - hf-acidente · hf-pensao · hf-heranca (Higgsfield Seedance 2.0 Fast) · 2026-12-07 · 3 Reels curtos agendados 8-10 dez.
 - 32182 · 25486 · 2026-12-09 · Reel 18h suplemento das pensões (descarregado e não usado: 32837)
+- 42136 · 2026-12-10 · reel 18h00 produtos perigosos (telemóvel, compras online)
+- 42124 · 2026-12-10 · reel 18h00 produtos perigosos (senhora abre prenda)
+- 31274 · 2026-12-10 · reel 18h00 produtos perigosos (mãe e filha abrem encomenda)

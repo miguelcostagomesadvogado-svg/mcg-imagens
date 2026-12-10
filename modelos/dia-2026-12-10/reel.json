@@ -1,0 +1,16 @@
+{
+ "clips": [
+  {"ficheiro": "videos/2026-12-10-reel-1.mp4", "inicio": 0.5, "dur": 4.0, "x": 0.5},
+  {"ficheiro": "videos/2026-12-10-reel-2.mp4", "inicio": 2.5, "dur": 5.0, "x": 0.5},
+  {"ficheiro": "videos/2026-12-10-reel-3.mp4", "inicio": 3.0, "dur": 5.0, "x": 0.45}
+ ],
+ "gancho": "Produto recolhido por ser perigoso dá direito a solução sem custos",
+ "dourado": 2,
+ "selo": "O ADVOGADO COMENTA",
+ "pergunta": "Já comprou prendas de Natal online?",
+ "musica": "musica/mixkit-493.mp3",
+ "musica_inicio": "auto",
+ "formato": "reel",
+ "angulo": "noticia",
+ "saida": "reels/auto/2026-12-10-1800-produtos-perigosos.mp4"
+}
