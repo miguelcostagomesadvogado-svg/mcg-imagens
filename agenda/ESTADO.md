@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-10 19:32 (Lisboa)
-Publicadas nesta execução: 2026-12-10-1930-reel-curto-heranca-emigrantes.json
+Última execução: 2026-12-10 20:02 (Lisboa)
+Publicadas nesta execução: 2026-12-10-2000-carrossel-patrimonio-carolina-sinal.json
