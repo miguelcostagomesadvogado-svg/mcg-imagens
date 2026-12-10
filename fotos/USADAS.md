@@ -130,3 +130,6 @@ ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em 
 - 2026-12-09: 2026-12-09-pode-noiva.jpg (photo-1748040073588, 10h30) · 2026-12-09-a-arvore.jpg (photo-1670787223448, 12h30) · 2026-12-09-b-chaves.jpg (photo-1743487014165, 20h00); não usadas: a-luzes, a-loja, pode-casal
 - 2026-12-09 (extra, O Advogado comenta, motos de água): 2026-12-09-mota-agua-colegas.jpg (photo-1554132267); também na versão com a primeira página do JN (0905-imagem.jpg, capa: fotos/2026-12-09-capa-jn.jpg, foto do Dr. Miguel); não usadas: mota-agua-senhora (photo-1741231953663), mota-agua-duas (photo-1680238577907)
 - 2026-12-09 · ficha Google CJ1D · photo-1796096390751-b27bc14bb78b (Ghqt4yQ1884, davca71) · mãos a segurar fotografias de família antigas sobre um álbum (heranças)
+- 2026-12-10-pode-chamine.jpg (photo-1732734109647) · 1030 imagem
+- 2026-12-10-a-arvore2.jpg (photo-1765817445317) · 1230 carrossel
+- 2026-12-10-b-assina.jpg (photo-1781888695510) · 2000 carrossel
