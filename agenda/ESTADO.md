@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-10 10:30 (Lisboa)
-Publicadas nesta execução: 2026-12-10-1030-pode-fumo-lareira.json
+Última execução: 2026-12-10 12:32 (Lisboa)
+Publicadas nesta execução: 2026-12-10-1230-carrossel-rute-conta-conjunta.json
