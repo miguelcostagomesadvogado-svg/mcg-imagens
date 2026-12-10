@@ -10,9 +10,6 @@ peca.json (exemplo em exemplo.json):
   "guia": "ACIDENTE",   # em vez da pergunta, quando o tema tem um guia ATIVO em guias/guias.json: «Escreva ACIDENTE nos comentários e receba o guia»
   "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
   "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4",
-  "jornal": {"imagem": "fotos/jornal-AAAA-MM-DD-jn.jpg", "legenda": "JORNAL DE NOTÍCIAS · 10 DEZ 2026", "ate": 6},
-      # opcional («O Advogado comenta», Dr. Miguel, 10 dez. 2026): primeira página ou página interior do jornal em que saiu
-      # a notícia, num cartão por cima do vídeo, acima da caixa do gancho, do início até "ate" segundos (por omissão 6)
   "curto": true   # opcional: Reel curto de 6 a 9 s (1 ou 2 planos); "lento" (ex.: 1.4) em cada plano abranda-o (5 s -> 7 s)
 }
 "x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
@@ -65,36 +62,6 @@ def gancho(p, ov):
     sys.exit(f'ERRO: o gancho não cabe em 3 linhas com espaços normais ({linhas}, {gaps}). Reescreva-o (60 a 72 caracteres, sem palavra sozinha na última linha).')
 
 
-def cartao_jornal(j, saida):
-    """Cartão com a página do jornal (primeira página ou página interior), acima da caixa do gancho (que começa em y=960)."""
-    from PIL import ImageDraw, ImageFont, ImageFilter
-    NAVY = (14, 32, 64); GOLD = (201, 162, 77)
-    pag = Image.open(j['imagem']).convert('RGB')
-    if min(pag.size) < 300:
-        sys.exit('ERRO: a imagem do jornal é demasiado pequena para se ler (menos de 300 px)')
-    esc = min(900 / pag.width, 560 / pag.height)
-    pag = pag.resize((round(pag.width * esc), round(pag.height * esc)), Image.LANCZOS)
-    m = 14  # moldura branca
-    cw, ch = pag.width + 2 * m, pag.height + 2 * m
-    x0 = (1080 - cw) // 2; y1 = 850; y0 = y1 - ch
-    im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
-    sombra = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0))
-    ImageDraw.Draw(sombra).rounded_rectangle((x0 + 6, y0 + 12, x0 + cw + 6, y1 + 12), radius=14, fill=(0, 0, 0, 150))
-    im = Image.alpha_composite(im, sombra.filter(ImageFilter.GaussianBlur(14)))
-    d = ImageDraw.Draw(im)
-    d.rounded_rectangle((x0, y0, x0 + cw, y1), radius=14, fill=(255, 255, 255, 255))
-    im.paste(pag, (x0 + m, y0 + m))
-    f = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf', 30)
-    t = j.get('legenda', '').upper()
-    if t:
-        tw = d.textlength(t, font=f)
-        px = (1080 - tw) / 2
-        d.rounded_rectangle((px - 26, y1 + 18, px + tw + 26, y1 + 76), radius=29, fill=NAVY + (235,))
-        d.text((px, y1 + 28), t, font=f, fill=GOLD)
-    im.save(saida)
-    return saida
-
-
 def main(spec):
     p = json.load(open(spec, encoding='utf-8'))
     total = round(sum(c['dur'] * c.get('lento', 1) for c in p['clips']), 2)
@@ -134,9 +101,6 @@ def main(spec):
             '-loop', '1', '-i', seg_png,
             '-loop', '1', '-i', fecho_png,
             '-ss', str(p.get('musica_inicio', 0)), '-i', p['musica']]
-    jor = p.get('jornal')
-    if jor:
-        cmd += ['-loop', '1', '-i', cartao_jornal(jor, '/tmp/reel_auto_jornal.png')]
     fc = []
     for i, c in enumerate(p['clips']):
         x = float(c.get('x', 0.5))
@@ -155,11 +119,7 @@ def main(spec):
     fc.append("[v2][ar]overlay=x=522:y='1328+8*abs(sin(t*5))':shortest=1[v3]")
     fc.append('[v3][som]overlay=0:0:shortest=1[v4]')
     fc.append('[v4][seg]overlay=0:0:shortest=1[v5]')
-    if jor:
-        ate = min(float(jor.get('ate', 6)), sai)
-        fc.append(f'[{n+7}:v]format=rgba,fade=in:st=0.15:d=0.35:alpha=1,fade=out:st={ate}:d=0.35:alpha=1[jor]')
-        fc.append("[v5][jor]overlay=x=0:y='if(lt(t,0.5),(0.5-t)*60,0)':shortest=1[v5j]")
-    fc.append(f"[{'v5j' if jor else 'v5'}][fecho]overlay=0:0:shortest=1,format=yuv420p[v]")
+    fc.append('[v5][fecho]overlay=0:0:shortest=1,format=yuv420p[v]')
     fc.append(f'[{n+6}:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.15,'
               f'afade=t=out:st={total-1.2}:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]')
     cmd += ['-filter_complex', ';'.join(fc), '-map', '[v]', '-map', '[a]', '-t', str(total),

@@ -1,7 +1,6 @@
 name: Descarregar fotografias
 # fetch/*.txt, uma linha por ficheiro:
 #   <nome>.jpg <url do Unsplash>                  -> fotos/<nome>.jpg
-#   jornal-<nome>.jpg <url da imagem>            -> fotos/jornal-<nome>.jpg (página de jornal, endereço usado tal como está)
 #   <nome>.mp4 <url .mp4 do Mixkit>               -> videos/<nome>.mp4 (tenta o url indicado e, se falhar, 720p; corta a 15 s e comprime, sem som)
 #   <nome>.mp3 <url .mp3>                         -> musica/<nome>.mp3
 #   musica-mixkit <url de uma página de música do Mixkit> <quantas>   -> descarrega as primeiras faixas dessa página para musica/
@@ -52,10 +51,6 @@ jobs:
                 *.mp3)
                   [ -f "musica/$name" ] && continue
                   curl -sSL --fail -o "musica/$name" "$url" || { echo "FALHOU: $name"; rm -f "musica/$name"; } ;;
-                jornal-*)
-                  # página de jornal (primeira página ou página interior): descarrega o endereço tal como está
-                  [ -f "fotos/$name" ] && continue
-                  curl -sSL --fail -A "Mozilla/5.0" -o "fotos/$name" "$url" || { echo "FALHOU: $name"; rm -f "fotos/$name"; } ;;
                 *)
                   [ -f "fotos/$name" ] && continue
                   curl -sSL --fail -o "fotos/$name" "$url&w=1600" || { echo "FALHOU: $name"; rm -f "fotos/$name"; } ;;

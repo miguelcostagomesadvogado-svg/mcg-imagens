@@ -37,11 +37,3 @@ Obrigatório em todos os Reels: caixa final no ecrã com uma pergunta curta e "C
 
 ## Guia de criativos da Meta (8 dez. 2026)
 Seguir também `agenda/CRIATIVOS-META.md`: gancho todo legível até 1,5 s, marca visível desde o início, texto entre y 220 e y 1400, cortes secos, campos `"formato"` e `"angulo"` na peça. Reels curtos (`reel-curto`): 7 a 10 s.
-
-## Página do jornal no «O Advogado comenta» (Dr. Miguel, 10 dez. 2026)
-Gostou muito do formato em que a notícia aparece com a primeira página (ou a página interior) do jornal: «dá autoridade, mostra conhecimento e atualidade». Quer isto de forma regular, idealmente todos os dias.
-- Campo opcional `"jornal"` na peça: `{"imagem": "fotos/jornal-AAAA-MM-DD-<jornal>.jpg", "legenda": "JORNAL DE NOTÍCIAS · 10 DEZ 2026", "ate": 6}`. O gerador põe a página num cartão branco por cima do vídeo, acima da caixa do gancho, com o nome do jornal e a data numa pílula, do início até `ate` segundos.
-- A imagem tem de se ler: de preferência o recorte com o cabeçalho do jornal e o título da notícia (ex.: `fotos/2026-12-09-capa-jn.jpg`); a página inteira só se o título se ler no telemóvel. Ver sempre o fotograma dos 4 s antes de agendar.
-- Imagens de jornal no ficheiro fetch: linha `jornal-AAAA-MM-DD-<jornal>.jpg <url direto da imagem>` (vai para `fotos/`). Páginas interiores são de acesso pago: só com fotografia enviada pelo Dr. Miguel.
-- O cabeçalho do jornal é a exceção à regra «sem marcas de terceiros»: identifica a fonte. A legenda indica sempre o jornal e a data.
-- Sem página disponível ou legível, o Reel sai como antes, sem cartão.
