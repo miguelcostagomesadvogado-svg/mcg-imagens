@@ -139,3 +139,6 @@ ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em 
 
 ## 2026-12-11 (Como trabalhamos 11h00 · partilhas e heranças)
 ct-herancas-mulher-moldura.jpg (photo-1508443069306, capa: senhora com moldura de fotografia de família); miguel-oficial-secretaria.jpg no fecho. Não usadas: ct-herancas-mulher-mesa.jpg (photo-1568048448285, a sorrir, pouca ligação ao tema); ct-herancas-mulher-album.jpg (photo-1701546858919, já usada a 26 nov.).
+
+## 2026-12-11 (MCG Semanal n.º 2 · acidentes de viação)
+semanal-n2-mulher-carro-telefone.jpg (photo-1738773627398, capa da revista: senhora encostada a um carro, mão na cabeça; não voltar a usar esta modelo). Não usadas: semanal-n2-mulher-sai-carro.jpg (photo-1561035045, rosto tapado), semanal-n2-mulher-carro-noite.jpg (photo-1786206089358, pouca ligação ao tema).
