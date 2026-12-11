@@ -1,0 +1,3 @@
+ct-herancas-mulher-album.jpg https://images.unsplash.com/photo-1701546858919-a443925c3d17?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-herancas-mulher-mesa.jpg https://images.unsplash.com/photo-1568048448285-2e7130f06cbd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-herancas-mulher-moldura.jpg https://images.unsplash.com/photo-1508443069306-a7ea479e96d3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
