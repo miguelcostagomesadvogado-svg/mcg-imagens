@@ -1,0 +1,3 @@
+semanal-n2-mulher-carro-telefone.jpg https://images.unsplash.com/photo-1738773627398-4d8a64fffbca?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+semanal-n2-mulher-sai-carro.jpg https://images.unsplash.com/photo-1561035045-176e9fd8b4bb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+semanal-n2-mulher-carro-noite.jpg https://images.unsplash.com/photo-1786206089358-ce233fc9d37b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
