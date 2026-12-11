@@ -37,3 +37,6 @@ Obrigatório em todos os Reels: caixa final no ecrã com uma pergunta curta e "C
 
 ## Guia de criativos da Meta (8 dez. 2026)
 Seguir também `agenda/CRIATIVOS-META.md`: gancho todo legível até 1,5 s, marca visível desde o início, texto entre y 220 e y 1400, cortes secos, campos `"formato"` e `"angulo"` na peça. Reels curtos (`reel-curto`): 7 a 10 s.
+
+## Reel bilingue PT/EN (11 dez. 2026)
+Campo opcional `"traducao"` (até 2 linhas, ~70 caracteres) com `"lingua": "en"` (ou `"fr"`): legenda traduzida do gancho numa caixa por cima dele, com o rótulo EN/FR. Usado no Reel bilingue de quinta às 16h00; regras em `agenda/LINGUAS.md`.
