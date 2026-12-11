@@ -10,6 +10,7 @@ peca.json (exemplo em exemplo.json):
   "guia": "ACIDENTE",   # em vez da pergunta, quando o tema tem um guia ATIVO em guias/guias.json: «Escreva ACIDENTE nos comentários e receba o guia»
   "musica": "musica/x.mp3", "musica_inicio": "auto",   # "auto" salta a introdução parada (não escolhe o trecho mais forte)
   "saida": "reels/auto/AAAA-MM-DD-1800-slug.mp4",
+  "traducao": "Hook translated into English", "lingua": "en",   # opcional: Reel bilingue (agenda/LINGUAS.md); legenda EN/FR por cima do gancho, até 2 linhas
   "curto": true   # opcional: Reel curto de 6 a 9 s (1 ou 2 planos); "lento" (ex.: 1.4) em cada plano abranda-o (5 s -> 7 s)
 }
 "x" (0 a 1) é onde se corta na horizontal quando o plano é deitado (0.5 = centro).
@@ -55,7 +56,8 @@ def inicio_musica(ficheiro, total):
 
 def gancho(p, ov):
     for tam, entre in ((60, 76), (57, 74), (54, 72)):
-        linhas, gaps, fundo = desenhar(p['gancho'], p.get('dourado', 2), tam, entre, p.get('selo', 'MCG ADVOGADO'), ov)
+        linhas, gaps, fundo = desenhar(p['gancho'], p.get('dourado', 2), tam, entre, p.get('selo', 'MCG ADVOGADO'), ov,
+                                         p.get('traducao'), p.get('lingua', 'en').upper())
         if len(linhas) == 3 and len(linhas[-1].split()) >= 2 and fundo <= 1308 and all(g <= 45 for g in gaps):
             print('gancho', tam, linhas, 'espaços', gaps, 'fundo', fundo)
             return

@@ -2,6 +2,8 @@
 
 > **Formato e ângulo (Dr. Miguel, 8 dez. 2026):** cada peça leva os campos `"formato"` e `"angulo"`, escolhidos pelas regras de `agenda/CRIATIVOS-META.md` (guia de criativos da Meta adaptado ao Estatuto da OA). Antes de cada push, correr `python3 publicar/variedade.py` e corrigir os avisos.
 
+> **Inglês e francês (Dr. Miguel, 11 dez. 2026):** 3 peças por semana às 16h00 (terça carrossel em inglês, quinta Reel bilingue PT/EN, sábado carrossel em francês), feitas pela tarefa semanal «Peças em inglês e francês». Regras, blocos de contactos e cadência em `agenda/LINGUAS.md`. Não ocupar as 16h00 de terça, quinta e sábado com outras peças.
+
 # Agenda de publicações
 
 Cada peça é um ficheiro `AAAA-MM-DD-HHMM-<slug>.json` nesta pasta. A GitHub Action
