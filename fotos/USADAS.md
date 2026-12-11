@@ -133,3 +133,6 @@ ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em 
 - 2026-12-10-pode-chamine.jpg (photo-1732734109647) · 1030 imagem
 - 2026-12-10-a-arvore2.jpg (photo-1765817445317) · 1230 carrossel
 - 2026-12-10-b-assina.jpg (photo-1781888695510) · 2000 carrossel
+- 2026-12-11-pode-viagem.jpg (photo-1722496074455) · 1030 imagem
+- 2026-12-11-a-encomenda.jpg (photo-1772158397194) · 1230 carrossel
+- viacao-carro-fumo.jpg (photo-1643323921193) · 2000 carrossel (descarregada a 14 nov., nunca publicada)

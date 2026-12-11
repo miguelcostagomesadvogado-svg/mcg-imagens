@@ -1,0 +1,16 @@
+{
+ "clips": [
+  {"ficheiro": "videos/2026-12-11-reel-4.mp4", "inicio": 1.0, "dur": 5.0, "x": 0.78},
+  {"ficheiro": "videos/2026-12-11-reel-2.mp4", "inicio": 2.0, "dur": 5.0, "x": 0.22},
+  {"ficheiro": "videos/2026-12-11-reel-3.mp4", "inicio": 3.0, "dur": 5.0, "x": 0.3}
+ ],
+ "gancho": "Antes de uma suspensão na escola, o aluno tem direito a ser ouvido",
+ "dourado": 3,
+ "selo": "O ADVOGADO COMENTA",
+ "pergunta": "Na sua escola, os castigos eram justos?",
+ "musica": "musica/mixkit-834.mp3",
+ "musica_inicio": "auto",
+ "formato": "reel",
+ "angulo": "noticia",
+ "saida": "reels/auto/2026-12-11-1800-aluno-ouvido.mp4"
+}
