@@ -103,7 +103,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora a ler um documento impresso com atenção. Texto: «No fim da consulta jurídica fica com um parecer escrito: a nossa posição sobre o seu caso, as opções que tem e o passo seguinte. Pode lê-lo com calma e mostrá-lo a quem quiser.»
 - Hashtags: #parecerjurídico #consultajurídica #direitos · Comentário: «Prefere explicações por escrito ou de viva voz?»
 
-### 10. [ ] sex 11 dez · CARROSSEL · ÁREAS — Partilhas e heranças
+### 10. [x] 2026-12-11 agenda/2026-12-11-1100-como-trabalhamos-partilhas-e-herancas.json · sex 11 dez · CARROSSEL · ÁREAS — Partilhas e heranças
 - S1 (foto: família à mesa numa casa antiga, ou senhora com fotografias de família): «Partilhas e heranças. **Como trabalhamos.**»
 - S2: Habilitação de herdeiros, partilha por acordo, inventário quando os herdeiros não se entendem, heranças com imóveis e contas no estrangeiro.
 - S3: O que reunir: certidão de óbito, testamento (se houver), cadernetas prediais, certidões do registo predial, extratos bancários.

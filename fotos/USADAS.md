@@ -136,3 +136,6 @@ ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em 
 - 2026-12-11-pode-viagem.jpg (photo-1722496074455) · 1030 imagem
 - 2026-12-11-a-encomenda.jpg (photo-1772158397194) · 1230 carrossel
 - viacao-carro-fumo.jpg (photo-1643323921193) · 2000 carrossel (descarregada a 14 nov., nunca publicada)
+
+## 2026-12-11 (Como trabalhamos 11h00 · partilhas e heranças)
+ct-herancas-mulher-moldura.jpg (photo-1508443069306, capa: senhora com moldura de fotografia de família); miguel-oficial-secretaria.jpg no fecho. Não usadas: ct-herancas-mulher-mesa.jpg (photo-1568048448285, a sorrir, pouca ligação ao tema); ct-herancas-mulher-album.jpg (photo-1701546858919, já usada a 26 nov.).
