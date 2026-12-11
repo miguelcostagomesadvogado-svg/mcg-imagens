@@ -142,3 +142,4 @@ ct-herancas-mulher-moldura.jpg (photo-1508443069306, capa: senhora com moldura d
 
 ## 2026-12-11 (MCG Semanal n.º 2 · acidentes de viação)
 semanal-n2-mulher-carro-telefone.jpg (photo-1738773627398, capa da revista: senhora encostada a um carro, mão na cabeça; não voltar a usar esta modelo). Não usadas: semanal-n2-mulher-sai-carro.jpg (photo-1561035045, rosto tapado), semanal-n2-mulher-carro-noite.jpg (photo-1786206089358, pouca ligação ao tema).
+semanal-n2-reel-mulher-carro-mao-cabeca.jpg (photo-1681296115470, Reel de domingo 13 dez.: senhora de óculos escuros dentro do carro, mão na cabeça; não voltar a usar esta modelo). Não usadas: semanal-n2-reel-mulher-preocupada-volante.jpg (photo-1753155423540, plano demasiado fechado), semanal-n2-reel-homem-carro-mao-rosto.jpg (photo-1677538461290, muito escura).
