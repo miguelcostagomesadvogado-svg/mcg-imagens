@@ -12,6 +12,7 @@ Objetivo: atrair estrangeiros que vivem em Portugal, ganhar autoridade e projeç
 
 - 16h00 porque é uma das horas extra do `agenda/README.md` (fora das 10h, 10h30, 12h30, 18h, 19h30 e 20h do plano diário) e ainda está dentro da boa hora do Facebook. Ao sábado as 16h00 de Lisboa são 17h00 em França.
 - Quem faz: a tarefa agendada semanal «Peças em inglês e francês» (segunda às 07h17), que prepara as três peças da semana e as agenda com `"aprovado": true`. A tarefa diária não precisa de fazer nada.
+- **Aprovação: pede o sim** (até o Dr. Miguel dizer que podem sair sozinhas). Enquanto esta linha disser «pede o sim», a tarefa agenda as peças com `"aprovado": false`, envia-lhe as imagens, a legenda e o primeiro comentário, e só passa a `true` quando ele responder «ok». Se passar a dizer «automática», agenda logo com `"aprovado": true`.
 - `python3 publicar/variedade.py` mostra no fim se a semana tem as três peças e verifica as legendas EN/FR.
 
 ## Temas
