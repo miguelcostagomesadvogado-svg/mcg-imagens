@@ -144,3 +144,6 @@ ct-herancas-mulher-moldura.jpg (photo-1508443069306, capa: senhora com moldura d
 semanal-n2-mulher-carro-telefone.jpg (photo-1738773627398, capa da revista: senhora encostada a um carro, mão na cabeça; não voltar a usar esta modelo). Não usadas: semanal-n2-mulher-sai-carro.jpg (photo-1561035045, rosto tapado), semanal-n2-mulher-carro-noite.jpg (photo-1786206089358, pouca ligação ao tema).
 semanal-n2-reel-mulher-carro-mao-cabeca.jpg (photo-1681296115470, Reel de domingo 13 dez.: senhora de óculos escuros dentro do carro, mão na cabeça; não voltar a usar esta modelo). Não usadas: semanal-n2-reel-mulher-preocupada-volante.jpg (photo-1753155423540, plano demasiado fechado), semanal-n2-reel-homem-carro-mao-rosto.jpg (photo-1677538461290, muito escura).
 - 2026-12-12: moedas-b (1030), redes-a (1230), heranca-a (2000); descarregadas e não usadas: moedas-a, redes-b (repetida), heranca-b
+
+## 2026-12-12 (Como trabalhamos 11h00 · horário e línguas, imagem)
+ct-horario-portatil-a.jpg (photo-1739993747244, senhora ruiva ao portátil à noite, luzes ao fundo; não voltar a usar esta modelo). Não usadas: ct-horario-secretaria-tablet.jpg (photo-1773332598414, vista de cima, rosto meio tapado pela chávena), ct-horario-noite-cidade.jpg (photo-1758773263238, de costas), ct-horario-mesa-luz-baixa.jpg (photo-1640130182464, muito escura, pessoa pequena).

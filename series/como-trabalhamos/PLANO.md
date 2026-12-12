@@ -112,7 +112,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #herança #partilhas #herdeiros · Comentário: «Há alguma herança por partilhar na sua família? Sim ou não?»
 
-### 11. [ ] sáb 12 dez · IMAGEM · O ESCRITÓRIO — Horário e línguas
+### 11. [x] 2026-12-12 agenda/2026-12-12-1100-como-trabalhamos-horario-e-linguas.json · sáb 12 dez · IMAGEM · O ESCRITÓRIO — Horário e línguas
 - Foto: senhora a trabalhar ao fim do dia em casa, luz quente. Texto: «Por marcação, de segunda a sexta, das 8h às 21h. Ao sábado de manhã, só em casos muito específicos. Atendimento em português e inglês, com boa compreensão de francês.»
 - Legenda: o horário alargado pensa em quem trabalha durante o dia e em quem vive noutro fuso horário.
 - Hashtags: #advogado #emigrantes #horário · Comentário: «A que horas lhe dá mais jeito tratar de assuntos pessoais? Manhã, hora de almoço ou noite?»
