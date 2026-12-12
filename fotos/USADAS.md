@@ -147,3 +147,6 @@ semanal-n2-reel-mulher-carro-mao-cabeca.jpg (photo-1681296115470, Reel de doming
 
 ## 2026-12-12 (Como trabalhamos 11h00 · horário e línguas, imagem)
 ct-horario-portatil-a.jpg (photo-1739993747244, senhora ruiva ao portátil à noite, luzes ao fundo; não voltar a usar esta modelo). Não usadas: ct-horario-secretaria-tablet.jpg (photo-1773332598414, vista de cima, rosto meio tapado pela chávena), ct-horario-noite-cidade.jpg (photo-1758773263238, de costas), ct-horario-mesa-luz-baixa.jpg (photo-1640130182464, muito escura, pessoa pequena).
+
+## 2026-12-12 (Como trabalhamos 19h00 · Avenças 1/8 · Essential, carrossel recuperado de 6 dez.)
+ct-essential-cadeira-telemovel.jpg (photo-1632282003613, capa: senhora de óculos a escrever no telemóvel, numa poltrona clara; não voltar a usar esta modelo); miguel-oficial-retrato.jpg no fecho. Não usadas: ct-essential-sofa-rosa.jpg (photo-1614366483613, boa, a sorrir no sofá; fica disponível), ct-essential-sofa-cinzento.jpg (photo-1792489067838, sem telemóvel; fica disponível), ct-essential-sofa-preto.jpg (photo-1739208974969, deitada, pouco profissional), ct-essential-sofa-branco.jpg (photo-1712219034377, imprópria, não usar), ct-essential-chao-telemovel.jpg (photo-1694407899371, rosto cortado).

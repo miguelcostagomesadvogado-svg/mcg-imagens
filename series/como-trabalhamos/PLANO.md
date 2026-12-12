@@ -67,7 +67,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Legenda: o processo pode ser tratado sem deslocações; documentos por e-mail ou WhatsApp; assinaturas e procurações tratadas à distância quando a lei o permite.
 - Hashtags: #videochamada #advogado #emigrantes · Comentário: «De onde nos está a ler? 🌍»
 
-### 5. [ ] dom 6 dez · CARROSSEL · AVENÇAS 1/8 — Essential
+### 5. [x] 2026-12-12 agenda/2026-12-12-1900-como-trabalhamos-essential.json · dom 6 dez (recuperada a 12 dez., às 19h00 porque ao sábado as 16h00 são da peça em francês) · CARROSSEL · AVENÇAS 1/8 — Essential
 - S1 (foto: senhora a escrever no telemóvel no sofá): «**Essential.** Uma questão por mês, respondida por escrito.»
 - S2: 12 consultas escritas por ano, uma por mês. As que não usar acumulam até três.
 - S3: Uma questão por consulta, sem anexos, enviada pelo formulário do site. A resposta vem por escrito. Um pedido de esclarecimento conta como nova consulta.
