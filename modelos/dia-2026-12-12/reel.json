@@ -1,0 +1,8 @@
+{"clips":[{"ficheiro":"videos/2026-12-12-reel-1.mp4","inicio":0.5,"dur":6.5,"x":0.7},
+          {"ficheiro":"videos/2026-12-12-reel-3.mp4","inicio":3.0,"dur":7.0,"x":0.5}],
+ "gancho":"Testemunha que vive lá fora pode, muitas vezes, depor à distância","dourado":2,
+ "selo":"PORTUGUESES NO ESTRANGEIRO",
+ "pergunta":"Já tratou de algo em Portugal à distância?",
+ "musica":"musica/mixkit-32.mp3","musica_inicio":"auto",
+ "formato":"reel","angulo":"portugueses no estrangeiro",
+ "saida":"reels/auto/2026-12-12-1800-testemunha-distancia.mp4"}

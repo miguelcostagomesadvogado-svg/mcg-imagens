@@ -9,3 +9,4 @@
 - 42124 · 2026-12-10 · reel 18h00 produtos perigosos (senhora abre prenda)
 - 31274 · 2026-12-10 · reel 18h00 produtos perigosos (mãe e filha abrem encomenda)
 - 29981 · 28319 · 28320 · 2026-12-11 · reel 18h00 aluno ouvido antes da suspensão (descarregado e não usado: 5886)
+- 4844 · 39812 · 2026-12-12 · reel 18h00 testemunha à distância (descarregados e não usados: 10445 10442)
