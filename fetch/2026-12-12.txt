@@ -1,0 +1,10 @@
+2026-12-12-moedas-a.jpg https://images.unsplash.com/photo-1634474588707-de99f09285c0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-moedas-b.jpg https://images.unsplash.com/photo-1585143790814-b40d4b829e4a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-redes-a.jpg https://images.unsplash.com/photo-1586751427753-437b558584b2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-redes-b.jpg https://images.unsplash.com/photo-1770199105705-c26d954343c8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-heranca-a.jpg https://images.unsplash.com/photo-1765817444955-fcd53dcdfd4e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-heranca-b.jpg https://images.unsplash.com/photo-1639412987008-ef5903932296?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-12-reel-1.mp4 https://assets.mixkit.co/videos/4844/4844-1080.mp4
+2026-12-12-reel-2.mp4 https://assets.mixkit.co/videos/10445/10445-1080.mp4
+2026-12-12-reel-3.mp4 https://assets.mixkit.co/videos/39812/39812-1080.mp4
+2026-12-12-reel-4.mp4 https://assets.mixkit.co/videos/10442/10442-1080.mp4
