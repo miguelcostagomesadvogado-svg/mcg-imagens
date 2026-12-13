@@ -6,3 +6,7 @@ ct-consulta100-verde-assina.jpg https://images.unsplash.com/photo-1786206432184-
 ct-consulta100-assina-b.jpg https://images.unsplash.com/photo-1761671614144-e8c003fff544?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-consulta100-janela.jpg https://images.unsplash.com/photo-1773688199528-4fdd7e149d1f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-consulta100-mesa.jpg https://images.unsplash.com/photo-1632088691097-8ede58b33b51?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-secretaria-escreve.jpg https://images.unsplash.com/photo-1682988670855-85bd7430ad67?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-camisa-branca.jpg https://images.unsplash.com/photo-1616740795271-abd6ce1a5a5a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-papeis-teclado.jpg https://images.unsplash.com/photo-1623177623389-0b003998c5d3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-camisa-le.jpg https://images.unsplash.com/photo-1621873783043-99e3e59f1dd4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
