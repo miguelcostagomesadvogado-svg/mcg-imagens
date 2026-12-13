@@ -1,9 +1,31 @@
-{"clips":[{"ficheiro":"videos/2026-12-13-reel-1.mp4","inicio":1.0,"dur":5.0,"x":0.33},
-          {"ficheiro":"videos/2026-12-13-reel-2.mp4","inicio":1.0,"dur":5.5,"x":0.42},
-          {"ficheiro":"videos/2026-12-13-reel-3.mp4","inicio":2.0,"dur":5.0,"x":0.5}],
- "gancho":"Recusar o teste do álcool numa operação stop é crime de desobediência","dourado":2,
- "selo":"MITO VS. FACTO",
- "pergunta":"Sabia que recusar o teste é crime?",
- "musica":"musica/mixkit-34.mp3","musica_inicio":"auto",
- "formato":"mito-ou-lei","angulo":"sazonal",
- "saida":"reels/auto/2026-12-13-1800-recusa-teste-alcool.mp4"}
+{
+ "clips": [
+  {
+   "ficheiro": "videos/2026-12-13-reel-4.mp4",
+   "inicio": 2.5,
+   "dur": 3.5,
+   "x": 0.85
+  },
+  {
+   "ficheiro": "videos/2026-12-13-reel-2.mp4",
+   "inicio": 1.0,
+   "dur": 5.5,
+   "x": 0.42
+  },
+  {
+   "ficheiro": "videos/2026-12-13-reel-3.mp4",
+   "inicio": 2.0,
+   "dur": 5.0,
+   "x": 0.5
+  }
+ ],
+ "gancho": "Recusar o teste do álcool numa operação stop é crime de desobediência",
+ "dourado": 2,
+ "selo": "MITO VS. FACTO",
+ "pergunta": "Sabia que recusar o teste é crime?",
+ "musica": "musica/mixkit-34.mp3",
+ "musica_inicio": "auto",
+ "formato": "mito-ou-lei",
+ "angulo": "sazonal",
+ "saida": "reels/auto/2026-12-13-1800-recusa-teste-alcool.mp4"
+}
