@@ -76,7 +76,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Para quem quer tirar dúvidas jurídicas do dia a dia antes de decidir.» + «Condições completas em mcgadvogado.pt/avencas.html» + contactos.
 - Hashtags: #avença #consultajurídica #família · Comentário: «Quantas dúvidas jurídicas teve este ano? Responda com um número.»
 
-### 6. [ ] seg 7 dez · IMAGEM · CONSULTA JURÍDICA — «Os 100 € da consulta não se perdem.»
+### 6. [x] 2026-12-13 agenda/2026-12-13-1600-como-trabalhamos-consulta-100-euros.json · seg 7 dez (recuperada a 13 dez., às 16h00) · IMAGEM · CONSULTA JURÍDICA — «Os 100 € da consulta não se perdem.»
 - Foto: senhora a assinar ou a ler um documento à mesa. Texto: «A consulta jurídica custa 100 € e inclui a análise prévia, o parecer escrito e o esclarecimento de dúvidas. Se decidir avançar com o assunto, o valor é descontado nos honorários.»
 - Legenda: honorários acordados antes de começar; fatura-recibo depois do pagamento; formas de pagamento.
 - Hashtags: #consultajurídica #honorários #advogado · Comentário: «Antes de avançar, prefere ter a opinião de um advogado por escrito? Sim ou não?»
@@ -117,7 +117,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Legenda: o horário alargado pensa em quem trabalha durante o dia e em quem vive noutro fuso horário.
 - Hashtags: #advogado #emigrantes #horário · Comentário: «A que horas lhe dá mais jeito tratar de assuntos pessoais? Manhã, hora de almoço ou noite?»
 
-### 12. [ ] dom 13 dez · CARROSSEL · AVENÇAS 3/8 — Certified Translations
+### 12. [x] 2026-12-13 agenda/2026-12-13-1000-como-trabalhamos-certified-translations.json · dom 13 dez · CARROSSEL · AVENÇAS 3/8 — Certified Translations
 - S1 (foto: senhora com documentos e passaporte/pasta, ar profissional, sem bandeiras): «**Certified Translations.** Traduções português ↔ inglês, revistas e certificadas por advogado.»
 - S2: 3 documentos por trimestre. Os não usados não passam para o trimestre seguinte.
 - S3: Até 10 páginas por documento. Cada bloco adicional de 10 páginas conta como um documento.
