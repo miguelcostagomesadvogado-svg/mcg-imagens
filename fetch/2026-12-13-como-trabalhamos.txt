@@ -1,0 +1,8 @@
+ct-traducoes-fato-pasta.jpg https://images.unsplash.com/photo-1718622476148-86f6bd22de41?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-traducoes-pasta-b.jpg https://images.unsplash.com/photo-1736939666674-9e481e249366?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-traducoes-vestido-folha.jpg https://images.unsplash.com/photo-1646032540224-4ab44f77e6f2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-traducoes-fato-branco.jpg https://images.unsplash.com/photo-1686628120260-a8c2d40d9f8b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-verde-assina.jpg https://images.unsplash.com/photo-1786206432184-736aefb8d173?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-assina-b.jpg https://images.unsplash.com/photo-1761671614144-e8c003fff544?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-janela.jpg https://images.unsplash.com/photo-1773688199528-4fdd7e149d1f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-consulta100-mesa.jpg https://images.unsplash.com/photo-1632088691097-8ede58b33b51?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
