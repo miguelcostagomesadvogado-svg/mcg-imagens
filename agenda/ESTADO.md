@@ -2,5 +2,6 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-14 13:35 (Lisboa)
-Publicadas nesta execução: 2026-12-14-1335-canal-direitos-e-obrigacoes.json
+Última execução: 2026-12-14 16:06 (Lisboa)
+Com erro (ver agenda/erros/): 2026-12-14-1600-como-trabalhamos-familia-e-menores.json
+Há peças em agenda/erros/ por resolver.
