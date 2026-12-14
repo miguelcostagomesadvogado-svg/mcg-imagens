@@ -132,45 +132,45 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 
 ### 14. [ ] ter 15 dez · CARROSSEL · ÁREAS — Direito do trabalho
 - S1 (foto: trabalhadora num armazém ou escritório, ar sério): «Direito do trabalho. **Como trabalhamos.**»
-- S2: Despedimento, salários em atraso, falsos recibos verdes, horas extra, férias e créditos no fim do contrato.
-- S3: O que reunir: contrato, recibos de vencimento, cartas da empresa, registos de horário, mensagens e e-mails de trabalho.
-- S4: No despedimento, há prazos curtos para reagir. Não assine nada sem perceber o que está a assinar.
-- S5: Analisamos os números consigo: o que lhe foi pago e o que a lei manda pagar.
+- S2: Despedimento, salários em atraso, falsos recibos verdes, horas extra, férias e as contas finais quando o contrato acaba.
+- S3: O que reunir: contrato, recibos de vencimento, cartas da empresa, registos de horário, mensagens e e-mails de trabalho. Fotografias legíveis servem.
+- S4: Num despedimento comunicado por escrito, o prazo para se opor em tribunal é, em regra, de 60 dias (Código do Trabalho, artigo 387.º, n.º 2). Antes de assinar o que quer que seja, perceba o que está a assinar.
+- S5: Fazemos as contas consigo, parcela a parcela: o que lhe pagaram e o que a lei manda pagar.
 - S6 (fecho): contactos.
 - Hashtags: #direitodotrabalho #despedimento #trabalhadores · Comentário: «Já recebeu um recibo de vencimento que não percebeu? Sim ou não?»
 
 ### 15. [ ] qua 16 dez · CARROSSEL · AVENÇAS 4/8 — Personal Lawyer Premium
 - S1 (foto: empresária ao telemóvel num escritório elegante): «**Personal Lawyer Premium.** Um advogado pessoal, cerca de 2 horas por mês.»
 - S2: Cerca de 2 horas por mês, em blocos de 15 minutos que não acumulam. Reuniões e videochamadas contam nessas horas.
-- S3: Questões primeiro por escrito. WhatsApp respondido às terças e sextas, das 17h às 19h. Até 4 chamadas agendadas por mês.
-- S4: Uma carta, requerimento ou resposta a notificação por mês (até 2 páginas). 4 revisões de contratos por ano. Até 2 assuntos novos por mês.
-- S5: Agenda de prazos com avisos e reunião anual. Redução de 30 % nos honorários fixos. 1.200 € por ano, ou 12 × 130 €.
+- S3: As questões seguem primeiro por escrito. WhatsApp respondido às terças e sextas, das 17h às 19h. Até 4 chamadas agendadas por mês.
+- S4: Uma carta, requerimento ou resposta a notificação por mês (até 2 páginas). 4 revisões de contratos por ano, uma por trimestre, até 10 páginas cada. Até 2 assuntos novos por mês.
+- S5: Agenda de prazos com avisos e uma reunião anual, fora das 2 horas. Redução de 30 % nos honorários fixos de ações. 1.200 € por ano, ou 12 prestações de 130 €.
 - S6 (fecho): «Abrange o titular.» + site + contactos.
 - Hashtags: #advogadopessoal #avença #empresários · Comentário: «Quantos contratos assinou este ano? Responda com um número.»
 
 ### 16. [ ] qui 17 dez · IMAGEM · O ESCRITÓRIO — Formas de pagamento
-- Foto: mãos de senhora com cartão e telemóvel (sem marcas visíveis). Texto: «Numerário, MB WAY, transferência bancária, cartão, Stripe ou Revolut. Também em prestações com cartão de crédito Visa ou Mastercard, ou por pagamento faseado bancário. Fatura-recibo depois do pagamento.»
+- Foto: mãos de senhora com cartão e telemóvel (sem marcas visíveis). Texto: «Numerário, MB WAY, transferência bancária, cartão bancário, Stripe ou Revolut. Também em prestações, com cartão Visa ou Mastercard, ou por pagamento faseado bancário. Fatura-recibo depois do pagamento.»
 - Hashtags: #honorários #advogado #pagamentos · Comentário: «Qual é a forma de pagamento que mais usa no dia a dia?»
 
 ### 17. [ ] sex 18 dez · CARROSSEL · ÁREAS — Acidentes de viação
 - S1 (foto: senhora com colar cervical ou junto a carro acidentado, sem matrícula): «Acidente de viação. **Como trabalhamos.**»
-- S2: Feridos, passageiros, peões e condutores sem culpa. A indemnização é pedida à seguradora de quem causou o acidente.
+- S2: Condutores sem culpa, passageiros, peões e ciclistas feridos. A indemnização pede-se à seguradora do veículo que causou o acidente.
 - S3: O que reunir: declaração amigável ou auto da polícia, fotografias, relatórios médicos, recibos de despesas, prova de rendimentos.
-- S4: Cada despesa conta: tratamentos, deslocações, dias sem trabalhar. Guarde tudo desde o primeiro dia.
-- S5: Negociamos com a seguradora. Se a proposta não for justa, o caso segue para tribunal.
+- S4: Cada despesa conta: tratamentos, deslocações, dias sem trabalhar. Guarde os recibos desde o primeiro dia.
+- S5: Apresentamos a reclamação à seguradora e discutimos a proposta consigo. Se não houver acordo, o caso segue para tribunal.
 - S6 (fecho): contactos.
 - Hashtags: #acidentedeviação #seguradora #indemnização · Comentário: «Depois de um acidente, guardou todos os recibos? Sim ou não?»
 
 ### 18. [ ] sáb 19 dez · IMAGEM · AVENÇAS — «Qual pacote para quem?»
-- Fundo navy com lista sóbria: «Dúvidas do dia a dia → Essential · Muitos documentos para perceber → Essential Plus Videoconferência · Traduções regulares PT ↔ EN → Certified Translations · Assuntos todos os meses → Personal Lawyer Premium · Vive fora → Premium Emigrantes · Família e ações em tribunal → Super Premium · Vive fora, com património em Portugal → Super Premium Emigrantes · Outra necessidade → Tailor-Made.» (sem foto ou com foto pequena; é informação objetiva, sem «o melhor»).
+- Fundo navy com lista sóbria: «Dúvidas do dia a dia → Essential · Documentos para analisar → Essential Plus Videoconferência · Traduções regulares PT ↔ EN → Certified Translations · Assuntos todos os meses → Personal Lawyer Premium · Vive fora de Portugal → Personal Lawyer Premium Emigrantes · Família e ações em tribunal → Personal Lawyer Super Premium · Vive fora, com património em Portugal → Personal Lawyer Super Premium Emigrantes · Outra necessidade → Tailor-Made.» (sem foto ou com foto pequena; é informação objetiva, sem «o melhor»).
 - Hashtags: #avença #advogado #apoiojurídico · Comentário: «Qual destes se parece mais com a sua situação?»
 
 ### 19. [ ] dom 20 dez · CARROSSEL · AVENÇAS 5/8 — Personal Lawyer Premium Emigrantes
 - S1 (foto: senhora num apartamento estrangeiro, videochamada ao fim do dia, sem país identificável): «**Personal Lawyer Premium Emigrantes.** Um advogado em Portugal, onde quer que viva.»
-- S2: Inclui tudo o que o Personal Lawyer Premium inclui: cerca de 2 horas por mês, questões por escrito, chamadas, cartas, revisões de contratos.
+- S2: Inclui tudo o que o Personal Lawyer Premium inclui: cerca de 2 horas por mês, questões por escrito, chamadas agendadas, uma carta por mês e revisões de contratos.
 - S3: Representação fiscal em Portugal e tratamento das notificações das Finanças.
-- S4: Contacto por WhatsApp, e-mail e videochamada. Redução de 30 % nos honorários fixos. Não inclui representação global nem ações judiciais.
-- S5: 1.200 € por ano, ou 12 × 130 €. Abrange o titular.
+- S4: Contacto por WhatsApp, e-mail e videochamada, onde quer que esteja. Redução de 30 % nos honorários fixos de ações. Não inclui representação global em Portugal nem ações judiciais.
+- S5: 1.200 € por ano, ou 12 prestações de 130 €. Abrange o titular.
 - S6 (fecho): site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Há quantos anos vive fora de Portugal? Responda com um número.»
 
