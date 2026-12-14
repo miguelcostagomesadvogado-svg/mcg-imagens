@@ -19,3 +19,8 @@ Quem comenta a palavra-chave de um guia numa publicação da MCG (Instagram ou F
 | ACIDENTE | Acidente de trabalho: o que a lei lhe garante (`acidente-de-trabalho.pdf`, fonte em `fonte/`) | aprovado pelo Dr. Miguel a 2 dez. 2026; **DESLIGADO** até o envio por Direct estar pronto e testado |
 
 Regras dos guias: 2 páginas A4, visual MCG (navy, creme, dourado), linguagem simples, artigos confirmados no texto da lei (na dúvida, não citar), sem convite ao contacto, sem promessas, sem «especialista», sem morada; contactos só como identificação; nota «Informação geral. Não dispensa a análise do caso concreto por um advogado.»
+
+## 14 dez. 2026 — LIGADO por ordem do Dr. Miguel
+- Quatro guias ativos em `guias.json`: VIAÇÃO, EMIGRANTE, CONSULTA e ACIDENTE (por esta ordem, para «acidente de viação» não cair no guia de trabalho). PDF em `guias/`, fonte em `guias/fonte/`, link público em raw.githubusercontent.com (o site mcgadvogado.pt/guias/ ainda não os tem).
+- Os de viação, herança/emigrantes e consulta foram repaginados a partir dos PDF de 1 e 6 dez. da pasta do Drive «Guias MCG - palavras-chave»; ponto 1 «Fale com um advogado logo que possível» (regra de 11 dez.) nos de viação e herança.
+- O envio por Direct ainda NÃO foi testado: se a chave da Meta não tiver `pages_messaging` e `instagram_manage_messages`, os pedidos caem em `comentarios/pendentes/` para envio à mão (nunca resposta pública com o link).
