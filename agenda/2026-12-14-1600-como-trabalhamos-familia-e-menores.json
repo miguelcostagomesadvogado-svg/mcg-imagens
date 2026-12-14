@@ -18,5 +18,15 @@
   "formato": "como-trabalhamos",
   "angulo": "emocional",
   "aprovado": true,
-  "via": "github"
+  "via": "github",
+  "feito": {
+    "facebook": "649405248528469_2065141514540755"
+  },
+  "erros": [
+    "2026-12-14 16:01 instagram: 17841461136494724/media: User access is restricted"
+  ],
+  "comentado": {
+    "facebook": "2065141514540755_1692355788933284"
+  },
+  "tentativas": 1
 }
