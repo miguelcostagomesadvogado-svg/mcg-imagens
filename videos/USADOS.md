@@ -11,3 +11,4 @@
 - 29981 · 28319 · 28320 · 2026-12-11 · reel 18h00 aluno ouvido antes da suspensão (descarregado e não usado: 5886)
 - 4844 · 39812 · 2026-12-12 · reel 18h00 testemunha à distância (descarregados e não usados: 10445 10442)
 - 42141 · 4521 · 42039 · 2026-12-13 · reel 18h00 recusa do teste do álcool (descarregado e não usado: 42145)
+- 13976 · 33327 · 40036 · 2026-12-14 · descarregados e não usados (licença por confirmar, mãos de homem); 18h00 saiu em imagem (plano B)
