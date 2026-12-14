@@ -81,7 +81,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Legenda: honorários acordados antes de começar; fatura-recibo depois do pagamento; formas de pagamento.
 - Hashtags: #consultajurídica #honorários #advogado · Comentário: «Antes de avançar, prefere ter a opinião de um advogado por escrito? Sim ou não?»
 
-### 7. [ ] ter 8 dez · CARROSSEL · ÁREAS — Família e menores
+### 7. [x] 2026-12-14 agenda/2026-12-14-1600-como-trabalhamos-familia-e-menores.json · ter 8 dez (recuperada a 14 dez., às 16h00) · CARROSSEL · ÁREAS — Família e menores
 - S1 (foto: mãe com filho pequeno, ambiente sereno): «Família e menores. **Como trabalhamos.**»
 - S2: Divórcio, responsabilidades parentais, pensão de alimentos, autorização para viajar com os filhos, atualização de pensões.
 - S3: Primeiro, ouvimos. Depois explicamos as opções: acordo, mediação ou tribunal. A decisão é sua.
