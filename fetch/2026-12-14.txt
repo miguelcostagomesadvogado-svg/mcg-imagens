@@ -1,0 +1,7 @@
+2026-12-14-familia-a.jpg https://images.unsplash.com/photo-1795151986140-163d7364f568?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-acidente-a.jpg https://images.unsplash.com/photo-1788610504668-12ba028fa65b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-luzes-a.jpg https://images.unsplash.com/photo-1765107127496-44ed375e198d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-luzes-b.jpg https://images.unsplash.com/photo-1766582888708-04ab69f2277a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-reel-2.mp4 https://assets.mixkit.co/videos/13976/13976-1080.mp4
+2026-12-14-reel-3.mp4 https://assets.mixkit.co/videos/33327/33327-1080.mp4
+2026-12-14-reel-4.mp4 https://assets.mixkit.co/videos/40036/40036-1080.mp4
