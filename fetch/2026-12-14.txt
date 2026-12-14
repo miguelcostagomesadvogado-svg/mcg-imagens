@@ -8,3 +8,8 @@
 2026-12-14-carta-a.jpg https://images.unsplash.com/photo-1759339645614-780506ec1981?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 2026-12-14-carta-b.jpg https://images.unsplash.com/photo-1612709060421-596380268eaf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 2026-12-14-transito-a.jpg https://images.unsplash.com/photo-1623311785782-b7deb5d25de4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-online-a.jpg https://images.unsplash.com/photo-1743865319740-32121cae5959?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-viacao-a.jpg https://images.unsplash.com/photo-1676904630439-08cb153a0a81?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-emig-a.jpg https://images.unsplash.com/photo-1772466669620-310c35f9deb2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-emig-b.jpg https://images.unsplash.com/photo-1792067804081-153350aa465c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-at-a.jpg https://images.unsplash.com/photo-1652354989460-ecccd5644412?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
