@@ -5,3 +5,5 @@
 2026-12-14-reel-2.mp4 https://assets.mixkit.co/videos/13976/13976-1080.mp4
 2026-12-14-reel-3.mp4 https://assets.mixkit.co/videos/33327/33327-1080.mp4
 2026-12-14-reel-4.mp4 https://assets.mixkit.co/videos/40036/40036-1080.mp4
+2026-12-14-carta-a.jpg https://images.unsplash.com/photo-1759339645614-780506ec1981?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-14-carta-b.jpg https://images.unsplash.com/photo-1612709060421-596380268eaf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
