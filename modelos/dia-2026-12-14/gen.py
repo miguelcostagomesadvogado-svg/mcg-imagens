@@ -30,42 +30,48 @@ def casas(op=1):
     b+='<path d="M420 1120 H660" stroke="#ffffff" stroke-width="4" stroke-dasharray="14 12"/><path d="M640 1105 L662 1120 L640 1135" fill="none" stroke="#fff" stroke-width="4"/>'
     return '<svg style="position:absolute;left:0;top:0;opacity:'+str(.32*op)+';z-index:0" width="1080" height="1350">'+b+'</svg>'
 FIM='<div class="mini">Guarde e partilhe. Caso ilustrativo, com nome fictício.</div></div>'
-# ---------- A: acidente de trabalho / força maior ----------
+
+def cta(p,g): return '<div style="margin-top:18px;background:#e3c167;color:#0f1f3d;font-family:AB;font-size:30px;padding:14px 22px;border-radius:10px;display:inline-block">Comente «'+p+'» e envio-lhe o guia '+g+'</div>'
+SEG='<div class="mini">Guarde, partilhe e siga @mcg.advogado.</div></div>'
+# ---------- A: o que o seguro de acidentes de trabalho paga (lista) ----------
 U=chuva; AA='ACIDENTES DE TRABALHO'
-COM='<div class="mini" style="color:#e3c167;font-size:30px;margin-top:14px"><b>Comente:</b> já o mandaram trabalhar num dia de aviso?</div>'
+def num(n,t,em,txt,law=''):
+    return f"""<div class="wrap"><div style="font-family:AB;font-size:190px;line-height:1;color:#e3c167">{n}</div><h1>{t} <em>{em}</em></h1><p>{txt}</p>{law}</div>"""
+def traco(op=1):
+    b='<path d="M60 1120 H330 L380 1040 L440 1200 L500 1000 L560 1120 H1020" fill="none" stroke="#9fd8ff" stroke-width="5"/><path d="M900 150 h60 v-60 h50 v60 h60 v50 h-60 v60 h-50 v-60 h-60 z" fill="none" stroke="#e3c167" stroke-width="5"/>'
+    return '<svg style="position:absolute;left:0;top:0;opacity:'+str(.35*op)+';z-index:0" width="1080" height="1350">'+b+'</svg>'
+U=traco
 A=[]
-A.append(photo('2026-12-14-acidente-a.jpg','center 25%')+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">TEMPORAIS DE INVERNO</div><div class="lab">A HISTÓRIA DA RITA</div>
-<h1 style="font-size:60px">Magoou-se no temporal, a trabalhar. <em>A culpa foi do tempo?</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
-A.append(U()+"""<div class="wrap"><div class="lab">PASSO 1 · O CONFLITO</div><h1>Aviso laranja. <em>«Sai na mesma.»</em></h1>
-<p>A Rita faz entregas a pé. Num dia de vento forte, a chefe mandou-a sair com a volta toda. <b>Uma placa solta caiu-lhe no ombro.</b></p></div>""")
-A.append(U()+"""<div class="wrap"><div class="lab">PASSO 2 · O ERRO</div><div class="bubble">“Foi o mau tempo. O seguro não tem nada a ver com isso.”</div>
-<div class="x"><i>✖</i>É o que muita gente pensa.</div><p>O mau tempo <b>nem sempre afasta o seguro.</b></p></div>""")
-A.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 3 · A REGRA</div><h1>Força maior <em>só em casos estreitos.</em></h1>
-<p>A lei afasta a reparação quando o acidente vem só das forças da natureza. <b>Mas não se o trabalho aumentou o risco, nem se a ordem de sair foi dada com perigo evidente.</b></p><div class="law">Lei dos acidentes de trabalho · Lei n.º 98/2009</div></div>""")
-A.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · ATENÇÃO</div><h1>Guarde a prova <em>desse dia.</em></h1>
-<div class="warn">A mensagem com a ordem de sair, o aviso do IPMA e fotos do local. <b>Vá logo ao médico, diga que foi a trabalhar e peça à empresa que participe o acidente.</b></div></div>""")
-A.append(photo('miguel-cover.jpg','center 30%')+"""<div class="bottom"><div class="lab">O DIREITO DA RITA</div>
-<h1 style="font-size:48px">A Rita tinha direito <em>à reparação do acidente de trabalho.</em></h1>"""+COM+CONTACT+FIM)
+A.append(photo('2026-12-14-at-a.jpg','center 30%')+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">ACIDENTE DE TRABALHO</div>
+<h1 style="font-size:62px">4 coisas que o seguro paga <em>e muita gente não pede.</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
+A.append(U()+num(1,'Todos os','tratamentos.','Consultas, cirurgias, medicamentos, fisioterapia e próteses. <b>Tudo o que for preciso para recuperar, sem pagar do seu bolso.</b>'))
+A.append(U()+num(2,'As','deslocações.','Transporte e estadia para ir aos tratamentos, às consultas e ao tribunal. <b>Guarde os bilhetes e os recibos.</b>'))
+A.append(U()+num(3,'O tempo','de baixa.','Enquanto não pode trabalhar, recebe uma indemnização calculada sobre o seu salário. <b>Confirme se o salário declarado ao seguro é o verdadeiro.</b>'))
+A.append(U()+num(4,'A','incapacidade.','Se ficar com sequelas, tem direito a uma pensão ou a um capital. <b>O valor é fixado no Tribunal do Trabalho, depois de um exame médico. Não é a seguradora que decide sozinha.</b>','<div class="law">Lei dos acidentes de trabalho · Lei n.º 98/2009</div>'))
+A.append(photo('miguel-cover.jpg','center 30%')+"""<div class="bottom"><div class="lab">QUER SABER MAIS?</div>
+<h1 style="font-size:46px">O guia completo <em>do acidente de trabalho.</em></h1>"""+cta('ACIDENTE','')+CONTACT+SEG)
 for i,b in enumerate(A,1): P[f'1230-carrossel-{i}']=doc(XM.replace('--a2:#ff8a8a','--a2:#9fd8ff'),b+hud(i,AA)+FOOT)
-# ---------- B: residência alternada sem acordo ----------
-U=lambda op=1:luzes(op)+casas(op); AB='FAMÍLIA'
-COMB='<div class="mini" style="color:#e3c167;font-size:30px;margin-top:14px"><b>Comente:</b> residência alternada, sim ou não?</div>'
+# ---------- B: emigrantes / participar o óbito às Finanças (passo a passo) ----------
+def mapa(op=1):
+    b='<circle cx="220" cy="1120" r="16" fill="#e3c167"/><circle cx="860" cy="1040" r="16" fill="#9fd8ff"/><path d="M220 1120 Q 540 860 860 1040" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="14 12"/><rect x="820" y="110" width="170" height="150" rx="12" fill="none" stroke="#e3c167" stroke-width="5"/><path d="M820 160 H990 M860 90 V130 M950 90 V130" stroke="#e3c167" stroke-width="5"/>'
+    return '<svg style="position:absolute;left:0;top:0;opacity:'+str(.35*op)+';z-index:0" width="1080" height="1350">'+b+'</svg>'
+U=mapa; AB2='PORTUGUESES NO ESTRANGEIRO'
 B2=[]
-B2.append(photo('2026-12-14-familia-a.jpg','center 40%')+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">FÉRIAS DO NATAL</div><div class="lab">A HISTÓRIA DA SOFIA</div>
-<h1 style="font-size:60px">A filha quer viver nas duas casas. <em>O pai diz que não.</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
-B2.append(U()+"""<div class="wrap"><div class="lab">PASSO 1 · O CONFLITO</div><h1>Semana sim, <em>semana não?</em></h1>
-<p>A Sofia separou-se em setembro. Os dois vivem a dez minutos e a filha gosta das duas casas. <b>A Sofia propôs a residência alternada. O pai recusou.</b></p></div>""")
-B2.append(U()+"""<div class="wrap"><div class="lab">PASSO 2 · O ERRO</div><div class="bubble">“Sem o acordo do pai, a residência alternada está fora de questão.”</div>
-<div class="x"><i>✖</i>É o que muita gente pensa.</div><p>A falta de acordo <b>não fecha a porta.</b></p></div>""")
-B2.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 3 · A REGRA</div><h1>O tribunal pode decidir <em>sem acordo.</em></h1>
-<p>A residência alternada pode ser fixada mesmo que um dos pais não concorde. <b>O que conta é o interesse da criança.</b></p><div class="law">Código Civil · responsabilidades parentais</div></div>""")
-B2.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · ATENÇÃO</div><h1>Pesa a vida <em>da criança.</em></h1>
-<div class="warn">A distância entre as casas e a escola, os horários de cada um e a ligação da filha aos dois. <b>A criança também pode ser ouvida, conforme a idade e a maturidade.</b></div></div>""")
-B2.append(photo('miguel-cover.jpg','center 30%')+"""<div class="bottom"><div class="lab">O DIREITO DA SOFIA</div>
-<h1 style="font-size:48px">A Sofia podia pedir ao tribunal <em>a residência alternada.</em></h1>"""+COMB+CONTACT+FIM)
-for i,b in enumerate(B2,1): P[f'2000-carrossel-{i}']=doc(XM.replace('--a2:#ff8a8a','--a2:#9fd8ff'),b+hud(i,AB)+FOOT)
+B2.append(photo('2026-12-14-emig-b.jpg','center 30%')+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">VEM CÁ NO NATAL?</div>
+<h1 style="font-size:58px">Herança em Portugal: há um prazo nas Finanças <em>que corre mesmo lá fora.</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
+B2.append(U()+"""<div class="wrap"><div class="lab">PASSO 1 · O QUE É</div><h1>As Finanças têm de <em>saber da morte.</em></h1>
+<p>Quando morre um familiar com bens em Portugal, o óbito e a lista dos bens têm de ser comunicados às Finanças. <b>Mesmo que ninguém pague imposto.</b></p></div>""")
+B2.append(U()+"""<div class="wrap"><div class="lab">PASSO 2 · O PRAZO</div><h1>Até ao fim do <em>3.º mês.</em></h1>
+<p>A participação faz-se até ao fim do terceiro mês a seguir ao da morte. <b>Viver noutro país não suspende o prazo. Passado o prazo, pode haver coima.</b></p><div class="law">Código do Imposto do Selo</div></div>""")
+B2.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 3 · QUEM TRATA</div><h1>O cabeça <em>de casal.</em></h1>
+<p>Em regra é o viúvo ou a viúva. Se não houver, costuma ser o filho mais velho. <b>É quem entrega a relação dos bens: casas, terrenos, contas e carros.</b></p></div>""")
+B2.append(U(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · À DISTÂNCIA</div><h1>Não precisa de <em>vir a Portugal.</em></h1>
+<div class="warn">A participação pode ser entregue por um representante com procuração. <b>Se vem cá no Natal, aproveite para juntar a certidão de óbito e os documentos dos bens.</b></div></div>""")
+B2.append(photo('miguel-cover.jpg','center 30%')+"""<div class="bottom"><div class="lab">QUER SABER MAIS?</div>
+<h1 style="font-size:46px">O guia da herança <em>para quem vive lá fora.</em></h1>"""+cta('EMIGRANTE','')+CONTACT+SEG)
+for i,b in enumerate(B2,1): P[f'2000-carrossel-{i}']=doc(XM.replace('--a2:#ff8a8a','--a2:#9fd8ff'),b+hud(i,AB2)+FOOT)
 KEY=""":root{--a1:#e3c167;--a2:#9fd8ff}"""
-def unica(foto,pos,selo,pergunta,resp,texto,lei,top=600,fs=56,rs=92):
+def unica(foto,pos,selo,pergunta,resp,texto,lei,pal,top=600,fs=56,rs=92):
     return doc(KEY,'''<div class="photo" style="background-image:url(file://'''+F+foto+''');background-position:'''+pos+''';height:740px;bottom:auto"></div>
 <div style="position:absolute;left:0;right:0;top:380px;height:380px;z-index:2;background:linear-gradient(to bottom,rgba(15,31,61,0),#0f1f3d 85%)"></div>
 <div style="position:absolute;top:50px;left:70px;z-index:5;font-family:AB;font-size:34px;background:#e3c167;color:#0f1f3d;padding:10px 22px;letter-spacing:1px">'''+selo+'''</div>
@@ -73,11 +79,11 @@ def unica(foto,pos,selo,pergunta,resp,texto,lei,top=600,fs=56,rs=92):
 <h1 style="font-size:'''+str(fs)+'''px;padding-right:30px">'''+pergunta+'''</h1>
 <div style="font-family:AB;font-size:'''+str(rs)+'''px;color:#e3c167;margin-top:10px">'''+resp+'''</div>
 <p style="font-size:32px;margin-top:6px">'''+texto+'''</p>
-<div class="law">'''+lei+'''</div></div>'''+FOOT)
-P['1030-imagem']=unica('2026-12-14-luzes-b.jpg','center 45%','PODE OU NÃO PODE?','O condomínio pode proibir as luzes de Natal na minha varanda?','DEPENDE.',
- 'Na sua varanda, em regra, pode enfeitar. <b>Mas a fachada é parte comum do prédio:</b> o regulamento pode pôr limites e nada pode pôr em risco a segurança.','Código Civil · propriedade horizontal',top=560,fs=52)
-P['1800-imagem']=unica('2026-12-14-transito-a.jpg','center 50%','O ADVOGADO COMENTA','Conduzir sem carta não é uma simples multa.','É CRIME.',
- 'Só em 2025, a PSP deteve 3.886 pessoas por isso. <b>A pena vai até dois anos de prisão ou multa.</b> E se houver acidente, o seguro paga às vítimas mas pode exigir-lhe o dinheiro de volta.','Decreto-Lei n.º 2/98 · condução sem habilitação',top=560,fs=54)
+<div class="law">'''+lei+'''</div><br>'''+cta(pal,'')+'''</div>'''+FOOT)
+P['1030-imagem']=unica('2026-12-14-online-b.jpg','center 20%','COMO TRABALHAMOS','«Tenho de ir ao escritório?»','NÃO TEM.',
+ 'A consulta faz-se por videochamada. Os documentos chegam por fotografia ou e-mail. <b>E o processo no tribunal corre por via eletrónica, esteja em Portugal ou lá fora.</b>','Presencial ou por videoconferência (WhatsApp)','CONSULTA',top=540,fs=56)
+P['1800-imagem']=unica('2026-12-14-viacao-b.jpg','center 55%','ACIDENTE DE VIAÇÃO','A seguradora fez uma proposta. É pegar ou largar?','NÃO É.',
+ 'Pode recusar e discutir o valor, se for preciso em tribunal. <b>Cuidado com o recibo de quitação: ao assinar, em regra dá o assunto por encerrado.</b>','Seguro automóvel obrigatório','VIAÇÃO',top=540,fs=52)
 only=sys.argv[1:]
 os.makedirs(OUT,exist_ok=True); os.makedirs(B,exist_ok=True)
 with sync_playwright() as p:
