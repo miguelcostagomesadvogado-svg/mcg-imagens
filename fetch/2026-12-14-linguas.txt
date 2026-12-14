@@ -1,0 +1,5 @@
+2026-12-19-fr-celine-a.jpg https://images.unsplash.com/photo-1706978997622-40476118e20a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-19-fr-celine-b.jpg https://images.unsplash.com/photo-1698620625556-53115ff09e84?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-19-fr-celine-c.jpg https://images.unsplash.com/photo-1637782856423-4d82d41374a0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+2026-12-17-reel-1.mp4 https://assets.mixkit.co/videos/44790/44790-1080.mp4
+2026-12-17-reel-2.mp4 https://assets.mixkit.co/videos/49934/49934-1080.mp4
