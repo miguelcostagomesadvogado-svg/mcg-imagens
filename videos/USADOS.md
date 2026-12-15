@@ -13,3 +13,4 @@
 - 42141 · 4521 · 42039 · 2026-12-13 · reel 18h00 recusa do teste do álcool (descarregado e não usado: 42145)
 - 13976 · 33327 · 40036 · 2026-12-14 · descarregados e não usados (licença por confirmar, mãos de homem); 18h00 saiu em imagem (plano B)
 - 44790 · 49934 · 2026-12-14 · reel bilingue 16h00 de 17 dez. (subsídio de Natal)
+- 4584 · 4563 · 4532 · 2026-12-15 · reel 18h00 faltas para assistência a filho doente
