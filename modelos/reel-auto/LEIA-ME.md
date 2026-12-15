@@ -1,3 +1,5 @@
+> **Reels com o avatar (Dr. Miguel, 15 dez. 2026):** de 16 a 20 dez. 2026 o Reel das 18h00 é o Reel com o avatar HeyGen, já agendado (`agenda/AAAA-MM-DD-1800-reel-avatar-*.json`, vídeos em `reels/avatar/`). Nesses dias NÃO se faz o Reel automático das 18h00 nem outra peça às 18h00. Sempre que já existir em `agenda/` uma peça para as 18h00 do dia, a tarefa diária não faz o Reel automático. Os Reels com avatar levam no ecrã e na legenda «Vídeo gerado com IA a partir do avatar autorizado de Miguel Costa Gomes».
+
 # Reel automático diário (18h00) — decidido pelo Dr. Miguel a 1 dez. 2026
 
 Substitui a imagem única das 18h00 («O Advogado comenta»; ao sábado «Portugueses no estrangeiro»).
