@@ -1,0 +1,12 @@
+ct-trabalho-prateleira.jpg https://images.unsplash.com/photo-1584611139207-9cf4fed64188?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-trabalho-oculos.jpg https://images.unsplash.com/photo-1757353614837-d8085c4fdbd6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-trabalho-secretaria.jpg https://images.unsplash.com/photo-1762341104634-998bbee0ccba?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-trabalho-camisa-azul.jpg https://images.unsplash.com/photo-1760351561005-718d0e766dac?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-trabalho-concentrada.jpg https://images.unsplash.com/photo-1753340328020-51842d3901cc?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-trabalho-camisa-branca.jpg https://images.unsplash.com/photo-1628587259967-c44f9f4b3885?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-video-telemovel.jpg https://images.unsplash.com/photo-1763742131638-226587632ed8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-portatil.jpg https://images.unsplash.com/photo-1689626697446-aba6bca1be89?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-secretaria.jpg https://images.unsplash.com/photo-1669255034434-ebefed36da64?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-de-pe.jpg https://images.unsplash.com/photo-1739300293504-234817eead52?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-folha.jpg https://images.unsplash.com/photo-1598966474753-01a61599ddad?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-bege.jpg https://images.unsplash.com/photo-1587613990051-1b291c1a7080?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
