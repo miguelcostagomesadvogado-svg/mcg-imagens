@@ -471,17 +471,28 @@ def recolher_comentarios(forcar=False):
     # Facebook (publicações e Reels da Página)
     posts = []
     lidas.add("facebook")
+    # ads_posts: publicações criadas para anúncios (não aparecem no /feed). A 15 dez. 2026 um pedido de guia
+    # feito num anúncio ficou sem resposta por isso. Nestas não se aplica o limite de idade da publicação
+    # (um anúncio corre semanas); os comentários continuam filtrados pela data.
     for ponto, campos in ((f"{PAGE}/feed", "id,message,permalink_url,created_time"),
-                          (f"{PAGE}/video_reels", "id,description,permalink_url,created_time")):
+                          (f"{PAGE}/video_reels", "id,description,permalink_url,created_time"),
+                          (f"{PAGE}/ads_posts", "id,message,permalink_url,created_time")):
         try:
-            posts += pedido("GET", ponto, {"fields": campos, "limit": "20"}).get("data", [])
+            par = {"fields": campos, "limit": "20"}
+            if ponto.endswith("/ads_posts"):
+                par.update({"include_inline_create": "true", "limit": "50"})
+            novos_posts = pedido("GET", ponto, par).get("data", [])
+            if ponto.endswith("/ads_posts"):
+                for np_ in novos_posts:
+                    np_["_anuncio"] = True
+            posts += novos_posts
         except ErroMeta as e:
             print(f"Comentários FB {ponto}: {e}")
             if ponto.endswith("/feed"):
                 lidas.discard("facebook")
     vistos = set()
     for p in posts:
-        if p["id"] in vistos or hora(p["created_time"]) < limite:
+        if p["id"] in vistos or (not p.get("_anuncio") and hora(p["created_time"]) < limite):
             continue
         vistos.add(p["id"])
         pub = (p.get("message") or p.get("description") or "").split("\n")[0][:120]
