@@ -1,0 +1,15 @@
+{
+  "quando": "2026-12-15T18:50",
+  "redes": [
+    "instagram"
+  ],
+  "tipo": "reel",
+  "teste": true,
+  "video": "reels/avatar/2026-12-16-1800-falta-seguranca.mp4",
+  "capa_ms": 1500,
+  "legenda": "teste",
+  "aprovado": true,
+  "via": "github",
+  "formato": "reel",
+  "angulo": "funcional"
+}
