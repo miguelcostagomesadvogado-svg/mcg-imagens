@@ -10,3 +10,12 @@ ct-eplus-secretaria.jpg https://images.unsplash.com/photo-1669255034434-ebefed36
 ct-eplus-de-pe.jpg https://images.unsplash.com/photo-1739300293504-234817eead52?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-eplus-folha.jpg https://images.unsplash.com/photo-1598966474753-01a61599ddad?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-eplus-bege.jpg https://images.unsplash.com/photo-1587613990051-1b291c1a7080?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-pasta-mesa.jpg https://images.unsplash.com/photo-1765650114537-423a387b4520?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-b.jpg https://images.unsplash.com/photo-1663524789648-90fbdf8c8b76?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-c.jpg https://images.unsplash.com/photo-1663524789655-df9185494621?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-camisola-azul.jpg https://images.unsplash.com/photo-1581668181500-08c6a6e006f7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-d.jpg https://images.unsplash.com/photo-1683534239440-3b741f48a7ea?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-e.jpg https://images.unsplash.com/photo-1730343464487-07b2676d2d1c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-mesa-f.jpg https://images.unsplash.com/photo-1718279596703-c13ccb0b4ee0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-auscultadores.jpg https://images.unsplash.com/photo-1760349748527-8f8371b20fca?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-eplus-cadeira.jpg https://images.unsplash.com/photo-1620639875403-78e646908e89?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
