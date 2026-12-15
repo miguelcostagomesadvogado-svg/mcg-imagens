@@ -130,7 +130,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora a abrir um envelope, preocupada. Texto: «No primeiro contacto, indique se recebeu alguma carta, notificação ou citação e em que data. Há prazos que não esperam. Guarde o envelope: a data conta.»
 - Hashtags: #prazos #notificação #direitos · Comentário: «Costuma guardar os envelopes das cartas oficiais? Sim ou não?»
 
-### 14. [ ] ter 15 dez · CARROSSEL · ÁREAS — Direito do trabalho
+### 14. [x] 2026-12-15 agenda/2026-12-15-1000-como-trabalhamos-direito-do-trabalho.json · ter 15 dez · CARROSSEL · ÁREAS — Direito do trabalho
 - S1 (foto: trabalhadora num armazém ou escritório, ar sério): «Direito do trabalho. **Como trabalhamos.**»
 - S2: Despedimento, salários em atraso, falsos recibos verdes, horas extra, férias e as contas finais quando o contrato acaba.
 - S3: O que reunir: contrato, recibos de vencimento, cartas da empresa, registos de horário, mensagens e e-mails de trabalho. Fotografias legíveis servem.
