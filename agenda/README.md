@@ -1,3 +1,5 @@
+> **Reels com o avatar (Dr. Miguel, 15 dez. 2026):** de 16 a 20 dez. 2026 o Reel das 18h00 é o Reel com o avatar HeyGen, já agendado (`agenda/AAAA-MM-DD-1800-reel-avatar-*.json`, vídeos em `reels/avatar/`). Nesses dias NÃO se faz o Reel automático das 18h00 nem outra peça às 18h00. Sempre que já existir em `agenda/` uma peça para as 18h00 do dia, a tarefa diária não faz o Reel automático. Os Reels com avatar levam no ecrã e na legenda «Vídeo gerado com IA a partir do avatar autorizado de Miguel Costa Gomes».
+
 > **Temas aprovados à espera de carrossel:** ler sempre `temas/pendentes.md` antes de escolher os temas do dia.
 
 > **Formato e ângulo (Dr. Miguel, 8 dez. 2026):** cada peça leva os campos `"formato"` e `"angulo"`, escolhidos pelas regras de `agenda/CRIATIVOS-META.md` (guia de criativos da Meta adaptado ao Estatuto da OA). Antes de cada push, correr `python3 publicar/variedade.py` e corrigir os avisos.
