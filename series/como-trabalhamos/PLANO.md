@@ -90,7 +90,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Explicação clara, decisão sua.» + contactos.
 - Hashtags: #direitodafamília #divórcio #pensãodealimentos · Comentário: «Acha que os acordos de família devem ser revistos de tempos a tempos? Sim ou não?»
 
-### 8. [ ] qua 9 dez · CARROSSEL · AVENÇAS 2/8 — Essential Plus Videoconferência
+### 8. [x] 2026-12-15 agenda/2026-12-15-1900-como-trabalhamos-essential-plus-videoconferencia.json · qua 9 dez (recuperada a 15 dez., às 19h00 porque à terça as 16h00 são da peça em inglês) · CARROSSEL · AVENÇAS 2/8 — Essential Plus Videoconferência
 - S1 (foto: senhora numa videochamada com documentos na mesa): «**Essential Plus Videoconferência.** Questões por escrito, documentos analisados e conversa por vídeo.»
 - S2: Inclui tudo o que o Essential inclui: 12 consultas escritas por ano.
 - S3: Mais 12 análises de documentos por ano: um PDF até 10 páginas, com parecer escrito. As não usadas acumulam até três.
