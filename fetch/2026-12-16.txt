@@ -1,0 +1,5 @@
+2026-12-16-estrangeiro-telemovel.jpg https://images.unsplash.com/photo-1609126778993-981e6fedef05?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-16-experimental-loja.jpg https://images.unsplash.com/photo-1787813583082-17ea37dd8a72?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-16-experimental-loja-b.jpg https://images.unsplash.com/photo-1753161024718-de7f8682ac14?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-16-inquilina-porta.jpg https://images.unsplash.com/photo-1652235329840-b3b98e5be113?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-16-inquilina-casa.jpg https://images.unsplash.com/photo-1536795247995-0576c1de8ddd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
