@@ -496,29 +496,48 @@ def recolher_comentarios(forcar=False):
     if media:
         with open(cache_p, "w", encoding="utf-8") as f:
             json.dump(cache, f)
+    # Anúncios do Instagram cuja publicação não está nas últimas 100 (ver comentarios/anuncios.json).
+    try:
+        ig_anuncios = (json.load(open(os.path.join(COMENT, "anuncios.json"), encoding="utf-8")).get(str(PAGE)) or {}).get("instagram", [])
+    except (OSError, ValueError):
+        ig_anuncios = []
+    ja_lidas = {m["id"] for m in media}
+    for mid in ig_anuncios:
+        if mid in ja_lidas:
+            continue
+        try:
+            lst = pedido("GET", f"{mid}/comments", {"fields": "id,text,username,timestamp,replies{id,text,username,timestamp}", "limit": "50"}).get("data", [])
+        except ErroMeta as e:
+            print(f"Comentários IG anúncio {mid}: {e}")
+            continue
+        for c in lst:
+            fio = [(c["id"], c.get("text"), c.get("username") == "mcg.advogado", hora(c["timestamp"]))]
+            for r in (c.get("replies") or {}).get("data", []):
+                fio.append((r["id"], r.get("text"), r.get("username") == "mcg.advogado", hora(r["timestamp"])))
+            for it in _pendentes_do_fio(fio, "mcg.advogado"):
+                if it[3] >= limite:
+                    guardar_pend("instagram", c["id"], it, "Anúncio no Instagram", "")
 
     # Facebook (publicações e Reels da Página)
     posts = []
     lidas.add("facebook")
-    # ads_posts: publicações criadas para anúncios (não aparecem no /feed). A 15 dez. 2026 um pedido de guia
-    # feito num anúncio ficou sem resposta por isso. Nestas não se aplica o limite de idade da publicação
-    # (um anúncio corre semanas); os comentários continuam filtrados pela data.
+    # Publicações de anúncios: não aparecem no /feed e a chave da Página não as consegue listar (ads_posts dá
+    # «Not enough permission»), mas lê-lhes os comentários se souber os IDs. A lista está em
+    # comentarios/anuncios.json (ver a nota lá dentro; atualizar quando se criam anúncios).
+    try:
+        anuncios = (json.load(open(os.path.join(COMENT, "anuncios.json"), encoding="utf-8")).get(str(PAGE)) or {})
+    except (OSError, ValueError):
+        anuncios = {}
     for ponto, campos in ((f"{PAGE}/feed", "id,message,permalink_url,created_time"),
-                          (f"{PAGE}/video_reels", "id,description,permalink_url,created_time"),
-                          (f"{PAGE}/ads_posts", "id,message,permalink_url,created_time")):
+                          (f"{PAGE}/video_reels", "id,description,permalink_url,created_time")):
         try:
-            par = {"fields": campos, "limit": "50"}
-            if ponto.endswith("/ads_posts"):
-                par.update({"include_inline_create": "true", "limit": "50"})
-            novos_posts = pedido("GET", ponto, par).get("data", [])
-            if ponto.endswith("/ads_posts"):
-                for np_ in novos_posts:
-                    np_["_anuncio"] = True
-            posts += novos_posts
+            posts += pedido("GET", ponto, {"fields": campos, "limit": "50"}).get("data", [])
         except ErroMeta as e:
             print(f"Comentários FB {ponto}: {e}")
             if ponto.endswith("/feed"):
                 lidas.discard("facebook")
+    for pid in anuncios.get("facebook", []):
+        posts.append({"id": pid, "message": "Anúncio no Facebook", "permalink_url": f"https://www.facebook.com/{pid}", "_anuncio": True})
     vistos = set()
     for p in posts:
         if p["id"] in vistos:
@@ -529,7 +548,8 @@ def recolher_comentarios(forcar=False):
             lst = pedido("GET", f"{p['id']}/comments", {"fields": "id,message,from,created_time,comments.limit(25){id,message,from,created_time}", "limit": "50"}).get("data", [])
         except ErroMeta as e:
             print(f"Comentários FB {p['id']}: {e}")
-            lidas.discard("facebook")
+            if not p.get("_anuncio"):
+                lidas.discard("facebook")
             continue
         for c in lst:
             eu = lambda x: (x.get("from") or {}).get("id") == PAGE
@@ -600,6 +620,19 @@ def ver_permissoes():
         print("Permissões:", ", ".join(sorted(d.get("scopes", []))))
         faltam = [p for p in ("pages_messaging", "instagram_manage_messages") if p not in d.get("scopes", [])]
         print("Para Directs faltam:", ", ".join(faltam) if faltam else "nada")
+        # Teste de leitura dos comentários dos anúncios (comentarios/anuncios.json), sem mostrar conteúdo.
+        try:
+            an = (json.load(open(os.path.join(COMENT, "anuncios.json"), encoding="utf-8")).get(str(PAGE)) or {})
+        except (OSError, ValueError):
+            an = {}
+        print("Anúncios na lista para esta Página:", len(an.get("facebook", [])), "FB,", len(an.get("instagram", [])), "IG")
+        for rede, ids, campos in (("FB", an.get("facebook", [])[:3], "id,created_time"), ("IG", an.get("instagram", [])[-3:], "id,timestamp")):
+            for i in ids:
+                try:
+                    n = len(pedido("GET", f"{i}/comments", {"fields": campos, "limit": "50"}).get("data", []))
+                    print(f"Leitura anúncio {rede} ...{i[-6:]}: ok ({n} comentários)")
+                except ErroMeta as e:
+                    print(f"Leitura anúncio {rede} ...{i[-6:]}: ERRO {str(e)[:160]}")
     except ErroMeta as e:
         print("Erro ao ler permissões:", e)
 
