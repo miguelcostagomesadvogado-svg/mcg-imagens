@@ -3,3 +3,4 @@
 2026-12-16-experimental-loja-b.jpg https://images.unsplash.com/photo-1753161024718-de7f8682ac14?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 2026-12-16-inquilina-porta.jpg https://images.unsplash.com/photo-1652235329840-b3b98e5be113?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
 2026-12-16-inquilina-casa.jpg https://images.unsplash.com/photo-1536795247995-0576c1de8ddd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-16-estrangeiro-chamada.jpg https://images.unsplash.com/photo-1573167214973-2fb28733dc38?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
