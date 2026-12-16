@@ -1,6 +1,6 @@
 # Estado da publicação automática
 
-Ligação à Meta: ATIVA
+Ligação à Meta: COM ERRO
 
-Última execução: 2026-12-15 12:31 (Lisboa)
-Publicadas nesta execução: 2026-12-15-1230-avenca-essential.json
+Última tentativa: 2026-12-16 05:08 (Lisboa)
+- me: Please reduce the amount of data you're asking for, then retry your request
