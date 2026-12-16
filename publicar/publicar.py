@@ -344,14 +344,17 @@ def guia_pedido(texto):
     except ValueError as e:
         print(f"Guias: guias.json inválido ({e})")
         return None
+    def sing(t):  # «acidentes» -> «acidente», «emigrantes» -> «emigrante»
+        return " ".join(w[:-1] if len(w) > 4 and w.endswith("s") else w for w in t.split())
     nt = _norm(texto)
     if not nt or len(nt.split()) > 6:
         return None
+    nt = sing(nt)
     for g in guias:
         if not g.get("ativo") or not g.get("link"):
             continue
         for frase in [g["palavra"]] + list(g.get("aceita", [])):
-            if f" {_norm(frase)} " in f" {nt} ":
+            if f" {sing(_norm(frase))} " in f" {nt} ":
                 return g
     return None
 
@@ -422,7 +425,19 @@ def recolher_comentarios(forcar=False):
         nonlocal novos
         nome = f"{rede}-{item[0]}.json"
         ainda.add(nome)
+        pend = os.path.join(COMENT, "pendentes", nome)
         if _ja_tratado(nome):
+            # Pedido de guia que ficou nos pendentes (ex.: «Acidentes» antes de 16 dez. 2026): envia agora.
+            if os.path.exists(pend) and not os.path.exists(os.path.join(COMENT, "guias-enviados", nome)):
+                try:
+                    with open(pend, encoding="utf-8") as f:
+                        antigo = json.load(f)
+                except ValueError:
+                    return
+                g = None if antigo.get("aprovado") else guia_pedido(_limpar_txt(item[1]))
+                if g:
+                    os.remove(pend)
+                    enviar_guia(rede, alvo, item, g, pub_txt, link)
             return
         texto = _limpar_txt(item[1])
         if not texto:
@@ -443,16 +458,27 @@ def recolher_comentarios(forcar=False):
 
     # Instagram
     try:
-        media = pedido("GET", f"{IG}/media", {"fields": "id,caption,permalink,timestamp,comments_count", "limit": "20"}).get("data", [])
+        media = pedido("GET", f"{IG}/media", {"fields": "id,caption,permalink,timestamp,comments_count", "limit": "100"}).get("data", [])
     except ErroMeta as e:
         print(f"Comentários IG: {e}")
         media = None
     if media is not None:
         lidas.add("instagram")
     media = media or []
+    # Publicações antigas (ex.: promovidas nas campanhas) também recebem pedidos de guia. Para não gastar
+    # pedidos à Meta, as que têm mais de DIAS_COMENT dias só se leem quando o número de comentários muda.
+    cache_p = os.path.join(COMENT, "contagens.json")
+    try:
+        cache = json.load(open(cache_p, encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
     for m in media:
-        if not m.get("comments_count") or hora(m["timestamp"]) < limite:
+        n = m.get("comments_count") or 0
+        if not n:
             continue
+        if hora(m["timestamp"]) < limite and cache.get(m["id"]) == n:
+            continue
+        cache[m["id"]] = n
         pub = (m.get("caption") or "").split("\n")[0][:120]
         try:
             lst = pedido("GET", f"{m['id']}/comments", {"fields": "id,text,username,timestamp,replies{id,text,username,timestamp}", "limit": "50"}).get("data", [])
@@ -467,6 +493,9 @@ def recolher_comentarios(forcar=False):
             for it in _pendentes_do_fio(fio, "mcg.advogado"):
                 if it[3] >= limite:
                     guardar_pend("instagram", c["id"], it, pub, m.get("permalink", ""))
+    if media:
+        with open(cache_p, "w", encoding="utf-8") as f:
+            json.dump(cache, f)
 
     # Facebook (publicações e Reels da Página)
     posts = []
@@ -478,7 +507,7 @@ def recolher_comentarios(forcar=False):
                           (f"{PAGE}/video_reels", "id,description,permalink_url,created_time"),
                           (f"{PAGE}/ads_posts", "id,message,permalink_url,created_time")):
         try:
-            par = {"fields": campos, "limit": "20"}
+            par = {"fields": campos, "limit": "50"}
             if ponto.endswith("/ads_posts"):
                 par.update({"include_inline_create": "true", "limit": "50"})
             novos_posts = pedido("GET", ponto, par).get("data", [])
@@ -492,7 +521,7 @@ def recolher_comentarios(forcar=False):
                 lidas.discard("facebook")
     vistos = set()
     for p in posts:
-        if p["id"] in vistos or (not p.get("_anuncio") and hora(p["created_time"]) < limite):
+        if p["id"] in vistos:
             continue
         vistos.add(p["id"])
         pub = (p.get("message") or p.get("description") or "").split("\n")[0][:120]
