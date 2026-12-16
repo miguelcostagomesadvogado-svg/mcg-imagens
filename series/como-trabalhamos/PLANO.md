@@ -99,7 +99,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Para quem recebe cartas, contratos e notificações e quer saber o que significam.» + site + contactos.
 - Hashtags: #avença #videochamada #documentos · Comentário: «Qual é o documento que mais dúvidas lhe dá? Contrato, carta das Finanças ou outro?»
 
-### 9. [ ] qui 10 dez · IMAGEM · CONSULTA JURÍDICA — «O que recebe: um parecer escrito.»
+### 9. [x] 2026-12-16 agenda/2026-12-16-1600-como-trabalhamos-parecer-escrito.json · qui 10 dez (recuperada a 16 dez., às 16h00) · IMAGEM · CONSULTA JURÍDICA — «O que recebe: um parecer escrito.»
 - Foto: senhora a ler um documento impresso com atenção. Texto: «No fim da consulta jurídica fica com um parecer escrito: a nossa posição sobre o seu caso, as opções que tem e o passo seguinte. Pode lê-lo com calma e mostrá-lo a quem quiser.»
 - Hashtags: #parecerjurídico #consultajurídica #direitos · Comentário: «Prefere explicações por escrito ou de viva voz?»
 
@@ -139,7 +139,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #direitodotrabalho #despedimento #trabalhadores · Comentário: «Já recebeu um recibo de vencimento que não percebeu? Sim ou não?»
 
-### 15. [ ] qua 16 dez · CARROSSEL · AVENÇAS 4/8 — Personal Lawyer Premium
+### 15. [x] 2026-12-16 agenda/2026-12-16-1000-como-trabalhamos-personal-lawyer-premium.json · qua 16 dez · CARROSSEL · AVENÇAS 4/8 — Personal Lawyer Premium
 - S1 (foto: empresária ao telemóvel num escritório elegante): «**Personal Lawyer Premium.** Um advogado pessoal, cerca de 2 horas por mês.»
 - S2: Cerca de 2 horas por mês, em blocos de 15 minutos que não acumulam. Reuniões e videochamadas contam nessas horas.
 - S3: As questões seguem primeiro por escrito. WhatsApp respondido às terças e sextas, das 17h às 19h. Até 4 chamadas agendadas por mês.
