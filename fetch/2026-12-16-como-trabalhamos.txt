@@ -1,0 +1,15 @@
+ct-premium-fato-secretaria.jpg https://images.unsplash.com/photo-1762864239994-4940e5a2ba71?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-chamada-portatil.jpg https://images.unsplash.com/photo-1759903553683-77785e1e6c35?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-sentada-chamada.jpg https://images.unsplash.com/photo-1777196975554-a75d638c71b2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-escritorio-claro.jpg https://images.unsplash.com/photo-1792489067821-d8206a8e9f59?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-escritorio-b.jpg https://images.unsplash.com/photo-1792489067771-314fc21fcc9a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-mesa-chamada.jpg https://images.unsplash.com/photo-1683349378951-59c49e314ece?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-fato-riso.jpg https://images.unsplash.com/photo-1770871820934-daf713c304af?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-premium-esplanada.jpg https://images.unsplash.com/photo-1765648684593-e3de4074ef1a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-folha-branca.jpg https://images.unsplash.com/photo-1616834427288-b40002deb407?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-blazer-cinzento.jpg https://images.unsplash.com/photo-1605515593661-dd0f62c3a37d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-secretaria-a.jpg https://images.unsplash.com/photo-1698743403383-289b625619d7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-secretaria-b.jpg https://images.unsplash.com/photo-1698059133660-8b18399b6880?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-oculos.jpg https://images.unsplash.com/photo-1574263424237-3a5ab70cedb9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-camisola-verde.jpg https://images.unsplash.com/photo-1578904105689-c3e6049f09ca?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-parecer-jornal-casaco.jpg https://images.unsplash.com/photo-1633815354474-684ebf772675?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
