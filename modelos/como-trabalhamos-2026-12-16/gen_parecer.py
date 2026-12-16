@@ -37,7 +37,7 @@ BODY=f'''<div class="photo" style="background-size:cover;filter:blur(26px) brigh
 <div class="shade" style="height:900px;background:linear-gradient(180deg,rgba(15,31,61,.92) 0%,rgba(15,31,61,.5) 11%,rgba(15,31,61,0) 24%,rgba(15,31,61,0) 76%,rgba(18,37,80,.92) 87%,#122550 93%)"></div>
 <div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">CONSULTA JURÍDICA</div></div>
 <div class="bottom"><h1>O que recebe:<br><em>um parecer escrito.</em></h1>
-<p style="text-align:left">No fim da consulta jurídica fica com <b>a nossa posição<br>sobre o seu caso,</b> as opções que tem e o passo<br>seguinte. Pode lê-lo com calma e mostrá-lo<br>a quem quiser.</p>
+<p style="text-align:left">No fim da consulta jurídica fica com <b>a nossa posição<br>sobre o seu caso,</b> as opções que tem e o passo<br>seguinte. Pode lê-lo com calma e guardá-lo<br>para o futuro.</p>
 <div class="cta"><div><b>Comente:</b> relê sempre antes de decidir?</div><div>GUARDE E PARTILHE</div></div></div>
 <div class="foot"><span>MIGUEL COSTA GOMES · ADVOGADO</span><span>@MCG.ADVOGADO</span></div>'''
 JS="""()=>{const out=[];document.querySelectorAll('p').forEach(p=>{const c=p.cloneNode(true);c.style.textAlign='left';c.style.visibility='hidden';p.parentNode.insertBefore(c,p);

@@ -100,7 +100,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Hashtags: #avença #videochamada #documentos · Comentário: «Qual é o documento que mais dúvidas lhe dá? Contrato, carta das Finanças ou outro?»
 
 ### 9. [x] 2026-12-16 agenda/2026-12-16-1600-como-trabalhamos-parecer-escrito.json · qui 10 dez (recuperada a 16 dez., às 16h00) · IMAGEM · CONSULTA JURÍDICA — «O que recebe: um parecer escrito.»
-- Foto: senhora a ler um documento impresso com atenção. Texto: «No fim da consulta jurídica fica com um parecer escrito: a nossa posição sobre o seu caso, as opções que tem e o passo seguinte. Pode lê-lo com calma e mostrá-lo a quem quiser.»
+- Foto: senhora a ler um documento impresso com atenção. Texto: «No fim da consulta jurídica fica com um parecer escrito: a nossa posição sobre o seu caso, as opções que tem e o passo seguinte. Pode lê-lo com calma e guardá-lo para o futuro.» (frase mudada a pedido do Dr. Miguel a 16 dez.: não quer «mostrá-lo a quem quiser»)
 - Hashtags: #parecerjurídico #consultajurídica #direitos · Comentário: «Prefere explicações por escrito ou de viva voz?»
 
 ### 10. [x] 2026-12-11 agenda/2026-12-11-1100-como-trabalhamos-partilhas-e-herancas.json · sex 11 dez · CARROSSEL · ÁREAS — Partilhas e heranças
