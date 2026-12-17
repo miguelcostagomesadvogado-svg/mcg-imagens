@@ -148,7 +148,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Abrange o titular.» + site + contactos.
 - Hashtags: #advogadopessoal #avença #empresários · Comentário: «Quantos contratos assinou este ano? Responda com um número.»
 
-### 16. [ ] qui 17 dez · IMAGEM · O ESCRITÓRIO — Formas de pagamento
+### 16. [x] 2026-12-17 agenda/2026-12-17-1000-como-trabalhamos-formas-de-pagamento.json · qui 17 dez · IMAGEM · O ESCRITÓRIO — Formas de pagamento
 - Foto: mãos de senhora com cartão e telemóvel (sem marcas visíveis). Texto: «Numerário, MB WAY, transferência bancária, cartão bancário, Stripe ou Revolut. Também em prestações, com cartão Visa ou Mastercard, ou por pagamento faseado bancário. Fatura-recibo depois do pagamento.»
 - Hashtags: #honorários #advogado #pagamentos · Comentário: «Qual é a forma de pagamento que mais usa no dia a dia?»
 
