@@ -19,3 +19,16 @@ ct-carta-mesa-cinzento.jpg https://images.unsplash.com/photo-1622843058463-0517c
 ct-carta-mesa-le.jpg https://images.unsplash.com/photo-1543900399-7dfc31ca0dd2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-carta-escreve.jpg https://images.unsplash.com/photo-1733685372616-7eba4255f43b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-carta-porta.jpg https://images.unsplash.com/photo-1673106020385-d7fd8fa77569?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-papel-lapis.jpg https://images.unsplash.com/photo-1646617747571-245202aa208d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-poltrona.jpg https://images.unsplash.com/photo-1627231603588-b6c53b47a8f4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-sala.jpg https://images.unsplash.com/photo-1660581839602-c12fb879b7e1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-blazer-branco.jpg https://images.unsplash.com/photo-1629726343583-d9718b3e8f3f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-blazer-sombra.jpg https://images.unsplash.com/photo-1772442164600-7e67529cadae?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-notas.jpg https://images.unsplash.com/photo-1585554414795-7276ad95aa6a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-mesa-escreve.jpg https://images.unsplash.com/photo-1653157908299-6ad3dbd91b45?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-caderno.jpg https://images.unsplash.com/photo-1544654825-83becb124cf2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pagamento-cartao-azul.jpg https://images.unsplash.com/photo-1597463330912-eb868206b68e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pagamento-mesa-cartao.jpg https://images.unsplash.com/photo-1654263937085-48fb17a63d66?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pagamento-terminal.jpg https://images.unsplash.com/photo-1556742521-9713bf272865?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pagamento-chao.jpg https://images.unsplash.com/photo-1713526720041-9d11efeb5165?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pagamento-banco.jpg https://images.unsplash.com/photo-1700190830742-ae65ec9aa641?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
