@@ -4,6 +4,8 @@ A tarefa diária lê este ficheiro antes de escolher os temas. Cada tema entra n
 
 ## Pendentes
 
+## Feitos
+
 ### 1. «Herdei uma casa e a herança não tem dinheiro: quem paga o IMI?»
 - Aprovado a 29 nov. 2026. Nasceu de um comentário de seguidor sobre o IMI na herança indivisa.
 - Onde: CARROSSEL A de quinta-feira, 3 dez. 2026 (heranças e partilhas). Se nesse dia houver uma novidade legal que passe à frente, usa o CARROSSEL A da quinta seguinte ou o B de sábado (heranças).
@@ -19,5 +21,4 @@ A tarefa diária lê este ficheiro antes de escolher os temas. Cada tema entra n
   - Se ninguém pagar, a dívida fica em nome da herança e as Finanças podem avançar para cobrança coerciva.
 - Ângulo diferente dos já publicados: os carrosséis de 19 e 21 nov. falaram de exigir a partilha e do cabeça de casal administrar, e a publicação de 25 nov. (00h30) referiu que o IMI continua a ser devido numa casa fechada. Este carrossel trata de QUEM PAGA e de como se acertam as contas. Não repitas o art. 2101.º.
 - Confirmar no texto oficial cada artigo antes de o citar (o art. 2068.º CC, sobre os encargos da herança, ainda não foi confirmado: só se cita depois de verificado).
-
-## Feitos
+- FEITO a 2026-12-17: agenda/2026-12-17-1230-carrossel-luisa-imi-heranca.json
