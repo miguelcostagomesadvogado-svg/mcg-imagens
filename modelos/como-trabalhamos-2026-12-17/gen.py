@@ -11,9 +11,9 @@ PECAS={
   h1='Como se pagam<br><em>os honorários.</em>',
   p='<b>Numerário, MB WAY, transferência bancária,</b><br>cartão bancário, Stripe ou Revolut. Também em<br>prestações, com cartão Visa ou Mastercard, ou por<br>pagamento faseado bancário. Depois do pagamento,<br>é emitida a fatura-recibo.',
   cta='ainda anda com dinheiro na carteira?'),
- 'carta':dict(foto='ct-carta-blazer-branco.jpg',left=140,top=-95,width=800,selo='CONSULTA JURÍDICA',saida='1900-como-trabalhamos-1.jpg',btop=770,
+ 'carta':dict(foto='ct-carta-olha-baixo.jpg',left=140,top=-215,width=800,selo='CONSULTA JURÍDICA',saida='1900-como-trabalhamos-1.jpg',btop=772,
   h1='Recebeu uma carta<br><em>com prazo? Diga-o logo.</em>',
-  p='No primeiro contacto, indique se recebeu alguma<br>carta, notificação ou citação e em que data.<br><b>Há prazos que não esperam.</b> Guarde o envelope:<br>a data conta.',
+  p='No primeiro contacto, indique se recebeu<br>alguma carta, notificação ou citação e em que<br>data. <b>Há prazos que não esperam.</b><br>Guarde o envelope: a data conta.',
   cta='abre o correio no próprio dia?'),
 }
 K=sys.argv[1]; P=PECAS[K]; FOTO=P['foto']; POS='center 0%'

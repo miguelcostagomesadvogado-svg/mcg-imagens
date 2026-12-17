@@ -126,7 +126,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Para quem trata regularmente de documentos entre Portugal e países de língua inglesa.» + site + contactos.
 - Hashtags: #traduçãocertificada #documentos #emigrantes · Comentário: «Já precisou de traduzir um documento oficial? Sim ou não?»
 
-### 13. [ ] seg 14 dez · IMAGEM · CONSULTA JURÍDICA — «Recebeu uma carta com prazo? Diga-o logo.»
+### 13. [x] 2026-12-17 agenda/2026-12-17-1900-como-trabalhamos-carta-com-prazo.json · seg 14 dez (recuperada a 17 dez., às 19h00 porque à quinta as 16h00 são do Reel bilingue) · IMAGEM · CONSULTA JURÍDICA — «Recebeu uma carta com prazo? Diga-o logo.»
 - Foto: senhora a abrir um envelope, preocupada. Texto: «No primeiro contacto, indique se recebeu alguma carta, notificação ou citação e em que data. Há prazos que não esperam. Guarde o envelope: a data conta.»
 - Hashtags: #prazos #notificação #direitos · Comentário: «Costuma guardar os envelopes das cartas oficiais? Sim ou não?»
 
