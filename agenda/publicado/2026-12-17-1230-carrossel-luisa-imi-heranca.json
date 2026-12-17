@@ -20,13 +20,16 @@
   "formato": "historia",
   "angulo": "funcional",
   "feito": {
-    "instagram": "18384178690242476"
+    "instagram": "18384178690242476",
+    "facebook": "649405248528469_2068548494200057"
   },
   "comentado": {
-    "instagram": "17964345879255607"
+    "instagram": "17964345879255607",
+    "facebook": "2068548494200057_1836121144300661"
   },
   "erros": [
     "2026-12-17 12:33 facebook: 649405248528469/photos: Missing or invalid image file"
   ],
-  "tentativas": 1
+  "tentativas": 1,
+  "publicado_em": "2026-12-17 12:36"
 }
