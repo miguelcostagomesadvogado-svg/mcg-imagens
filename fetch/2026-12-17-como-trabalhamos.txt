@@ -32,3 +32,10 @@ ct-pagamento-mesa-cartao.jpg https://images.unsplash.com/photo-1654263937085-48f
 ct-pagamento-terminal.jpg https://images.unsplash.com/photo-1556742521-9713bf272865?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-pagamento-chao.jpg https://images.unsplash.com/photo-1713526720041-9d11efeb5165?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-pagamento-banco.jpg https://images.unsplash.com/photo-1700190830742-ae65ec9aa641?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-janela.jpg https://images.unsplash.com/photo-1687054250524-b7fcc864db7c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-sombra.jpg https://images.unsplash.com/photo-1712844409085-61c2812201e9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-envelope-castanho.jpg https://images.unsplash.com/photo-1735050871590-d8a66d329c32?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-pasta-caneca.jpg https://images.unsplash.com/photo-1571510176404-2285013c8fae?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-sofa.jpg https://images.unsplash.com/photo-1599875333731-ceb4aaff4e6c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-olha-baixo.jpg https://images.unsplash.com/photo-1554062428-772409bd871c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-carta-camisa-azul.jpg https://images.unsplash.com/photo-1610387879421-3839d64bcff4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
