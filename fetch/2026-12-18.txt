@@ -1,0 +1,4 @@
+2026-12-18-entrevista-a.jpg https://images.unsplash.com/photo-1698047682091-782b1e5c6536?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-18-natal-a.jpg https://images.unsplash.com/photo-1674049405554-9881a9795062?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-18-natal-b.jpg https://images.unsplash.com/photo-1546967810-fd10406bf7df?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-18-tornozelo-a.jpg https://images.unsplash.com/photo-1786053801739-633a95e68a1e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
