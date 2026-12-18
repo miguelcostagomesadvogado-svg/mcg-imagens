@@ -152,7 +152,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: mãos de senhora com cartão e telemóvel (sem marcas visíveis). Texto: «Numerário, MB WAY, transferência bancária, cartão bancário, Stripe ou Revolut. Também em prestações, com cartão Visa ou Mastercard, ou por pagamento faseado bancário. Fatura-recibo depois do pagamento.»
 - Hashtags: #honorários #advogado #pagamentos · Comentário: «Qual é a forma de pagamento que mais usa no dia a dia?»
 
-### 17. [x] 2026-12-18 agenda/2026-12-18-1000-como-trabalhamos-acidentes-de-viacao.json · sex 18 dez · CARROSSEL · ÁREAS — Acidentes de viação
+### 17. [x] 2026-12-18 agenda/2026-12-18-1600-como-trabalhamos-acidentes-de-viacao.json · sex 18 dez · CARROSSEL · ÁREAS — Acidentes de viação
 - S1 (foto: senhora com colar cervical ou junto a carro acidentado, sem matrícula): «Acidente de viação. **Como trabalhamos.**»
 - S2: Condutores sem culpa, passageiros, peões e ciclistas feridos. A indemnização pede-se à seguradora do veículo que causou o acidente.
 - S3: O que reunir: declaração amigável ou auto da polícia, fotografias, relatórios médicos, recibos de despesas, prova de rendimentos.
