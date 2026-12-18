@@ -67,7 +67,7 @@ S.append('<div class="wrap"><h2>Primeiro, <em>ouvimos.</em></h2><div style="heig
 S.append('<div class="wrap"><h2>O que convém <em>ter à mão.</em></h2><div style="height:40px"></div>'+hd(3,'O que reunir')+lst(['Certidão de casamento','Certidões de nascimento dos filhos','Acordo ou sentença anterior','Despesas dos filhos','Mensagens importantes'])+'</div>')
 S.append('<div class="wrap"><h2>Os filhos <em>vêm primeiro.</em></h2><div style="height:40px"></div>'+hd(4,'O acordo')+'<p class="lead">Sempre que é possível<br>um acordo que os proteja,<br><b>é por aí que começamos.</b></p></div>')
 S.append(photo('miguel-oficial-retrato.jpg','center 25%')+'''<div class="bottom"><h1 style="font-size:50px">Explicação clara, <em>decisão sua.</em></h1>
-<p style="text-align:left"><b>Comente:</b> um acordo é sempre melhor<br>do que o tribunal?</p>
+<p style="text-align:left;font-size:36px;margin-top:20px"><b style="font-family:AB;font-size:52px;letter-spacing:1px">Comente PENSÃO</b><br>e envio-lhe o guia «Pensão de alimentos:<br>o que fazer, passo a passo».</p>
 <p style="margin-top:10px">Guarde e partilhe.</p>
 <div class="contact"><b>Miguel Costa Gomes</b> · Advogado · C.P. 11209P<br>miguelcostagomes-11209P@adv.oa.pt · +351 960 225 890</div></div>''')
 JS="""()=>{const out=[];document.querySelectorAll('p').forEach(p=>{const c=p.cloneNode(true);c.style.textAlign='left';c.style.visibility='hidden';p.parentNode.insertBefore(c,p);

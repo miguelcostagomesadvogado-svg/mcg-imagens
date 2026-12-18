@@ -1,50 +1,65 @@
 [
- {
-  "palavra": "VIAÇÃO",
-  "aceita": [
-   "viacao",
-   "acidente de viacao",
-   "acidente de viação",
-   "guia viacao"
-  ],
-  "titulo": "Acidente de viação: o que fazer, passo a passo",
-  "ficheiro": "guias/acidente-de-viacao.pdf",
-  "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf",
-  "ativo": true
- },
- {
-  "palavra": "EMIGRANTE",
-  "aceita": [
-   "emigrantes",
-   "guia emigrante",
-   "guia heranca",
-   "herança"
-  ],
-  "titulo": "Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo",
-  "ficheiro": "guias/heranca-emigrantes.pdf",
-  "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf",
-  "ativo": true
- },
- {
-  "palavra": "CONSULTA",
-  "aceita": [
-   "guia consulta",
-   "consulta juridica"
-  ],
-  "titulo": "A sua consulta jurídica, passo a passo",
-  "ficheiro": "guias/consulta-juridica.pdf",
-  "link": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
-  "ativo": true
- },
- {
-  "palavra": "ACIDENTE",
-  "aceita": [
-   "acidente de trabalho",
-   "guia acidente"
-  ],
-  "titulo": "Acidente de trabalho: o que a lei lhe garante",
-  "ficheiro": "guias/acidente-de-trabalho.pdf",
-  "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
-  "ativo": true
- }
+  {
+    "palavra": "VIAÇÃO",
+    "aceita": [
+      "viacao",
+      "acidente de viacao",
+      "acidente de viação",
+      "guia viacao"
+    ],
+    "titulo": "Acidente de viação: o que fazer, passo a passo",
+    "ficheiro": "guias/acidente-de-viacao.pdf",
+    "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "PENSÃO",
+    "aceita": [
+      "pensao",
+      "pensão",
+      "pensao de alimentos",
+      "pensão de alimentos",
+      "guia pensao",
+      "alimentos"
+    ],
+    "titulo": "Pensão de alimentos: o que fazer, passo a passo",
+    "ficheiro": "guias/pensao-de-alimentos.pdf",
+    "link": "https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "EMIGRANTE",
+    "aceita": [
+      "emigrantes",
+      "guia emigrante",
+      "guia heranca",
+      "herança"
+    ],
+    "titulo": "Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo",
+    "ficheiro": "guias/heranca-emigrantes.pdf",
+    "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "CONSULTA",
+    "aceita": [
+      "guia consulta",
+      "consulta juridica"
+    ],
+    "titulo": "A sua consulta jurídica, passo a passo",
+    "ficheiro": "guias/consulta-juridica.pdf",
+    "link": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "ACIDENTE",
+    "aceita": [
+      "acidente de trabalho",
+      "guia acidente"
+    ],
+    "titulo": "Acidente de trabalho: o que a lei lhe garante",
+    "ficheiro": "guias/acidente-de-trabalho.pdf",
+    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
+    "ativo": true
+  }
 ]
