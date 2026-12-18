@@ -1,8 +1,7 @@
 {
-  "quando": "2026-12-14T16:00",
+  "quando": "2026-12-21T16:00",
   "redes": [
-    "instagram",
-    "facebook"
+    "instagram"
   ],
   "tipo": "carrossel",
   "imagens": [
@@ -18,17 +17,5 @@
   "formato": "como-trabalhamos",
   "angulo": "emocional",
   "aprovado": true,
-  "via": "github",
-  "feito": {
-    "facebook": "649405248528469_2065141514540755"
-  },
-  "erros": [
-    "2026-12-14 16:01 instagram: 17841461136494724/media: User access is restricted",
-    "2026-12-14 16:04 instagram: 17841461136494724/media: User access is restricted",
-    "2026-12-14 16:06 instagram: 17841461136494724/media: User access is restricted"
-  ],
-  "comentado": {
-    "facebook": "2065141514540755_1692355788933284"
-  },
-  "tentativas": 3
+  "via": "github"
 }
