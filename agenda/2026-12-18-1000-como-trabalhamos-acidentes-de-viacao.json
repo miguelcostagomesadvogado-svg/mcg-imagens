@@ -17,6 +17,6 @@
   "comentario": "Depois de um acidente, guardou todos os recibos? Sim ou não?",
   "formato": "como-trabalhamos",
   "angulo": "emocional",
-  "aprovado": true,
+  "aprovado": false,
   "via": "github"
 }
