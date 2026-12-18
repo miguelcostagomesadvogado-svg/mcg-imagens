@@ -72,7 +72,7 @@ S.append('<div class="wrap"><h2>Os papéis<br><em>que fazem falta.</em></h2><div
 S.append('<div class="wrap"><h2>Cada despesa<br><em>conta.</em></h2><div style="height:40px"></div>'+hd(3,'As despesas')+'<p class="lead">Tratamentos, deslocações,<br>dias sem trabalhar.</p><div class="rule"></div><p class="lead"><b>Guarde os recibos<br>desde o primeiro dia.</b></p></div>')
 S.append('<div class="wrap"><h2>Da reclamação<br><em>ao tribunal.</em></h2><div style="height:40px"></div>'+hd(4,'O caminho')+'<p class="lead">Apresentamos a reclamação<br>à seguradora e discutimos<br>a proposta consigo.</p><div class="rule"></div><p class="lead">Se não houver acordo,<br><b>o caso segue para tribunal.</b></p></div>')
 S.append(photo('miguel-oficial-retrato.jpg','center 25%')+'''<div class="bottom"><h1 style="font-size:50px">Não tem de tratar <em>disto sozinha.</em></h1>
-<p style="text-align:left"><b>Comente:</b> já alguma vez preencheu<br>uma declaração amigável? Sim ou não?</p>
+<p style="text-align:left"><b>Comente:</b> traz a declaração amigável<br>no carro? Sim ou não?</p>
 <p style="margin-top:10px">Guarde e partilhe.</p>
 <div class="contact"><b>Miguel Costa Gomes</b> · Advogado · C.P. 11209P<br>miguelcostagomes-11209P@adv.oa.pt · +351 960 225 890</div></div>''')
 JS="""()=>{const out=[];document.querySelectorAll('p').forEach(p=>{const c=p.cloneNode(true);c.style.textAlign='left';c.style.visibility='hidden';p.parentNode.insertBefore(c,p);
