@@ -1,0 +1,5 @@
+2026-12-19-tir-1.jpg https://images.unsplash.com/photo-1716827172262-76c5d830d863?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-19-tir-2.jpg https://images.unsplash.com/photo-1716827172675-6a3030fd1560?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-19-mala-1.jpg https://images.unsplash.com/photo-1758520387756-c96a334eddc4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-19-mala-2.jpg https://images.unsplash.com/photo-1758520387491-f370ae7a1122?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-19-deserdar-1.jpg https://images.unsplash.com/photo-1646617747569-ceaa613943f6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
