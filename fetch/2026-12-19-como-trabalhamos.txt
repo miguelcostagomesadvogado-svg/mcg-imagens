@@ -1,0 +1,5 @@
+ct-pacotes-portatil-branca.jpg https://images.unsplash.com/photo-1617630012152-4f2bcbfdd142?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pacotes-olha-portatil.jpg https://images.unsplash.com/photo-1657804117970-77a4034dd049?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pacotes-janela.jpg https://images.unsplash.com/photo-1692660229286-302efad5e905?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pacotes-mesa.jpg https://images.unsplash.com/photo-1731801612481-314f35d49d6a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-pacotes-oculos.jpg https://images.unsplash.com/photo-1590155373867-4d1ee4122bd4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
