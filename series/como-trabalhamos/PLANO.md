@@ -161,7 +161,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #acidentedeviação #seguradora #indemnização · Comentário: «Depois de um acidente, guardou todos os recibos? Sim ou não?»
 
-### 18. [ ] sáb 19 dez · IMAGEM · AVENÇAS — «Qual pacote para quem?»
+### 18. [x] 2026-12-19 agenda/2026-12-19-1100-como-trabalhamos-qual-pacote-para-quem.json · sáb 19 dez · IMAGEM · AVENÇAS — «Qual pacote para quem?»
 - Fundo navy com lista sóbria: «Dúvidas do dia a dia → Essential · Documentos para analisar → Essential Plus Videoconferência · Traduções regulares PT ↔ EN → Certified Translations · Assuntos todos os meses → Personal Lawyer Premium · Vive fora de Portugal → Personal Lawyer Premium Emigrantes · Família e ações em tribunal → Personal Lawyer Super Premium · Vive fora, com património em Portugal → Personal Lawyer Super Premium Emigrantes · Outra necessidade → Tailor-Made.» (sem foto ou com foto pequena; é informação objetiva, sem «o melhor»).
 - Hashtags: #avença #advogado #apoiojurídico · Comentário: «Qual destes se parece mais com a sua situação?»
 
