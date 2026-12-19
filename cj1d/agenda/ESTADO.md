@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-18 12:33 (Lisboa)
-Publicadas nesta execução: 2026-12-18-1230-dia-util.json
+Última execução: 2026-12-19 12:33 (Lisboa)
+Publicadas nesta execução: 2026-12-19-1230-em-ingles.json
