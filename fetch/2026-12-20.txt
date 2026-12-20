@@ -1,0 +1,5 @@
+2026-12-20-alcool-1.jpg https://images.unsplash.com/photo-1764267703828-843753961a1e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-20-alcool-2.jpg https://images.unsplash.com/photo-1764267703921-94e44d9e905b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-20-baixa-1.jpg https://images.unsplash.com/photo-1597764690523-15bea4c581c9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-20-venda-1.jpg https://images.unsplash.com/photo-1714647212067-2fd0fa63ccf4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-20-venda-2.jpg https://images.unsplash.com/photo-1751977979426-41cb711222cf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
