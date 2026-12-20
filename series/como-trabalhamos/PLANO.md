@@ -174,15 +174,15 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Há quantos anos vive fora de Portugal? Responda com um número.»
 
-### 20. [ ] seg 21 dez · IMAGEM · CONSULTA JURÍDICA — «Que documentos enviar?»
-- Foto: senhora a fotografar documentos com o telemóvel. Texto: «Tudo o que recebeu por escrito sobre o assunto: cartas, notificações, contratos, recibos, mensagens. Fotografias legíveis servem. Se faltar alguma coisa, pedimos na análise prévia.»
+### 20. [ ] seg 21 dez · IMAGEM · CONSULTA JURÍDICA — «Que documentos enviar?» (nota de 20 dez.: o ficheiro agenda/2026-12-21-1600-como-trabalhamos-familia-e-menores.json é uma republicação da entrada 7, só no Instagram; não é a peça do dia nem a substitui)
+- Foto: senhora a fotografar documentos com o telemóvel. Texto: «Tudo o que tiver por escrito sobre o assunto: cartas, notificações, contratos, recibos, mensagens. Fotografias legíveis servem, por e-mail ou WhatsApp. Se alguma carta trouxer prazo, diga-o logo. O que faltar, pedimos na análise prévia.»
 - Hashtags: #documentos #consultajurídica #direitos · Comentário: «Guarda os documentos em papel ou no telemóvel?»
 
 ### 21. [ ] ter 22 dez · CARROSSEL · ÁREAS — Portugueses no estrangeiro
 - S1 (foto: senhora com mala de viagem à porta de casa de família, Natal discreto): «Vive fora? **Os seus assuntos em Portugal tratados à distância.**»
-- S2: Heranças e partilhas, compra e venda de casa, Finanças, divórcio e filhos, acidentes nas férias.
+- S2: Heranças e partilhas, compra e venda de casa, Finanças, divórcio e filhos, acidentes nas férias, outros.
 - S3: Representação global em Portugal, incluindo a representação forense e a representação fiscal, de forma englobada.
-- S4: Reunião por videochamada, documentos por e-mail ou WhatsApp, procuração para o advogado o representar.
+- S4: Não precisa de vir a Portugal para começar: reunião por videochamada, documentos por e-mail ou WhatsApp, procuração para o advogado o representar.
 - S5: Atendimento em português e inglês, com boa compreensão de francês.
 - S6 (fecho): «Esteja onde estiver, estamos ao seu lado.» + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #herança · Comentário: «Vem a Portugal neste Natal? Sim ou não? 🎄»
@@ -190,25 +190,25 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 ### 22. [ ] qua 23 dez · CARROSSEL · AVENÇAS 6/8 — Personal Lawyer Super Premium
 - S1 (foto: empresária elegante num interior de bom gosto): «**Personal Lawyer Super Premium.** Acompanhamento jurídico próximo, com ações em tribunal incluídas.»
 - S2: Utilização razoável até 4 horas por mês. Contacto direto em todos os dias úteis, das 17h às 19h; as questões começam por escrito.
-- S3: Urgências reais a qualquer hora, de segunda a sexta, dentro do horário do escritório. 8 revisões de contratos por ano.
-- S4: 4 ações em tribunal por ano, uma por trimestre: família, cível, trabalho e penal, sem limite de valor, divórcio incluído. A primeira a partir do 4.º mês.
+- S3: Urgências reais atendidas de segunda a sexta, dentro do horário do escritório. 8 revisões de contratos por ano, duas por trimestre.
+- S4: 4 ações em tribunal por ano, uma por trimestre, que não acumulam: família, cível, trabalho e penal, sem limite de valor, divórcio incluído. A primeira a partir do 4.º mês.
 - S5: Contacto com o titular; ações para todo o agregado familiar. Ficam de fora a cobrança de dívidas e a parte dos honorários que dependa do resultado. Redução de 40 % nas ações não incluídas.
 - S6 (fecho): «5.000 € por ano.» + site + contactos.
 - Hashtags: #advogadopessoal #família #empresários · Comentário: «Para si, o que pesa mais num advogado: estar contactável ou conhecer o seu caso?»
 
 ### 23. [ ] qui 24 dez · IMAGEM · O ESCRITÓRIO — Véspera de Natal
-- Foto: senhora em casa, mesa de Natal discreta, ambiente sereno. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Boas festas.» (sem horário especial nem promessas).
+- Foto: senhora em casa, mesa de Natal discreta, ambiente sereno. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Um Natal sereno para si e para os seus, esteja onde estiver.» (sem horário especial nem promessas).
 - Hashtags: #Natal #advogado #família · Comentário: «Bacalhau ou peru na consoada?»
 
 ### 24. [ ] sex 25 dez · IMAGEM · O ESCRITÓRIO — «Explicação clara, decisão sua.»
-- Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples, com as opções e os riscos de cada uma. Quem decide é sempre o cliente.»
+- Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples: as opções que tem e os riscos de cada uma. Depois, quem decide é sempre você.»
 - Hashtags: #direitos #advogado #família · Comentário: «Já assinou algum documento sem o perceber bem? Sim ou não?»
 
 ### 25. [ ] sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes
 - S1 (foto: senhora elegante num apartamento no estrangeiro, com vista urbana não identificável): «**Personal Lawyer Super Premium Emigrantes.** Representação em Portugal, com ações incluídas.»
-- S2: Inclui tudo o que o Super Premium inclui: até 4 horas por mês, 8 revisões de contratos, 4 ações por ano para o agregado.
+- S2: Inclui tudo o que o Personal Lawyer Super Premium inclui: até 4 horas por mês, contacto direto nos dias úteis, 8 revisões de contratos e 4 ações por ano para o agregado.
 - S3: As 4 ações, uma por trimestre, são em família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º mês. (Sem heranças: ver regra 11.)
-- S4: Representação fiscal (sem a declaração de IRS) e representação global em Portugal. Deslocações em sua representação incluídas.
+- S4: Representação fiscal (sem a declaração de IRS) e representação global em Portugal. As deslocações em sua representação estão sempre incluídas.
 - S5: Oposição à renovação também por e-mail, com recibo de leitura. 5.000 € por ano.
 - S6 (fecho): site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Tem casa ou terreno em Portugal enquanto vive fora? Sim ou não?»
@@ -216,11 +216,11 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 ### 26. [ ] dom 27 dez · CARROSSEL · ÁREAS — Defesa criminal
 - S1 (foto: senhora sentada, em silêncio, ambiente noturno; nunca associar etnia ao crime): «Defesa criminal. **Como trabalhamos.**»
 - S2: Constituição de arguido, interrogatórios, acusações, julgamentos. E também quem foi vítima de um crime.
-- S3: Antes de falar, saiba os seus direitos. O arguido pode ser acompanhado por advogado e não é obrigado a prestar declarações sobre os factos.
+- S3: Antes de falar, saiba os seus direitos. O arguido tem direito a ser assistido por um defensor em todos os atos em que participe e a não responder a perguntas sobre os factos que lhe são imputados.
 - S4: O que reunir: a notificação recebida, o termo de identidade e residência, e tudo o que tiver sobre os factos.
 - S5: Cada palavra conta. Preparamos consigo cada diligência.
 - S6 (fecho): contactos.
-- Hashtags: #arguido #direitopenal #defesa · Comentário: «Sabia que o arguido pode ficar em silêncio? Sim ou não?» (confirmar no Código de Processo Penal antes de publicar o S3; se não for possível, retirar a 2.ª frase do S3)
+- Hashtags: #arguido #direitopenal #defesa · Comentário: «Sabia que o arguido pode ficar em silêncio? Sim ou não?» (S3 confirmado a 20 dez. 2026 no Código de Processo Penal, artigo 61.º, n.º 1, alíneas d) e f): https://pgdlisboa.pt/leis/lei_print_articulado.php?artigo_id=&nid=199&nversao=&tabela=leis&tabela=leis; juntar a referência à legenda, na frase da regra)
 
 ### 27. [ ] seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made
 - Foto: senhora numa reunião discreta com papéis. Texto: «**Tailor-Made.** Quando nenhum dos pacotes serve, fazemos uma proposta à medida. Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.»
