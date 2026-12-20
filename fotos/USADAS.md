@@ -206,3 +206,5 @@ semanal-n3-pai-filha-arvore.jpg (photo-1730389658572, pai e mãe a puxar uma man
 
 ## 2026-12-19 (Como trabalhamos 11h00 · Qual pacote para quem?, imagem única)
 ct-pacotes-mesa.jpg (photo-1731801612481, senhora de cabelo escuro comprido e t-shirt branca, de perfil, com um copo de café, num café; recortada acima do portátil, que tem o símbolo da marca; não voltar a usar esta modelo). Não usadas: ct-pacotes-janela.jpg (photo-1692660229286, senhora pequena ao fundo de uma sala com janelas altas; disponível), ct-pacotes-oculos.jpg (photo-1590155373867, rosto meio tapado por um jornal, pose de moda), ct-pacotes-olha-portatil.jpg (photo-1657804117970, símbolo da marca do portátil em grande, não usar), ct-pacotes-portatil-branca.jpg (photo-1617630012152, sentada no chão junto à janela, símbolo da marca do portátil visível, não usar).
+
+- 2026-12-20: 2026-12-20-alcool-3.jpg (1030, jovens com estrelinhas), 2026-12-20-baixa-1.jpg (1230 capa, médico e tala), 2026-12-20-venda-1.jpg (2000 capa, família a assinar)
