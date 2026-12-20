@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-19 20:03 (Lisboa)
-Publicadas nesta execução: 2026-12-19-2000-carrossel-helena-deserdar.json
+Última execução: 2026-12-20 10:02 (Lisboa)
+Publicadas nesta execução: 2026-12-20-1000-como-trabalhamos-personal-lawyer-premium-emigrantes.json
