@@ -35,7 +35,7 @@ def caixa(op=1):
 def hud6(n): return hud(n,'COMPRAS ONLINE')
 COM='<div class="mini" style="color:#e3c167;font-size:30px;margin-top:14px"><b>Comente:</b> já esperou mais de 14 dias por um reembolso?</div>'
 S=[]
-S.append(photo('2026-12-20-dobro-1.jpg','center 30%')+"""<div class="seal">MITO OU LEI?</div><div class="bottom"><div class="lab">DEVOLUÇÕES DE NATAL</div>
+S.append(photo('2026-12-20-dobro-1.jpg','center 30%')+"""<div class="seal">MITO OU LEI?</div><div class="bottom"><div class="lab">DIREITOS DO CONSUMIDOR</div>
 <div class="q">«A loja online devolve o dinheiro quando quiser.»</div><h1 style="font-size:60px">Mito <em>ou lei?</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
 S.append(caixa()+"""<div class="wrap"><div class="lab">A RESPOSTA</div><div class="big">MITO.</div>
 <p>Nas compras online a uma loja, há prazos para lhe devolver o que pagou. <b>Se a loja os falhar, tem de devolver o dobro.</b></p></div>""")
