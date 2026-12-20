@@ -165,7 +165,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Fundo navy com lista sóbria: «Dúvidas do dia a dia → Essential · Documentos para analisar → Essential Plus Videoconferência · Traduções regulares PT ↔ EN → Certified Translations · Assuntos todos os meses → Personal Lawyer Premium · Vive fora de Portugal → Personal Lawyer Premium Emigrantes · Família e ações em tribunal → Personal Lawyer Super Premium · Vive fora, com património em Portugal → Personal Lawyer Super Premium Emigrantes · Outra necessidade → Tailor-Made.» (sem foto ou com foto pequena; é informação objetiva, sem «o melhor»).
 - Hashtags: #avença #advogado #apoiojurídico · Comentário: «Qual destes se parece mais com a sua situação?»
 
-### 19. [ ] dom 20 dez · CARROSSEL · AVENÇAS 5/8 — Personal Lawyer Premium Emigrantes
+### 19. [x] 2026-12-20 agenda/2026-12-20-1000-como-trabalhamos-personal-lawyer-premium-emigrantes.json · dom 20 dez · CARROSSEL · AVENÇAS 5/8 — Personal Lawyer Premium Emigrantes
 - S1 (foto: senhora num apartamento estrangeiro, videochamada ao fim do dia, sem país identificável): «**Personal Lawyer Premium Emigrantes.** Um advogado em Portugal, onde quer que viva.»
 - S2: Inclui tudo o que o Personal Lawyer Premium inclui: cerca de 2 horas por mês, questões por escrito, chamadas agendadas, uma carta por mês e revisões de contratos.
 - S3: Representação fiscal em Portugal e tratamento das notificações das Finanças.
