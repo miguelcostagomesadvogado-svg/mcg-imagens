@@ -1,3 +1,5 @@
+> **SÓ REELS COM AVATAR HEYGEN (Dr. Miguel, 21 dez. 2026):** os Reels feitos com vídeos do Mixkit, fotografias animadas ou diapositivos eram fracos e acabaram. Não se fazem nem se agendam mais Reels, a não ser os do avatar HeyGen (`reels/avatar/`). Acabaram: o Reel automático das 18h00 (nos dias sem Reel com avatar, às 18h00 sai a imagem única «O Advogado comenta»), o Reel bilingue PT/EN de quinta (passa a carrossel em inglês), o Reel do MCG Semanal de domingo, os Reels de bom dia, «Como trabalho» e os Reels de teste. Prevalece sobre qualquer outra regra deste repositório.
+
 > **Reels com o avatar (Dr. Miguel, 15 dez. 2026):** de 16 a 20 dez. 2026 o Reel das 18h00 é o Reel com o avatar HeyGen, já agendado (`agenda/AAAA-MM-DD-1800-reel-avatar-*.json`, vídeos em `reels/avatar/`). Nesses dias NÃO se faz o Reel automático das 18h00 nem outra peça às 18h00. Sempre que já existir em `agenda/` uma peça para as 18h00 do dia, a tarefa diária não faz o Reel automático. Os Reels com avatar levam no ecrã e na legenda «Vídeo gerado com IA a partir do avatar autorizado de Miguel Costa Gomes».
 
 # Reel automático diário (18h00) — decidido pelo Dr. Miguel a 1 dez. 2026

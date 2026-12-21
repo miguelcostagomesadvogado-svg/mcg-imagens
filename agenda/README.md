@@ -1,3 +1,5 @@
+> **SÓ REELS COM AVATAR HEYGEN (Dr. Miguel, 21 dez. 2026):** os Reels feitos com vídeos do Mixkit, fotografias animadas ou diapositivos eram fracos e acabaram. Não se fazem nem se agendam mais Reels, a não ser os do avatar HeyGen (`reels/avatar/`). Acabaram: o Reel automático das 18h00 (nos dias sem Reel com avatar, às 18h00 sai a imagem única «O Advogado comenta»), o Reel bilingue PT/EN de quinta (passa a carrossel em inglês), o Reel do MCG Semanal de domingo, os Reels de bom dia, «Como trabalho» e os Reels de teste. Prevalece sobre qualquer outra regra deste repositório.
+
 > **GUIA EM TODAS AS PEÇAS — OBRIGATÓRIO (Dr. Miguel, 21 dez. 2026):** «Sempre que sai um post tem de ter um guia» e o post «deve indicar logo» que o tem. Vale para as peças novas (imagens, carrosséis e Reels, PT, EN e FR); o que já saiu não se mexe.
 > 1. Escolher em `guias/guias.json` o guia ativo que melhor serve o tema da peça (lista e palavras em `guias/LEIA-ME.md`). Se nenhum servir, fazer um guia novo antes de agendar a peça (regras em `guias/LEIA-ME.md`, secção «Guia novo») e mostrá-lo ao Dr. Miguel no pacote do dia. Só em último caso se usa o guia CONSULTA.
 > 2. **Logo no início:** a 2.ª linha da legenda, a seguir ao gancho, é «📄 Esta publicação tem guia: comente PALAVRA e envio-lho por mensagem privada.» Na capa do carrossel, na imagem única e nos primeiros segundos do Reel vai uma etiqueta pequena «COM GUIA · comente PALAVRA».
@@ -10,7 +12,7 @@
 
 > **Formato e ângulo (Dr. Miguel, 8 dez. 2026):** cada peça leva os campos `"formato"` e `"angulo"`, escolhidos pelas regras de `agenda/CRIATIVOS-META.md` (guia de criativos da Meta adaptado ao Estatuto da OA). Antes de cada push, correr `python3 publicar/variedade.py` e corrigir os avisos.
 
-> **Inglês e francês (Dr. Miguel, 11 dez. 2026):** 3 peças por semana às 16h00 (terça carrossel em inglês, quinta Reel bilingue PT/EN, sábado carrossel em francês), feitas pela tarefa semanal «Peças em inglês e francês». Regras, blocos de contactos e cadência em `agenda/LINGUAS.md`. Não ocupar as 16h00 de terça, quinta e sábado com outras peças.
+> **Inglês e francês (Dr. Miguel, 11 dez. 2026):** 3 peças por semana às 16h00 (terça e quinta carrossel em inglês, sábado carrossel em francês; o Reel bilingue de quinta acabou a 21 dez. 2026), feitas pela tarefa semanal «Peças em inglês e francês». Regras, blocos de contactos e cadência em `agenda/LINGUAS.md`. Não ocupar as 16h00 de terça, quinta e sábado com outras peças.
 
 # Agenda de publicações
 
