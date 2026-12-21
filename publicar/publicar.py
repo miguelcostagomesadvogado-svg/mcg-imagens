@@ -151,7 +151,10 @@ def ig_contentor_reel(peca, leg):
         # no perfil. Passagem ao perfil MANUAL: é o Dr. Miguel que carrega em «Partilhar com todos» na aplicação.
         dados.pop("share_to_feed")
         dados["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
-    if peca.get("capa_ms") is not None:
+    if peca.get("capa"):
+        # capa desenhada (imagem); prevalece sobre capa_ms (21 dez. 2026: capas com a boca a meio de uma palavra)
+        dados["cover_url"] = url_imagem(peca["capa"])
+    elif peca.get("capa_ms") is not None:
         dados["thumb_offset"] = str(int(peca["capa_ms"]))
     c = pedido("POST", f"{IG}/media", dados)["id"]
     ig_esperar(c, tentativas=120)
@@ -179,11 +182,32 @@ def fb_reel(peca, leg, so_testar=False):
         raise ErroMeta(f"envio do Reel ao Facebook: {res}")
     if so_testar:
         return pedido("GET", vid, {"fields": "status"}).get("status")
+    if peca.get("capa"):
+        fb_capa(vid, peca["capa"])
     r = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid,
                                                "video_state": "PUBLISHED", "description": leg})
     if not r.get("success", True):
         raise ErroMeta(f"fim do Reel no Facebook: {r}")
     return vid
+
+
+def fb_capa(vid, caminho):
+    """Põe a capa desenhada no Reel do Facebook. Se a Meta recusar, o Reel sai com a capa automática."""
+    limite = "----mcgcapa"
+    with open(caminho, "rb") as fh:
+        img = fh.read()
+    corpo = (f"--{limite}\r\nContent-Disposition: form-data; name=\"is_preferred\"\r\n\r\ntrue\r\n"
+             f"--{limite}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"capa.jpg\"\r\n"
+             f"Content-Type: image/jpeg\r\n\r\n").encode() + img + f"\r\n--{limite}--\r\n".encode()
+    req = urllib.request.Request(f"{API}/{vid}/thumbnails", data=corpo, method="POST",
+                                 headers={"Authorization": f"OAuth {TOKEN}",
+                                          "Content-Type": f"multipart/form-data; boundary={limite}"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            print("capa do Reel no Facebook:", r.read().decode()[:200])
+    except Exception as e:  # noqa: BLE001
+        msg = e.read().decode(errors="replace")[:300] if hasattr(e, "read") else str(e)
+        print("AVISO: a Meta recusou a capa do Reel no Facebook; fica a automática.", msg)
 
 
 def fb_publicar(peca):
