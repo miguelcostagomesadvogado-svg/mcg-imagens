@@ -214,3 +214,5 @@ ct-premium-emig-tablet-janela.jpg (photo-1747741744101, capa: senhora loira de c
 
 ## 2026-12-20 (carrossel extra de 21 dez., 19h00)
 2026-12-20-dobro-1.jpg (capa do carrossel «Mito ou lei?» devolução em dobro); miguel-oficial-secretaria.jpg no fecho
+
+- 2026-12-21: 2026-12-21-carro-2.jpg (1030, mãe com o filho ao colo no carro), 2026-12-21-culpa-1.jpg (1230 capa, pulso ligado), 2026-12-21-divorcio-1.jpg (2000 capa, casal afastado no sofá); miguel-cover.jpg e miguel-oficial-retrato.jpg nos fechos. Não usadas: carro-1 (autocarro, disponível), carro-3 (bebé à janela do carro, disponível), culpa-2 (repetida de limitacoes-mulher-pulso, não usar)
