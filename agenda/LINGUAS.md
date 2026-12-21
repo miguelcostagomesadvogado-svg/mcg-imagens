@@ -1,3 +1,5 @@
+> **SÓ REELS COM AVATAR HEYGEN (Dr. Miguel, 21 dez. 2026):** os Reels feitos com vídeos do Mixkit, fotografias animadas ou diapositivos eram fracos e acabaram. Não se fazem nem se agendam mais Reels, a não ser os do avatar HeyGen (`reels/avatar/`). Acabaram: o Reel automático das 18h00 (nos dias sem Reel com avatar, às 18h00 sai a imagem única «O Advogado comenta»), o Reel bilingue PT/EN de quinta (passa a carrossel em inglês), o Reel do MCG Semanal de domingo, os Reels de bom dia, «Como trabalho» e os Reels de teste. Prevalece sobre qualquer outra regra deste repositório.
+
 # Peças em inglês e francês (pedido do Dr. Miguel, 11 dez. 2026)
 
 Objetivo: atrair estrangeiros que vivem em Portugal, ganhar autoridade e projeção, e ser encontrado por quem está no estrangeiro (emigrantes e estrangeiros com ligações a Portugal). Não se traduz tudo: entra uma cadência fixa e moderada, que se soma ao plano diário em português e não o substitui.
@@ -7,7 +9,7 @@ Objetivo: atrair estrangeiros que vivem em Portugal, ganhar autoridade e projeç
 | Dia | Peça | Público | `lingua` |
 |---|---|---|---|
 | Terça | Carrossel de 6 diapositivos **todo em inglês** | Estrangeiros que vivem ou compram casa em Portugal | `en` |
-| Quinta | **Reel bilingue**: gancho em português com legenda em inglês por cima (campo `traducao` de `modelos/reel-auto/gen.py`); legenda da publicação em português seguida de um resumo «In English:» | Seguidores atuais + estrangeiros | `pt-en` |
+| Quinta | **Carrossel todo em inglês** (desde 21 dez. 2026; o Reel bilingue acabou), tema diferente do de terça | Estrangeiros residentes, emigrantes | `en` |
 | Sábado | Carrossel de 6 diapositivos **todo em francês** | Emigrantes em França, Suíça, Bélgica e Luxemburgo, e franceses a viver em Portugal | `fr` |
 
 - 16h00 porque é uma das horas extra do `agenda/README.md` (fora das 10h, 10h30, 12h30, 18h, 19h30 e 20h do plano diário) e ainda está dentro da boa hora do Facebook. Ao sábado as 16h00 de Lisboa são 17h00 em França.
