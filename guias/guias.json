@@ -8,8 +8,9 @@
     ],
     "titulo": "Acidente de trabalho por falta de segurança",
     "ficheiro": "guias/acidente-de-trabalho-falta-de-seguranca.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.pdf"
   },
   {
     "palavra": "VIAÇÃO",
@@ -21,8 +22,9 @@
     ],
     "titulo": "Acidente de viação: o que fazer, passo a passo",
     "ficheiro": "guias/acidente-de-viacao.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf"
   },
   {
     "palavra": "PENSÃO",
@@ -38,8 +40,9 @@
     ],
     "titulo": "Pensão de alimentos: o que fazer, passo a passo",
     "ficheiro": "guias/pensao-de-alimentos.pdf",
-    "link": "https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/pensao-de-alimentos.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf"
   },
   {
     "palavra": "EMIGRANTE",
@@ -51,8 +54,9 @@
     ],
     "titulo": "Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo",
     "ficheiro": "guias/heranca-emigrantes.pdf",
-    "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf"
   },
   {
     "palavra": "CONSULTA",
@@ -62,8 +66,9 @@
     ],
     "titulo": "A sua consulta jurídica, passo a passo",
     "ficheiro": "guias/consulta-juridica.pdf",
-    "link": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/consulta-juridica.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/consulta-juridica.pdf"
   },
   {
     "palavra": "DESPEDIMENTO",
@@ -75,8 +80,9 @@
     ],
     "titulo": "Despedimento: o que fazer, passo a passo",
     "ficheiro": "guias/despedimento.pdf",
-    "link": "https://mcgadvogado.pt/guias/despedimento.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/despedimento.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/despedimento.pdf"
   },
   {
     "palavra": "DIVÓRCIO",
@@ -86,8 +92,9 @@
     ],
     "titulo": "Divórcio: os primeiros passos",
     "ficheiro": "guias/divorcio.pdf",
-    "link": "https://mcgadvogado.pt/guias/divorcio.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/divorcio.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/divorcio.pdf"
   },
   {
     "palavra": "ARGUIDO",
@@ -98,8 +105,9 @@
     ],
     "titulo": "Foi constituído arguido: o que fazer",
     "ficheiro": "guias/arguido.pdf",
-    "link": "https://mcgadvogado.pt/guias/arguido.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/arguido.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/arguido.pdf"
   },
   {
     "palavra": "SENHORIO",
@@ -110,8 +118,9 @@
     ],
     "titulo": "Senhorios: o inquilino deixou de pagar",
     "ficheiro": "guias/senhorios-rendas-em-atraso.pdf",
-    "link": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.pdf"
   },
   {
     "palavra": "GUARDA",
@@ -122,8 +131,9 @@
     ],
     "titulo": "Pais separados: responsabilidades parentais",
     "ficheiro": "guias/responsabilidades-parentais.pdf",
-    "link": "https://mcgadvogado.pt/guias/responsabilidades-parentais.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/responsabilidades-parentais.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/responsabilidades-parentais.pdf"
   },
   {
     "palavra": "ESTRANGEIRO",
@@ -133,8 +143,9 @@
     ],
     "titulo": "Vive no estrangeiro? Os seus assuntos em Portugal",
     "ficheiro": "guias/emigrantes-assuntos-em-portugal.pdf",
-    "link": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.pdf"
   },
   {
     "palavra": "ACIDENTE",
@@ -144,7 +155,8 @@
     ],
     "titulo": "Acidente de trabalho: o que a lei lhe garante",
     "ficheiro": "guias/acidente-de-trabalho.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
-    "ativo": true
+    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf"
   }
 ]
