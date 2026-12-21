@@ -15,3 +15,4 @@
 - 44790 · 49934 · 2026-12-14 · reel bilingue 16h00 de 17 dez. (subsídio de Natal)
 - 4584 · 4563 · 4532 · 2026-12-15 · reel 18h00 faltas para assistência a filho doente
 - 5217 · 5181 · 2026-12-21 · reel 18h00 faltas por casamento
+- 6142 · 14944 · 48198 · 2026-12-21 · reel 16h00 PT/EN acidente no caminho para o trabalho (24 dez.)
