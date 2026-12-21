@@ -61,3 +61,4 @@ Temas ainda sem guia próprio a 21 dez. 2026: direito do trabalho no dia a dia (
 - Cada afirmação jurídica confirmada no texto oficial da lei; na dúvida, não se escreve. Sem guia sobre dívidas e penhoras (recusado pelo Dr. Miguel a 11 dez. 2026).
 - PDF em `guias/` e em mcgadvogado.pt/guias/ (repositório mcg-advogado-site); confirmar que o link abre; só depois `"ativo": true` em `guias.json`, com uma palavra-chave que não se confunda com as outras (testar `guia_pedido`).
 - Mostrar o guia novo ao Dr. Miguel no pacote do dia, com o link.
+- 21 dez. 2026 (pedido do Dr. Miguel): todos os 12 guias levam, por cima do rodapé da página 2, o site e as redes (mcgadvogado.pt, instagram.com/mcg.advogado, facebook.com/advogados.portugal.mcg.miguelcostagomes), com ligação clicável (classe `.redes` nos HTML de `fonte/`). Os guias novos têm de a levar também.
