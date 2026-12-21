@@ -174,7 +174,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Há quantos anos vive fora de Portugal? Responda com um número.»
 
-### 20. [ ] seg 21 dez · IMAGEM · CONSULTA JURÍDICA — «Que documentos enviar?» (nota de 20 dez.: o ficheiro agenda/2026-12-21-1600-como-trabalhamos-familia-e-menores.json é uma republicação da entrada 7, só no Instagram; não é a peça do dia nem a substitui)
+### 20. [x] 2026-12-21 agenda/2026-12-21-1000-como-trabalhamos-que-documentos-enviar.json · seg 21 dez · IMAGEM · CONSULTA JURÍDICA — «Que documentos enviar?» (nota de 20 dez.: o ficheiro agenda/2026-12-21-1600-como-trabalhamos-familia-e-menores.json é uma republicação da entrada 7, só no Instagram; não é a peça do dia nem a substitui)
 - Foto: senhora a fotografar documentos com o telemóvel. Texto: «Tudo o que tiver por escrito sobre o assunto: cartas, notificações, contratos, recibos, mensagens. Fotografias legíveis servem, por e-mail ou WhatsApp. Se alguma carta trouxer prazo, diga-o logo. O que faltar, pedimos na análise prévia.»
 - Hashtags: #documentos #consultajurídica #direitos · Comentário: «Guarda os documentos em papel ou no telemóvel?»
 
