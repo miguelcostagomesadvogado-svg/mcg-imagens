@@ -1,0 +1,7 @@
+2026-12-22-en-cafe-a.jpg https://images.unsplash.com/photo-1788999422895-c71b5de81bd5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-22-en-cafe-b.jpg https://images.unsplash.com/photo-1722181014050-48d1975d4db7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-26-fr-route-a.jpg https://images.unsplash.com/photo-1682282298341-4c710b554b54?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-26-fr-route-b.jpg https://images.unsplash.com/photo-1554220352-e9ef073df070?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb
+2026-12-24-reel-1.mp4 https://assets.mixkit.co/videos/6142/6142-1080.mp4
+2026-12-24-reel-2.mp4 https://assets.mixkit.co/videos/14944/14944-1080.mp4
+2026-12-24-reel-3.mp4 https://assets.mixkit.co/videos/48198/48198-1080.mp4
