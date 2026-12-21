@@ -1,5 +1,17 @@
 [
   {
+    "palavra": "SEGURANÇA",
+    "aceita": [
+      "seguranca",
+      "falta de seguranca",
+      "guia seguranca"
+    ],
+    "titulo": "Acidente de trabalho por falta de segurança",
+    "ficheiro": "guias/acidente-de-trabalho-falta-de-seguranca.pdf",
+    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.pdf",
+    "ativo": true
+  },
+  {
     "palavra": "VIAÇÃO",
     "aceita": [
       "viacao",
@@ -51,6 +63,77 @@
     "titulo": "A sua consulta jurídica, passo a passo",
     "ficheiro": "guias/consulta-juridica.pdf",
     "link": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "DESPEDIMENTO",
+    "aceita": [
+      "despedimento",
+      "despedido",
+      "despedida",
+      "guia despedimento"
+    ],
+    "titulo": "Despedimento: o que fazer, passo a passo",
+    "ficheiro": "guias/despedimento.pdf",
+    "link": "https://mcgadvogado.pt/guias/despedimento.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "DIVÓRCIO",
+    "aceita": [
+      "divorcio",
+      "guia divorcio"
+    ],
+    "titulo": "Divórcio: os primeiros passos",
+    "ficheiro": "guias/divorcio.pdf",
+    "link": "https://mcgadvogado.pt/guias/divorcio.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "ARGUIDO",
+    "aceita": [
+      "arguido",
+      "arguida",
+      "guia arguido"
+    ],
+    "titulo": "Foi constituído arguido: o que fazer",
+    "ficheiro": "guias/arguido.pdf",
+    "link": "https://mcgadvogado.pt/guias/arguido.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "SENHORIO",
+    "aceita": [
+      "senhorio",
+      "senhoria",
+      "guia senhorio"
+    ],
+    "titulo": "Senhorios: o inquilino deixou de pagar",
+    "ficheiro": "guias/senhorios-rendas-em-atraso.pdf",
+    "link": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "GUARDA",
+    "aceita": [
+      "guarda",
+      "guia guarda",
+      "responsabilidades parentais"
+    ],
+    "titulo": "Pais separados: responsabilidades parentais",
+    "ficheiro": "guias/responsabilidades-parentais.pdf",
+    "link": "https://mcgadvogado.pt/guias/responsabilidades-parentais.pdf",
+    "ativo": true
+  },
+  {
+    "palavra": "ESTRANGEIRO",
+    "aceita": [
+      "estrangeiro",
+      "guia estrangeiro"
+    ],
+    "titulo": "Vive no estrangeiro? Os seus assuntos em Portugal",
+    "ficheiro": "guias/emigrantes-assuntos-em-portugal.pdf",
+    "link": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.pdf",
     "ativo": true
   },
   {

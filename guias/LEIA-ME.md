@@ -34,3 +34,30 @@ Regras dos guias: 2 páginas A4, visual MCG (navy, creme, dourado), linguagem si
 
 ## 18 dez. 2026 — guia PENSÃO
 - Novo guia «Pensão de alimentos: o que fazer, passo a passo» (palavra PENSÃO), aprovado pelo Dr. Miguel a 18 dez. 2026, com o ponto 2 «Ainda não há pensão fixada» a pedido dele. Normas confirmadas: CC arts. 310.º al. f), 1905.º n.º 2, 2006.º e 2012.º. PDF em guias/ e em https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf; fonte em guias/fonte/.
+
+## 21 dez. 2026 — guia em todas as peças, mensagem nova e 7 guias novos
+- REGRA (Dr. Miguel, 21 dez. 2026): todas as peças novas levam um guia e dizem-no logo no início (regra completa no topo de `agenda/README.md`). Só para a frente; o que já saiu não se mexe.
+- A mensagem privada passou a pedir, a seguir ao link, gosto, guardar, partilhar e seguir a página (`enviar_guia` em `publicar/publicar.py`).
+- 7 guias novos, com os textos que o Dr. Miguel viu a 11 dez. 2026 (sem números de artigos), gerados por `fonte/gen_guias_2026-12-21.py`:
+
+| Palavra | Guia | Temas a que serve |
+|---|---|---|
+| ACIDENTE | Acidente de trabalho: o que a lei lhe garante | acidentes de trabalho, seguradora, incapacidades |
+| SEGURANÇA | Acidente de trabalho por falta de segurança | culpa da empresa, regras de segurança |
+| VIAÇÃO | Acidente de viação: o que fazer, passo a passo | acidentes de viação, seguro automóvel, código da estrada |
+| DESPEDIMENTO | Despedimento: o que fazer, passo a passo | despedimento, cessação do contrato, contas finais, créditos laborais |
+| DIVÓRCIO | Divórcio: os primeiros passos | divórcio, separação, casa de morada de família |
+| GUARDA | Pais separados: responsabilidades parentais | guarda, convívios, viagens dos filhos |
+| PENSÃO | Pensão de alimentos: o que fazer, passo a passo | pensão de alimentos, atualização, incumprimento |
+| EMIGRANTE | Herdou em Portugal e vive no estrangeiro? | heranças e partilhas, emigrantes herdeiros |
+| ESTRANGEIRO | Vive no estrangeiro? Os seus assuntos em Portugal | emigrantes (imóveis, procurações, Finanças, prazos) |
+| ARGUIDO | Foi constituído arguido: o que fazer | penal |
+| SENHORIO | Senhorios: o inquilino deixou de pagar | arrendamento do lado do senhorio |
+| CONSULTA | A sua consulta jurídica, passo a passo | consulta, avenças, como trabalhamos (geral); último recurso |
+
+## Guia novo (quando nenhum serve o tema da peça)
+Temas ainda sem guia próprio a 21 dez. 2026: direito do trabalho no dia a dia (faltas, férias, horários, salários), consumidor e compras, inquilinos, heranças para quem vive em Portugal, código da estrada sem acidente. Fazer o guia antes de agendar a peça:
+- 2 páginas A4 no molde de `fonte/` (copiar `gen_guias_2026-12-21.py`), 7 a 9 pontos, ponto 1 sempre «Fale com um advogado logo que possível», caixa «O que convém guardar», linguagem simples, sem convite ao contacto, sem promessas, sem «especialista», sem morada.
+- Cada afirmação jurídica confirmada no texto oficial da lei; na dúvida, não se escreve. Sem guia sobre dívidas e penhoras (recusado pelo Dr. Miguel a 11 dez. 2026).
+- PDF em `guias/` e em mcgadvogado.pt/guias/ (repositório mcg-advogado-site); confirmar que o link abre; só depois `"ativo": true` em `guias.json`, com uma palavra-chave que não se confunda com as outras (testar `guia_pedido`).
+- Mostrar o guia novo ao Dr. Miguel no pacote do dia, com o link.
