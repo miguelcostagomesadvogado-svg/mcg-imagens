@@ -6,3 +6,9 @@ ct-docs-casaco-papeis.jpg https://images.unsplash.com/photo-1662919633691-87d584
 ct-docs-extra-1.jpg https://images.unsplash.com/photo-1643700419516-6294a9c41ab8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-docs-extra-2.jpg https://images.unsplash.com/photo-1649403862105-c611db63178f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 ct-docs-extra-3.jpg https://images.unsplash.com/photo-1716545617957-15f96912d627?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-rosa-pastas.jpg https://images.unsplash.com/photo-1768875820800-1c2a6f2e8280?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-blazer-telemovel.jpg https://images.unsplash.com/photo-1630589608376-43838df98b90?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-mesa-c.jpg https://images.unsplash.com/photo-1635766675856-6ec8558ac705?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-camisa-azul.jpg https://images.unsplash.com/photo-1629397693644-fd016219f0f0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-secretaria.jpg https://images.unsplash.com/photo-1762558978967-29790ec47bbb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-docs-laco.jpg https://images.unsplash.com/photo-1791084165627-757a795c3be6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
