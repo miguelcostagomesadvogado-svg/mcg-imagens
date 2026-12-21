@@ -364,7 +364,11 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
     reg = {"rede": rede, "alvo": alvo, "comentario_id": item[0], "comentario": _limpar_txt(item[1]),
            "quando": item[3].strftime("%Y-%m-%d %H:%M"), "publicacao": pub_txt, "link": link_pub,
            "guia": g["palavra"], "tratado_em": f"{agora():%Y-%m-%d %H:%M}"}
+    # Pedido do Dr. Miguel (21 dez. 2026): além do guia, pedir gosto, guardar, partilhar e seguir a página.
     privado = (f"Olá! Aqui tem o guia «{titulo}»:\n{link}\n\n"
+               "Se o guia lhe for útil, deixe um gosto na publicação, guarde-a e partilhe-a com quem possa precisar. "
+               "Siga também a página, para ver as próximas publicações e os novos guias. "
+               "Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\n"
                "Miguel Costa Gomes · Advogado · C.P. 11209P\n"
                "Informação geral. Não dispensa a análise do caso concreto por um advogado.")
     destino = json.dumps({"comment_id": item[0]})

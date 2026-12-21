@@ -1,3 +1,9 @@
+> **GUIA EM TODAS AS PEÇAS — OBRIGATÓRIO (Dr. Miguel, 21 dez. 2026):** «Sempre que sai um post tem de ter um guia» e o post «deve indicar logo» que o tem. Vale para as peças novas (imagens, carrosséis e Reels, PT, EN e FR); o que já saiu não se mexe.
+> 1. Escolher em `guias/guias.json` o guia ativo que melhor serve o tema da peça (lista e palavras em `guias/LEIA-ME.md`). Se nenhum servir, fazer um guia novo antes de agendar a peça (regras em `guias/LEIA-ME.md`, secção «Guia novo») e mostrá-lo ao Dr. Miguel no pacote do dia. Só em último caso se usa o guia CONSULTA.
+> 2. **Logo no início:** a 2.ª linha da legenda, a seguir ao gancho, é «📄 Esta publicação tem guia: comente PALAVRA e envio-lho por mensagem privada.» Na capa do carrossel, na imagem única e nos primeiros segundos do Reel vai uma etiqueta pequena «COM GUIA · comente PALAVRA».
+> 3. **No fim:** o apelo final da legenda é «Comente PALAVRA e envio-lhe o guia «Título».» (substitui a pergunta), seguido de «Guarde e partilhe.»; o último diapositivo e o fecho do Reel (`"guia": "PALAVRA"`) dizem o mesmo; o primeiro comentário é «Comente PALAVRA e envio-lhe o guia por mensagem privada. 📄».
+> 4. Nunca anunciar um guia que não esteja `"ativo": true` com o PDF a abrir em mcgadvogado.pt/guias/. É oferta de informação pedida pela pessoa: sem convite ao contacto.
+
 > **Reels com o avatar (Dr. Miguel, 15 dez. 2026):** de 16 a 20 dez. 2026 o Reel das 18h00 é o Reel com o avatar HeyGen, já agendado (`agenda/AAAA-MM-DD-1800-reel-avatar-*.json`, vídeos em `reels/avatar/`). Nesses dias NÃO se faz o Reel automático das 18h00 nem outra peça às 18h00. Sempre que já existir em `agenda/` uma peça para as 18h00 do dia, a tarefa diária não faz o Reel automático. Os Reels com avatar levam no ecrã e na legenda «Vídeo gerado com IA a partir do avatar autorizado de Miguel Costa Gomes».
 
 > **Temas aprovados à espera de carrossel:** ler sempre `temas/pendentes.md` antes de escolher os temas do dia.
@@ -61,7 +67,7 @@ Todas as peças (imagens, carrosséis e Reels, MCG e CJ1D) fecham com um apelo a
 - A pergunta da legenda e a do primeiro comentário são diferentes entre si (a do primeiro comentário pode aprofundar a da legenda) e nunca repetidas de outra peça.
 - Mesmas regras do primeiro comentário: resposta de uma palavra, um número, sim/não ou uma opinião; nunca pedir o caso pessoal nem dados pessoais; sem convite ao contacto ("ligue", "envie mensagem", "fale connosco"), sem promessas, sem "especialista"; no máximo 1 emoji.
 - A legenda inteira não pode passar de 2.200 caracteres (limite do Instagram): contar o apelo no tamanho; se não couber, encurtar o texto, nunca tirar o apelo.
-- Enquanto os guias por palavra-chave estiverem desligados (secção abaixo), nunca "comente a palavra X para receber…".
+- Desde 21 dez. 2026 a pergunta final da legenda é substituída pelo apelo do guia (regra no topo deste ficheiro).
 
 Resultado:
 - `publicado/`: peças publicadas, com os ids de cada rede em `feito`.
@@ -86,8 +92,8 @@ Regras:
 - A mesma modelo em todas as fotos da história (é a protagonista); idade, género e cenário coerentes com o texto (ex.: modelo jovem → poucos anos de casa).
 - Legenda conta a história em resumo, cita os artigos e leva "Caso ilustrativo, com nome fictício." antes da nota informativa.
 
-## Guias por palavra-chave — AINDA DESLIGADO (Dr. Miguel, 2 dez. 2026)
-Não pôr nas legendas, nos primeiros comentários nem nos Reels qualquer apelo a comentar uma palavra para receber um guia. Só quando `guias/guias.json` tiver um guia com `"ativo": true` (envio por Direct pronto e testado; ver `guias/LEIA-ME.md`). Até lá, usa-se sempre a pergunta habitual.
+## Guias por palavra-chave — LIGADOS (14 dez. 2026) e obrigatórios em todas as peças (21 dez. 2026)
+Ver a regra no topo deste ficheiro e `guias/LEIA-ME.md`.
 
 ## Reels de teste do Instagram (decidido pelo Dr. Miguel, 5 dez. 2026)
 
