@@ -25,7 +25,7 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 LX = ZoneInfo("Europe/Lisbon")
-# CONTA_DIR: pasta-base da conta (vazio = MCG; "cj1d" = Consulta Jurídica 1 Dia)
+# CONTA_DIR: pasta-base da conta (vazio = MCG)
 CONTA_DIR = os.environ.get("CONTA_DIR", "").strip().strip("/")
 _base = (lambda x: os.path.join(CONTA_DIR, x) if CONTA_DIR else x)
 AGENDA = _base("agenda")
@@ -789,7 +789,7 @@ def mover(caminho, pasta):
 
 
 def estado(linhas):
-    linhas = list(linhas) + ([""] + NOTA_TOKEN if NOTA_TOKEN else [])
+    linhas = list(linhas)
     with open(os.path.join(AGENDA, "ESTADO.md"), "w", encoding="utf-8") as f:
         f.write("# Estado da publicação automática\n\n" + "\n".join(linhas) + "\n")
 
@@ -818,45 +818,6 @@ def verificar():
     return ok
 
 
-NOTA_TOKEN = []
-
-
-def descobrir_conta():
-    """Só com o token, descobre a Página e o Instagram (aceita token de Página ou de utilizador).
-    Usado pela CJ1D: basta o segredo META_TOKEN_CJ1D; IG_USER_ID_CJ1D e FB_PAGE_ID_CJ1D passam a opcionais."""
-    global TOKEN, IG, PAGE
-    try:
-        d = pedido("GET", "debug_token", {"input_token": TOKEN}).get("data", {})
-    except ErroMeta:
-        d = {}
-    if (d.get("type") or "").upper() == "USER":
-        contas = pedido("GET", "me/accounts", {
-            "fields": "id,name,access_token,instagram_business_account{id,username}", "limit": 100}).get("data", [])
-        def pontos(c):
-            ig = (c.get("instagram_business_account") or {}).get("username", "")
-            nome = _norm(c.get("name", ""))
-            return (3 if PAGE and c.get("id") == PAGE else 0) + (2 if ig == "consultajuridica1dia" else 0) + \
-                   (1 if ("cj1d" in nome or "consulta juridica" in nome) else 0)
-        contas = sorted(contas, key=pontos, reverse=True)
-        if not contas or pontos(contas[0]) == 0:
-            nomes = ", ".join(c.get("name", "?") for c in contas) or "nenhuma"
-            raise ErroMeta(f"o token não dá acesso à Página CJ1D (Páginas visíveis: {nomes})")
-        c = contas[0]
-        TOKEN = c["access_token"]
-        PAGE = c["id"]
-        IG = IG or (c.get("instagram_business_account") or {}).get("id", "")
-        exp = d.get("expires_at") or 0
-        if exp:
-            NOTA_TOKEN.append(f"Atenção: o token é de utilizador e expira em {dt.datetime.fromtimestamp(exp, LX):%Y-%m-%d}. "
-                              "Convém trocá-lo por um token de Página (não expira).")
-    else:
-        eu = pedido("GET", "me", {"fields": "id,name,instagram_business_account{id,username}"})
-        PAGE = PAGE or eu.get("id", "")
-        IG = IG or (eu.get("instagram_business_account") or {}).get("id", "")
-    if not IG:
-        raise ErroMeta("a Página não tem uma conta profissional do Instagram associada")
-
-
 def _estado_ativo():
     try:
         with open(os.path.join(AGENDA, "ESTADO.md"), encoding="utf-8") as f:
@@ -867,19 +828,10 @@ def _estado_ativo():
 
 def main():
     modo = sys.argv[1] if len(sys.argv) > 1 else "publicar"
-    if CONTA_DIR and TOKEN and not (IG and PAGE):
-        try:
-            descobrir_conta()
-        except ErroMeta as e:
-            estado(["Ligação à Meta: COM ERRO", "", f"Última tentativa: {agora():%Y-%m-%d %H:%M} (Lisboa)", f"- {e}"])
-            print(f"Ligação à Meta com erro: {e}")
-            return
     if not (TOKEN and IG and PAGE):
-        sufixo = "_CJ1D" if CONTA_DIR else ""
         estado([
             "Ligação à Meta: NÃO CONFIGURADA",
             "",
-            f"Falta o segredo META_TOKEN{sufixo} no GitHub." if CONTA_DIR else
             "Faltam os segredos META_TOKEN, IG_USER_ID e FB_PAGE_ID no GitHub.",
             "As peças aprovadas ficam guardadas na agenda e saem quando a ligação estiver ativa.",
         ])
@@ -887,7 +839,6 @@ def main():
         return
     if modo == "verificar":
         verificar()
-        correr_cj1d("verificar")
         return
     if modo == "perguntas":
         recolher_perguntas(forcar=True)
@@ -1079,26 +1030,6 @@ def git(*args):
     return subprocess.run(["git", *args], capture_output=True, text=True)
 
 
-def correr_cj1d(modo):
-    """Corre o mesmo publicador para a conta CJ1D (pasta cj1d/, segredos CJ1D_*). Nunca trava a MCG."""
-    if CONTA_DIR or not os.path.isdir(os.path.join("cj1d", "agenda")):
-        return
-    import subprocess
-    env = dict(os.environ)
-    env.update({
-        "CONTA_DIR": "cj1d",
-        "META_TOKEN": os.environ.get("META_TOKEN_CJ1D", ""),
-        "IG_USER_ID": os.environ.get("IG_USER_ID_CJ1D", ""),
-        "FB_PAGE_ID": os.environ.get("FB_PAGE_ID_CJ1D", ""),
-    })
-    try:
-        r = subprocess.run([sys.executable, os.path.abspath(__file__), modo], env=env, timeout=1800)
-        if r.returncode != 0:
-            print(f"CJ1D: erro inesperado (código {r.returncode})")
-    except Exception as e:
-        print(f"CJ1D: erro {e}")
-
-
 def ciclo(minutos=345, intervalo=120):
     """Vigia a agenda durante ~5h45: atualiza do GitHub, publica o que estiver na hora e guarda o resultado."""
     fim = time.time() + minutos * 60
@@ -1112,10 +1043,7 @@ def ciclo(minutos=345, intervalo=120):
         r = subprocess.run([sys.executable, os.path.abspath(__file__), "publicar"])
         if r.returncode != 0:
             print(f"Erro inesperado (código {r.returncode})")
-        correr_cj1d("publicar")
         git("add", "-A", AGENDA)
-        if os.path.isdir("cj1d"):
-            git("add", "-A", "cj1d")
         if os.path.isdir(PERGUNTAS):
             git("add", "-A", PERGUNTAS)
         if os.path.isdir(COMENT):
