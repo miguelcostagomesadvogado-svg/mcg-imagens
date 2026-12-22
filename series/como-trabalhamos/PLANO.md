@@ -178,7 +178,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora a fotografar documentos com o telemóvel. Texto: «Tudo o que tiver por escrito sobre o assunto: cartas, notificações, contratos, recibos, mensagens. Fotografias legíveis servem, por e-mail ou WhatsApp. Se alguma carta trouxer prazo, diga-o logo. O que faltar, pedimos na análise prévia.»
 - Hashtags: #documentos #consultajurídica #direitos · Comentário: «Guarda os documentos em papel ou no telemóvel?»
 
-### 21. [ ] ter 22 dez · CARROSSEL · ÁREAS — Portugueses no estrangeiro
+### 21. [x] 2026-12-22 agenda/2026-12-22-1000-como-trabalhamos-portugueses-no-estrangeiro.json · ter 22 dez · CARROSSEL · ÁREAS — Portugueses no estrangeiro (guia ESTRANGEIRO; S5 leva também o horário da entrada 11)
 - S1 (foto: senhora com mala de viagem à porta de casa de família, Natal discreto): «Vive fora? **Os seus assuntos em Portugal tratados à distância.**»
 - S2: Heranças e partilhas, compra e venda de casa, Finanças, divórcio e filhos, acidentes nas férias, outros.
 - S3: Representação global em Portugal, incluindo a representação forense e a representação fiscal, de forma englobada.
