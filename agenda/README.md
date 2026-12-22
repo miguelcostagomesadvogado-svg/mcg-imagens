@@ -61,7 +61,7 @@ Todos os carrosséis e imagens únicas levam o campo `comentario`, escolhido pel
 
 ## Apelo aos comentários no fim — OBRIGATÓRIO (pedido do Dr. Miguel, 5 dez. 2026)
 
-Todas as peças (imagens, carrosséis e Reels, MCG e CJ1D) fecham com um apelo a comentar. Não substitui o primeiro comentário: junta-se a ele.
+Todas as peças (imagens, carrosséis e Reels) fecham com um apelo a comentar. Não substitui o primeiro comentário: junta-se a ele.
 
 - **Legenda:** a última linha antes do bloco de contactos é uma pergunta curta e fácil de responder, ligada ao tema, seguida de "Responda nos comentários." (ou variante natural: "Diga-nos nos comentários.", "Conte nos comentários."). Na linha seguinte fica "Guarde e partilhe." Exemplo: "Sabia que a pensão de alimentos pode ser atualizada todos os anos? Responda nos comentários.\n\nGuarde e partilhe."
 - **Carrossel:** o último diapositivo leva também, em destaque, uma linha "Comente:" com a mesma pergunta (ou versão mais curta), junto de "Guarde e partilhe".
