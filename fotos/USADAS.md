@@ -81,7 +81,6 @@ divorcio-mulher-anel-branco.jpg (10h30), teletrabalho-mae-bebe-secretaria.jpg (c
 ## 2026-12-02 (Como trabalhamos 09h00)
 consulta-mulher-telefone-janela.jpg (capa 09h00, consulta jurídica passo a passo); miguel-cover.jpg no fecho; não usadas: consulta-mulher-telefone-portatil.jpg (logótipo Dell no portátil), consulta-mulher-fato-telemovel.jpg (logótipo Apple no telemóvel)
 
-2026-12-02 · ficha Google CJ1D · photo-1781888698628-4ad7bd799185 (7sRt1XGv9DY, Jonathan Borba) · mulher de branco no sofá com plantas de arquitetura (obras no condomínio)
 - 2026-12-03: heranca-natal-mulher-arvore.jpg, patrimonio-mulher-pensativa-vermelho.jpg, prenda-mulher-caixa-vermelha.jpg, dividas-mulher-mesa-rosto.jpg
 
 ## 2026-12-03 (Como trabalhamos 09h00)
@@ -125,11 +124,9 @@ ct-distancia-blazer-videochamada.jpg (photo-1616587226157, senhora de blazer em 
 - 2026-12-06 · 2026-12-06-pode-chefe.jpg (photo-1758521540356) · 2026-12-06-a-cuidadora.jpg (photo-1762955911431) · 2026-12-06-b-patrimonio.jpg (photo-1709231968060) · 2026-12-06-mito-filho.jpg (photo-1758598738288) · não usada: 2026-12-06-a-mae.jpg (photo-1675179181640)
 - 2026-12-07 · 2026-12-07-pode-volante.jpg (photo-1520088096110, volante com logótipo desfocado) · 2026-12-07-a-obra.jpg (photo-1553946550) · 2026-12-07-b-avo.jpg (photo-1577048982771) · 2026-12-07-termo.jpg (photo-1698047681465) · não usadas: 2026-12-07-pode-telemovel.jpg (photo-1711843295008), 2026-12-07-pode-telemovel2.jpg (photo-1670718296097), 2026-12-07-a-obra2.jpg (photo-1659353588817), 2026-12-07-b-avo2.jpg (photo-1706510410403, já usada a 23 nov.)
 - 2026-12-08: 2026-12-08-emig-janela-aviao.jpg (capa carrossel extra 19h, emigrantes no Natal — o Dr. Miguel quis avião, não comboio); não usadas: emig-mala-rosa, emig-aeroporto, emig-carrinho, emig-camisa, emig-pista, emig-bege, emig-mangas, emig-escada, emig-casaco, emig-cabine
-- 2026-12-08 a 2026-12-21 (CJ1D, capas, imagens e stories): cj1d-cand-XiKj4-d3hYo.jpg · cj1d-cand-5I263mnTkPc.jpg · cj1d-cand-T90gWliuCQQ.jpg · cj1d-cand-xHKsS84qnr4.jpg · cj1d-cand-NXiIVnzBwZ8.jpg · cj1d-cand-iu8UK-J1yl0.jpg · cj1d-cand-cvqvLMVEfBY.jpg · cj1d-cand-UfF13MAXxig.jpg · cj1d-cand-2AP_-QWxE2A.jpg · cj1d-cand-TxzhNwFOfXg.jpg · cj1d-cand-R6dSBkz32B8.jpg · cj1d-cand-b1ObJK7xJyM.jpg · cj1d-cand-GwLG4qG3y0U.jpg · cj1d-cand-JQvw5aRFeUw.jpg · cj1d-cand-_KPwyJhWlrc.jpg · cj1d-cand-QNtl8Fs5AE4.jpg · cj1d-cand-vuxaazQNz8o.jpg · cj1d-cand-RdjMtv-Hevw.jpg · cj1d-cand-iuBoZIZQkKM.jpg · cj1d-cand-bKrmXTShj7k.jpg · cj1d-cand-MJXMIn6DoNc.jpg · cj1d-cand-OfSv68YPOVg.jpg · cj1d-cand-TaaVY0CRCps.jpg · cj1d-cand-N1YOSWrXQJE.jpg · cj1d-cand-nGBLhIDiYwE.jpg · cj1d-cand-QLqNalPe0RA.jpg · cj1d-cand-vB7njkPpon4.jpg · cj1d-cand-rrS6HJhIlYE.jpg (lista completa com URL em fetch/2026-12-07-cj1d-duas-semanas.txt)
 - 2026-12-08: 2026-12-08-pode-luzes.jpg (10h30) · 2026-12-08-a-mae1.jpg (12h30) · 2026-12-08-mala.jpg (18h00) · 2026-12-08-b-senhoria.jpg (20h00); não usadas: pode-loja, a-mae2, aeroporto
 - 2026-12-09: 2026-12-09-pode-noiva.jpg (photo-1748040073588, 10h30) · 2026-12-09-a-arvore.jpg (photo-1670787223448, 12h30) · 2026-12-09-b-chaves.jpg (photo-1743487014165, 20h00); não usadas: a-luzes, a-loja, pode-casal
 - 2026-12-09 (extra, O Advogado comenta, motos de água): 2026-12-09-mota-agua-colegas.jpg (photo-1554132267); também na versão com a primeira página do JN (0905-imagem.jpg, capa: fotos/2026-12-09-capa-jn.jpg, foto do Dr. Miguel); não usadas: mota-agua-senhora (photo-1741231953663), mota-agua-duas (photo-1680238577907)
-- 2026-12-09 · ficha Google CJ1D · photo-1796096390751-b27bc14bb78b (Ghqt4yQ1884, davca71) · mãos a segurar fotografias de família antigas sobre um álbum (heranças)
 - 2026-12-10-pode-chamine.jpg (photo-1732734109647) · 1030 imagem
 - 2026-12-10-a-arvore2.jpg (photo-1765817445317) · 1230 carrossel
 - 2026-12-10-b-assina.jpg (photo-1781888695510) · 2000 carrossel
@@ -179,7 +176,6 @@ ct-premium-chamada-portatil.jpg (photo-1759903553683, capa: senhora de óculos e
 
 ## 2026-12-16 (Como trabalhamos 16h00 · consulta jurídica, parecer escrito, imagem recuperada de 10 dez.)
 ct-parecer-camisola-verde.jpg (photo-1578904105689, senhora de cabelo ruivo encaracolado e camisola verde a ler num café; não voltar a usar esta modelo). Não usadas: ct-parecer-blazer-cinzento.jpg (photo-1605515593661, a ler uma revista, luz fraca), ct-parecer-folha-branca.jpg (photo-1616834427288, mapa com nome de parque, sem rosto, não usar), ct-parecer-jornal-casaco.jpg (photo-1633815354474, jornal, pose de moda), ct-parecer-oculos.jpg (photo-1574263424237, grande plano de perfil, sem documento), ct-parecer-secretaria-a.jpg (photo-1698743403383, de costas) e ct-parecer-secretaria-b.jpg (photo-1698059133660, de perfil, pequena na imagem).
-- 2026-12-16 · ficha Google CJ1D · photo-1617141818496-0ec18b6ab97b (obP2pdVMU18, r_studio) · senhora no sofá a desembrulhar uma camisola de uma encomenda (compras online, devolução); recortada à esquerda para tirar saco com marca
 - 2026-12-17: 2026-12-17-garagem-a.jpg (photo-1774980736633) imagem 10h30 garagem · 2026-12-17-imi-a.jpg (photo-1782332315734, senhora de macacão preto com pasta à porta de casa) carrossel A IMI herança · 2026-12-17-lda-b.jpg (photo-1775163024488, mãos sobre impressos à mesa) carrossel B Património Lda · descarregadas e não usadas: garagem-b (1670800870981), garagem-c (1621779938022), imi-b (1758925403705), lda-a (1726594701898, logótipo kaffie, não usar)
 
 ## 2026-12-17 (Como trabalhamos 10h00 · O escritório, formas de pagamento, imagem)
