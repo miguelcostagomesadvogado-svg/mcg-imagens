@@ -47,9 +47,9 @@ BP.append(pslide(2,"""<div class="pw"><div class="k">O CONFLITO</div><div class=
 <div class="b">A Carolina remodelou a cozinha e a casa de banho. Pagou tudo e recebeu a obra. Meses depois, apareceu uma mancha de humidade atrás dos armários.</div></div>"""))
 BP.append(pslide(3,"""<div class="pw"><div class="k">O ERRO COMUM</div><div class="rule" style="margin-top:30px"></div>
 <div class="q">«Paguei e aceitei a obra. Agora já não há nada a fazer.»</div><div class="rule"></div>
-<div class="b" style="text-align:left">Há. <i style="color:#e3c167">Mas os prazos são curtos.</i></div></div>"""))
-BP.append(pslide(4,"""<div class="pw"><div class="k">A REGRA</div><div class="t">Trinta dias <i>para denunciar.</i></div><div class="rule"></div>
-<div class="b">Descoberto o defeito, há 30 dias para o comunicar ao empreiteiro. Em obras em edifícios, ele responde por defeitos graves que surjam nos cinco anos seguintes à entrega.</div>
+<div class="b" style="text-align:left">Há. <i style="color:#e3c167">Mas há prazos a cumprir.</i></div></div>"""))
+BP.append(pslide(4,"""<div class="pw"><div class="k">A REGRA</div><div class="t">Um ano <i>para denunciar.</i></div><div class="rule"></div>
+<div class="b">Em obras em edifícios, o empreiteiro responde pelos defeitos que surjam nos cinco anos seguintes à entrega. Descoberto o defeito, há um ano para o denunciar. Noutras obras, são só 30&nbsp;dias.</div>
 <div class="ref">CÓDIGO CIVIL · ARTS. 1220.º E 1225.º</div></div>"""))
 BP.append(pslide(5,"""<div class="pw"><div class="k">ATENÇÃO</div><div class="t">Reclame por escrito, <i>logo.</i></div><div class="rule"></div>
 <div class="b">Carta registada, fotografias com data, orçamento e faturas. Primeiro pede-se a reparação. No dia em que recebe a obra, escreva o que não está bem.</div></div>"""))
