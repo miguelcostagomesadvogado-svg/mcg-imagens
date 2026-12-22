@@ -1,0 +1,14 @@
+ct-emig-plataforma.jpg https://images.unsplash.com/photo-1761395021105-57876136ed49?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-sai-predio.jpg https://images.unsplash.com/photo-1729794531163-ff66846d45e1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-rua-sol.jpg https://images.unsplash.com/photo-1731695036537-a10b5e2cba1c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-passeio-vermelha.jpg https://images.unsplash.com/photo-1713972193953-123f0a2a6674?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-floral-pedra.jpg https://images.unsplash.com/photo-1786428013844-6d5a74989625?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-aeroporto-sorri.jpg https://images.unsplash.com/photo-1788631934024-735d3e706ce9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-ruiva-a.jpg https://images.unsplash.com/photo-1701344435437-262ba3d0dc7c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-ruiva-b.jpg https://images.unsplash.com/photo-1701344435787-f3caa524ce2b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-casaco-mala.jpg https://images.unsplash.com/photo-1494274782939-268883e8903f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-neve-mala.jpg https://images.unsplash.com/photo-1674000480720-7c557918d79c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-terminal.jpg https://images.unsplash.com/photo-1738170213099-91f7f6c5ddd0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-estacao-espera.jpg https://images.unsplash.com/photo-1686121707209-a5494a50455f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-plataforma-vermelha.jpg https://images.unsplash.com/photo-1778881304957-f6fe842ad206?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-emig-arvore.jpg https://images.unsplash.com/photo-1708610993265-d25da06c533f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
