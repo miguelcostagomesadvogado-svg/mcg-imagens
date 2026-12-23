@@ -1,11 +1,11 @@
 # Áudio dos Reels com a voz gravada pelo Dr. Miguel
 
-Atualizado a 23 dez. 2026, 11h20. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a texto falado, ficheiros de áudio, duração, volume e música.
+Atualizado a 23 dez. 2026, 11h24. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a texto falado, ficheiros de áudio, duração, volume e música.
 
 ## Voz do Reel de Natal
 - `natal-2026.mp3` (16,8 s): VERSÃO CURTA aprovada por ele («ok»). É a leitura 3, cortada, limpa e 8 % mais rápida. É este o áudio a carregar no HeyGen, sem música e sem mexer mais na velocidade.
 - Texto que se ouve (conferido por transcrição): «Bom Natal para ti e para os teus. Obrigado pela confiança. Todos os dias trabalho a pensar em como te posso ajudar. Por isso estou a criar ferramentas jurídicas gratuitas, tudo para que possas conhecer melhor os teus direitos. Comenta, guarda e partilha: é assim que crescemos juntos.» As frases que faltam em relação ao roteiro longo foram cortadas por decisão dele: não é erro, não parar por causa disso.
-- Vídeo final com cerca de 20 s (voz + cartão final).
+- Vídeo final com cerca de 17,5 s: acaba com a voz (ver «FIM»).
 - Reservas, não usar sem ele pedir: `natal-2026-longa-31s.mp3`, `natal-2026-velocidade-normal.mp3`, `natal-2026-leitura1.mp3`, `natal-2026-leitura3.mp3`.
 
 ## Voz do Reel de Bom Ano
@@ -16,5 +16,5 @@ Atualizado a 23 dez. 2026, 11h20. Este ficheiro manda sobre o que estiver escrit
 - Junta-se só na montagem, nunca no HeyGen.
 - Início da música no segundo 0 do vídeo; a voz entra 0,6 s depois e acaba por volta dos 17,4 s, já sobre o acorde final.
 - Volume: volume médio da música cerca de 11 dB abaixo do volume médio da voz (medir com `volumedetect`). Não baixar mais do que isto sem ele pedir. Limitador no fim.
-- FIM: ele não quer som a continuar depois de o vídeo acabar nem depois de a voz acabar sem imagem que o justifique. A música acaba com o vídeo: fundo decrescente de cerca de 1,2 s a terminar exatamente no último fotograma. Se o cartão final durar mais do que o acorde final, encurtar o cartão em vez de esticar a música.
+- FIM (corrigido por ele duas vezes: «ainda tem 1 segundo a mais no final»): o vídeo acaba com a voz. Não há tempo extra depois da última palavra: o vídeo termina cerca de 0,2 a 0,3 s depois de «crescemos juntos», e a música sai em fundo decrescente de 0,6 s a terminar exatamente no último fotograma. O cartão final («Comenta FERRAMENTAS ou BOM NATAL e recebe o link») aparece DURANTE a última frase («Comenta, guarda e partilha: é assim que crescemos juntos»), e não depois dela. Vídeo final com cerca de 17,5 s.
 - Conferir que nenhuma palavra fica tapada; guardar também a versão sem música.
