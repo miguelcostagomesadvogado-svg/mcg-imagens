@@ -17,4 +17,5 @@ open('musica/USADAS.md', 'a').write(f"- {os.path.basename(musica)} · 2026-12-23
 t = f'/tmp/out/v{n}.jpg'
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', v, '-vf', 'fps=0.8,scale=216:384,tile=9x1', '-frames:v', '1', '/tmp/out/a.jpg'])
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/out/a.jpg', '-i', capa, '-filter_complex', '[1:v]scale=216:384[c];[0:v][c]hstack', t])
-print('folha', t)
+subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', capa, '-vf', 'crop=1080:1080:0:120,scale=420:420', f'/tmp/out/capa{n}.jpg'])
+print('folha', t, '| capa ampliada (conferir olhos abertos e boca fechada):', f'/tmp/out/capa{n}.jpg')
