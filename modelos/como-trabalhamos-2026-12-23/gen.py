@@ -1,13 +1,14 @@
-# «Como trabalhamos» · AVENÇAS 6/8 · Personal Lawyer Super Premium (23 dez. 2026, 10h00), 6 diapositivos 1080x1350.
-# Valores e condições: os do PLANO.md, revistos pelo site a 20 dez. 2026 (a 23 dez. o site não esteve acessível a partir da tarefa). Base: modelos/como-trabalhamos-2026-12-23/gen.py. Guia: CONSULTA.
+# «Como trabalhamos» · AVENÇAS 6/8 · Personal Lawyer Super Premium (23 dez. 2026, 10h00), 7 diapositivos 1080x1350. Refeito a pedido do Dr. Miguel (23 dez.): família na capa, descrição menos técnica.
+# Objetivo: dar a conhecer o Super Premium como acesso simples e direto a um advogado · Público: famílias e empresários · Mensagem central: uma parceria para os negócios e a vida pessoal, com 4 ações em tribunal por ano já incluídas.
+# Valores e condições confirmados a 23 dez. 2026 em mcgadvogado.pt/avencas.html. Base: modelos/como-trabalhamos-2026-12-20/gen.py. Guia: CONSULTA.
 import os
 from playwright.sync_api import sync_playwright
 from PIL import Image
 R = '/home/claude/mcg-imagens'; F = R + '/fotos/'; OUT = R + '/2026-12-23/'; B = '/home/claude/build/ct23/p/'
 os.makedirs(OUT, exist_ok=True); os.makedirs(B, exist_ok=True)
 G = '/usr/share/fonts/truetype/google-fonts/ofl/'; PF = '/home/claude/fonts/package/files/'
-N = 6; PRE = '1000-como-trabalhamos-'
-CAPA = 'ct-sp-escritorio.jpg'
+N = 7; PRE = '1000-como-trabalhamos-'
+CAPA = 'ct-sp-fam-sofa-a.jpg'
 CSS = f"""
 @font-face{{font-family:AB;src:url(file://{G}archivoblack/ArchivoBlack-Regular.ttf)}}
 @font-face{{font-family:Mono;src:url(file://{G}anonymouspro/AnonymousPro-Bold.ttf)}}
@@ -52,30 +53,36 @@ FOOT = '<div class="foot"><span>MIGUEL COSTA GOMES · ADVOGADO</span><span>@MCG.
 SEAL = '<div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">AVENÇAS · 6/8</div></div>'
 def ul(items): return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
 S = []
-# 1. Capa: fotografia inteira à vista, texto por baixo
-S.append(f"""<div style="position:absolute;inset:0;background-image:url(file://{F}{CAPA});background-size:cover;background-position:center 30%;filter:blur(28px) brightness(.5);transform:scale(1.15)"></div>
-<img src="file://{F}{CAPA}" style="position:absolute;left:190px;top:-14px;width:700px;height:1050px;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,61,.82) 0%,rgba(15,31,61,0) 15%,rgba(15,31,61,0) 60%,rgba(15,31,61,.9) 68%,#0f1f3d 74%)"></div>
+# 1. Capa: a família em destaque, texto por baixo
+S.append(f"""<img src="file://{F}{CAPA}" style="position:absolute;left:0;top:-300px;width:1080px">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,61,.92) 0%,rgba(15,31,61,.72) 9%,rgba(15,31,61,0) 21%,rgba(15,31,61,0) 57%,rgba(15,31,61,.9) 66%,#0f1f3d 72%)"></div>
 <div class="bottom" style="bottom:112px"><div class="guia">COM GUIA · comente CONSULTA</div>
 <h1 style="font-size:66px;line-height:1.08;color:#e3c167">Personal Lawyer<br>Super Premium</h1>
-<h1 style="font-size:42px;margin-top:12px">Acompanhamento jurídico próximo,<br><em>com ações em tribunal incluídas.</em></h1>
+<h1 style="font-size:42px;margin-top:12px">O advogado da família e dos negócios,<br><em>com 4 ações em tribunal por ano incluídas.</em></h1>
 <div class="swipe" style="margin-top:18px">DESLIZE ▶▶</div></div>""")
-S.append('<div class="frame"></div><div class="wrap"><div class="kick">TEMPO E CONTACTO</div><h1>Até 4&nbsp;horas<br><em>por mês.</em></h1>' + ul([
- 'Utilização razoável, até<br><b>4&nbsp;horas por mês.</b>',
- 'Contacto direto em todos os dias<br>úteis, <b>das 17h às 19h.</b>',
- 'As questões começam por escrito.']) + '</div>')
-S.append('<div class="frame"></div><div class="wrap"><div class="kick">URGÊNCIAS E CONTRATOS</div><h1>O que não pode<br><em>ficar à espera.</em></h1>' + ul([
- '<b>Urgências reais</b> atendidas de segunda<br>a sexta, dentro do horário do escritório.',
- '<b>8&nbsp;revisões de contratos</b> por ano,<br>duas por trimestre.']) + '</div>')
+S.append("""<div class="frame"></div><div class="wrap"><div class="kick">O QUE É</div>
+<h1 style="font-size:70px">Uma parceria para<br>conduzir os negócios<br>e a vida pessoal</h1>
+<h1 style="font-size:60px;margin-top:14px"><em>com mais segurança<br>jurídica e tranquilidade.</em></h1>
+<div class="rule s" style="margin-top:44px;margin-bottom:0"></div>
+<p class="body">Um advogado que já conhece a sua<br>família e os seus assuntos, <b>por perto<br>durante o ano inteiro.</b></p></div>""")
+S.append('<div class="frame"></div><div class="wrap"><div class="kick">COMO FUNCIONA</div><h1>Acesso simples,<br><em>fácil e direto.</em></h1>' + ul([
+ 'Fala <b>diretamente com o advogado,</b><br>em todos os dias úteis, das 17h às 19h.',
+ 'Basta escrever: as questões<br>começam por escrito.',
+ 'Uma <b>urgência real</b> pode ser colocada<br>a qualquer momento, de segunda a sexta,<br>no horário do escritório.']) + '</div>')
+S.append('<div class="frame"></div><div class="wrap"><div class="kick">NO DIA A DIA</div><h1>Decidir e assinar<br><em>com outra segurança.</em></h1>' + ul([
+ 'Até <b>4&nbsp;horas por mês</b> para as suas<br>questões, numa utilização razoável.',
+ '<b>8&nbsp;contratos revistos</b> por ano,<br>dois por trimestre, antes de os assinar.']) + '</div>')
 S.append("""<div class="frame"></div><div class="wrap"><div class="kick">AÇÕES EM TRIBUNAL</div>
-<div class="big" style="font-size:200px">4<small>ações por ano</small></div>""" + ul([
- 'Uma por trimestre. Não acumulam.',
+<div class="big" style="font-size:200px">4<small>ações por ano,<br></small></div>
+<h1 style="font-size:58px;margin-top:6px"><em>já incluídas no valor anual.</em></h1>
+<p class="body" style="font-size:40px;margin-top:30px">Os honorários fixos destas ações não<br>se pagam à parte. <b>Uma diferença grande</b><br>nos custos de quem tem de ir a tribunal.</p>""" + ul([
  '<b>Família, cível, trabalho e penal,</b><br>sem limite de valor. Divórcio incluído.',
- 'A primeira, a partir do 4.º&nbsp;mês.']) + '</div>')
-S.append('<div class="frame"></div><div class="wrap"><div class="kick">QUEM ABRANGE E O QUE FICA DE FORA</div><h1 style="font-size:66px">O titular<br><em>e o agregado familiar.</em></h1>' + ul([
- 'Contacto com o titular. As ações são<br>para <b>todo o agregado familiar.</b>',
+ 'Para <b>todo o agregado familiar.</b>']) + '</div>')
+S.append('<div class="frame"></div><div class="wrap"><div class="kick">O QUE CONVÉM SABER</div><h1 style="font-size:66px">Tudo às claras,<br><em>desde o início.</em></h1>' + ul([
+ 'As ações são uma por trimestre e não<br>acumulam. A primeira, a partir do 4.º&nbsp;mês.',
  'Ficam de fora a cobrança de dívidas<br>e a parte dos honorários que dependa<br>do resultado.',
- 'Redução de <b>40&nbsp;%</b> nos honorários fixos<br>das ações não incluídas.']) + '</div>')
+ 'Nas outras ações, <b>redução de 40&nbsp;%</b><br>nos honorários fixos.',
+ 'O contacto é com o titular.']) + '</div>')
 S.append(f"""<div style="position:absolute;left:0;right:0;top:0;height:720px;background-image:url(file://{F}miguel-oficial-secretaria.jpg);background-size:cover;background-position:center 18%;-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 52%,transparent 92%)"></div>
 <div style="position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(180deg,rgba(15,31,61,.86),rgba(15,31,61,0));z-index:2"></div>
 <div class="bottom"><div class="kick" style="margin-bottom:6px">VALOR</div>
@@ -99,6 +106,6 @@ with sync_playwright() as p:
         print(i, m, [im.getpixel(xy) for xy in [(6, 1344), (1074, 1344), (540, 1300)]])
     b.close()
 ims = [Image.open(f'{OUT}{PRE}{i}.jpg') for i in range(1, N + 1)]
-sh = Image.new('RGB', (1620, 1350), (255, 255, 255))
-for k, im in enumerate(ims): sh.paste(im.resize((540, 675)), ((k % 3) * 540, (k // 3) * 675))
+sh = Image.new('RGB', (2160, 1350), (255, 255, 255))
+for k, im in enumerate(ims): sh.paste(im.resize((540, 675)), ((k % 4) * 540, (k // 4) * 675))
 sh.save(f'{B}folha-super-premium.jpg', quality=88)
