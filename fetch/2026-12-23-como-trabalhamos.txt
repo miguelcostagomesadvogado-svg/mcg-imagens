@@ -1,0 +1,6 @@
+ct-sp-escritorio.jpg https://images.unsplash.com/photo-1726860770564-d91624ef28ed?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-sp-janela.jpg https://images.unsplash.com/photo-1726860771031-fce79e7f434d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-sp-jornal.jpg https://images.unsplash.com/photo-1753199452269-600aaf54a8b1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-sp-biblioteca.jpg https://images.unsplash.com/photo-1763444186194-8ff6cff305c6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-sp-secretaria.jpg https://images.unsplash.com/photo-1685541088069-66baf0b2d753?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+ct-sp-estante.jpg https://images.unsplash.com/photo-1762341120551-6a021d18933a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
