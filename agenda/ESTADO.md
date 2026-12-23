@@ -2,5 +2,5 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-22 20:01 (Lisboa)
-Publicadas nesta execução: 2026-12-22-2000-carrossel-patrimonio-carolina-obras.json
+Última execução: 2026-12-23 10:02 (Lisboa)
+Publicadas nesta execução: 2026-12-23-1000-como-trabalhamos-personal-lawyer-super-premium.json
