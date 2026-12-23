@@ -187,7 +187,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Esteja onde estiver, estamos ao seu lado.» + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #herança · Comentário: «Vem a Portugal neste Natal? Sim ou não? 🎄»
 
-### 22. [ ] qua 23 dez · CARROSSEL · AVENÇAS 6/8 — Personal Lawyer Super Premium
+### 22. [x] 2026-12-23 agenda/2026-12-23-1000-como-trabalhamos-personal-lawyer-super-premium.json · qua 23 dez · CARROSSEL · AVENÇAS 6/8 — Personal Lawyer Super Premium (guia CONSULTA, por não haver guia de avenças; a 23 dez. o site não esteve acessível à tarefa: usados os valores deste plano, revistos a 20 dez.)
 - S1 (foto: empresária elegante num interior de bom gosto): «**Personal Lawyer Super Premium.** Acompanhamento jurídico próximo, com ações em tribunal incluídas.»
 - S2: Utilização razoável até 4 horas por mês. Contacto direto em todos os dias úteis, das 17h às 19h; as questões começam por escrito.
 - S3: Urgências reais atendidas de segunda a sexta, dentro do horário do escritório. 8 revisões de contratos por ano, duas por trimestre.
