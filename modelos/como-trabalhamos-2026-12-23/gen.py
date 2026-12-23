@@ -70,8 +70,9 @@ S.append("""<div class="frame"></div><div class="wrap"><div class="kick">ADVOCAC
 <h1 style="font-size:84px">Antecipar<br>os problemas,<br><em>antes de existirem.</em></h1>
 <div class="rule s" style="margin-top:50px;margin-bottom:0"></div>
 <p class="body" style="font-size:44px">Soluções pensadas para <b>proteger<br>a sua família</b> e fazer evoluir<br>o seu trabalho, o seu negócio<br>e os seus investimentos.</p></div>""")
-S.append('<div class="frame"></div><div class="wrap"><div class="kick">TRANQUILIDADE</div><h1 style="font-size:76px">Viver melhor.<br><em>Trabalhar com mais<br>segurança jurídica.</em></h1>' + ul([
+S.append('<div class="frame"></div><div class="wrap"><div class="kick">TRANQUILIDADE</div><h1 style="font-size:70px">Viver melhor.<br><em>Trabalhar com mais<br>segurança jurídica.</em></h1>' + ul([
  'Fala <b>diretamente com o advogado,</b><br>nos dias úteis, das 17h às 19h.',
+ '<b>Urgências reais:</b> disponível para o ouvir<br>a qualquer hora de trabalho do escritório,<br>de segunda a sexta.',
  'Até <b>4&nbsp;horas por mês.</b>',
  '<b>8&nbsp;contratos revistos</b> por ano,<br>antes de os assinar.']) + '</div>')
 S.append("""<div class="frame"></div><div class="wrap"><div class="kick">UM INVESTIMENTO</div>
