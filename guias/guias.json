@@ -158,5 +158,37 @@
     "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
     "ativo": true,
     "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf"
+  },
+  {
+    "palavra": "FERRAMENTAS",
+    "aceita": [
+      "ferramenta",
+      "ferramentas juridicas",
+      "simulador",
+      "simuladores",
+      "calculadora",
+      "calculadoras"
+    ],
+    "titulo": "Ferramentas jurídicas gratuitas da MCG",
+    "link": "https://mcgadvogado.pt/ferramentas/",
+    "ativo": true,
+    "privado": "Olá! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+    "publico": "Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
+    "nota": "Reel de Bom Natal de 23 dez. 2026 (em «tu»). Não é um guia em PDF: envia o link das ferramentas do site."
+  },
+  {
+    "palavra": "BOM NATAL",
+    "aceita": [
+      "feliz natal"
+    ],
+    "so_em": [
+      "Bom Natal para ti e para os teus"
+    ],
+    "titulo": "Ferramentas jurídicas gratuitas da MCG",
+    "link": "https://mcgadvogado.pt/ferramentas/",
+    "ativo": true,
+    "privado": "Bom Natal! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+    "publico": "Bom Natal para ti também! Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
+    "nota": "Só conta nos comentários ao Reel de Bom Natal de 23 dez. 2026 (campo so_em). Para um anúncio desse Reel, juntar a so_em o texto «Anúncio no Facebook»/«Anúncio no Instagram» enquanto o anúncio estiver ativo."
   }
 ]
