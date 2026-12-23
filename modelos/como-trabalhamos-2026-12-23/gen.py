@@ -1,5 +1,5 @@
-# «Como trabalhamos» · AVENÇAS 6/8 · Personal Lawyer Super Premium (23 dez. 2026, 10h00), 6 diapositivos 1080x1350. Refeito duas vezes a pedido do Dr. Miguel (23 dez.): família de quatro no sofá na capa, sem elementos festivos, menos texto.
-# Objetivo: dar a conhecer o Super Premium como acesso simples e direto a um advogado · Público: famílias e empresários · Mensagem central: uma parceria na vida pessoal e nos negócios, com tranquilidade, certeza jurídica e 4 ações em tribunal por ano já incluídas.
+# «Como trabalhamos» · AVENÇAS 6/8 · Personal Lawyer Super Premium (23 dez. 2026), 7 diapositivos 1080x1350. Refeito a pedido do Dr. Miguel (23 dez.): família no sofá na capa, sem elementos festivos, pouco texto, ênfase na advocacia preventiva.
+# Objetivo: dar a conhecer o Super Premium como o advogado que acompanha a família e os negócios · Público: famílias e empresários · Mensagem central: advocacia preventiva, com tranquilidade e segurança jurídica, vista como um investimento (4 ações em tribunal por ano já incluídas).
 # Valores e condições confirmados a 23 dez. 2026 em mcgadvogado.pt/avencas.html. Base: modelos/como-trabalhamos-2026-12-20/gen.py. Guia: CONSULTA.
 import os
 from playwright.sync_api import sync_playwright
@@ -7,8 +7,10 @@ from PIL import Image
 R = '/home/claude/mcg-imagens'; F = R + '/fotos/'; OUT = R + '/2026-12-23/'; B = '/home/claude/build/ct23/p/'
 os.makedirs(OUT, exist_ok=True); os.makedirs(B, exist_ok=True)
 G = '/usr/share/fonts/truetype/google-fonts/ofl/'; PF = '/home/claude/fonts/package/files/'
-N = 6; PRE = '1000-como-trabalhamos-'
-CAPA = 'ct-sp-f4-01.jpg'
+N = 7; PRE = '1000-como-trabalhamos-'
+import sys
+CAPA = sys.argv[1] if len(sys.argv) > 1 else 'ct-sp-f4-09.jpg'  # capa provisória até o Dr. Miguel escolher
+CAPA_CSS = sys.argv[2] if len(sys.argv) > 2 else 'left:-60px;top:130px;width:1200px'
 CSS = f"""
 @font-face{{font-family:AB;src:url(file://{G}archivoblack/ArchivoBlack-Regular.ttf)}}
 @font-face{{font-family:Mono;src:url(file://{G}anonymouspro/AnonymousPro-Bold.ttf)}}
@@ -54,24 +56,29 @@ SEAL = '<div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">
 def ul(items): return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
 S = []
 # 1. Capa: a família inteira à vista, texto por baixo
-S.append(f"""<img src="file://{F}{CAPA}" style="position:absolute;left:-60px;top:130px;width:1200px">
+S.append(f"""<img src="file://{F}{CAPA}" style="position:absolute;{CAPA_CSS}">
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,#0f1f3d 0%,#0f1f3d 9.6%,rgba(15,31,61,0) 20%,rgba(15,31,61,0) 54%,rgba(15,31,61,.92) 60%,#0f1f3d 65%)"></div>
 <div class="bottom" style="bottom:112px"><div class="guia">COM GUIA · comente CONSULTA</div>
 <h1 style="font-size:66px;line-height:1.08;color:#e3c167">Personal Lawyer<br>Super Premium</h1>
-<h1 style="font-size:42px;margin-top:12px">Tranquilidade e certeza jurídica<br><em>para a família e para os negócios.</em></h1>
+<h1 style="font-size:42px;margin-top:12px">O advogado que já conhece<br><em>a sua família e os seus negócios.</em></h1>
 <div class="swipe" style="margin-top:18px">DESLIZE ▶▶</div></div>""")
 S.append("""<div class="frame"></div><div class="wrap"><div class="kick">O QUE É</div>
-<h1 style="font-size:84px">Uma parceria<br>na vida pessoal<br><em>e nos negócios.</em></h1>
+<h1 style="font-size:84px">Um advogado<br>ao seu lado,<br><em>todos os dias.</em></h1>
 <div class="rule s" style="margin-top:50px;margin-bottom:0"></div>
-<p class="body" style="font-size:46px">Mais <b>tranquilidade</b> e mais<br><b>certeza jurídica</b> em cada decisão.</p></div>""")
-S.append('<div class="frame"></div><div class="wrap"><div class="kick">ACESSO AO ADVOGADO</div><h1 style="font-size:84px">Simples, fácil<br><em>e direto.</em></h1>' + ul([
+<p class="body" style="font-size:44px">Já conhece a sua <b>família,</b> os seus<br><b>negócios</b> e os seus <b>investimentos.</b><br>E acompanha o seu crescimento,<br>no dia a dia.</p></div>""")
+S.append("""<div class="frame"></div><div class="wrap"><div class="kick">ADVOCACIA PREVENTIVA</div>
+<h1 style="font-size:84px">Antecipar<br>os problemas,<br><em>antes de existirem.</em></h1>
+<div class="rule s" style="margin-top:50px;margin-bottom:0"></div>
+<p class="body" style="font-size:44px">Soluções pensadas para <b>proteger<br>a sua família</b> e fazer evoluir<br>o seu trabalho, o seu negócio<br>e os seus investimentos.</p></div>""")
+S.append('<div class="frame"></div><div class="wrap"><div class="kick">TRANQUILIDADE</div><h1 style="font-size:76px">Viver melhor.<br><em>Trabalhar com mais<br>segurança jurídica.</em></h1>' + ul([
  'Fala <b>diretamente com o advogado,</b><br>nos dias úteis, das 17h às 19h.',
  'Até <b>4&nbsp;horas por mês.</b>',
  '<b>8&nbsp;contratos revistos</b> por ano,<br>antes de os assinar.']) + '</div>')
-S.append("""<div class="frame"></div><div class="wrap"><div class="kick">AÇÕES EM TRIBUNAL</div>
-<div class="big" style="font-size:220px">4<small>ações por ano,</small></div>
-<h1 style="font-size:72px;margin-top:6px"><em>já incluídas.</em></h1>
-<p class="body" style="margin-top:34px"><b>Uma diferença grande</b> nos custos com<br>honorários de processos judiciais.</p>""" + ul([
+S.append("""<div class="frame"></div><div class="wrap"><div class="kick">UM INVESTIMENTO</div>
+<h1 style="font-size:72px">Prevenir custa menos<br><em>do que remediar.</em></h1>
+<div class="rule s" style="margin-top:40px;margin-bottom:26px"></div>
+<div class="big" style="font-size:190px">4<small>ações em tribunal<br></small></div>
+<h1 style="font-size:58px;margin-top:4px"><em>por ano, já incluídas.</em></h1>""" + ul([
  '<b>Família, cível, trabalho e penal.</b>',
  'Para <b>todo o agregado familiar.</b>']) + '</div>')
 S.append('<div class="frame"></div><div class="wrap"><div class="kick">ÀS CLARAS</div><h1 style="font-size:84px">O que convém<br><em>saber.</em></h1>' + ul([
@@ -101,6 +108,6 @@ with sync_playwright() as p:
         print(i, m, [im.getpixel(xy) for xy in [(6, 1344), (1074, 1344), (540, 1300)]])
     b.close()
 ims = [Image.open(f'{OUT}{PRE}{i}.jpg') for i in range(1, N + 1)]
-sh = Image.new('RGB', (1620, 1350), (255, 255, 255))
-for k, im in enumerate(ims): sh.paste(im.resize((540, 675)), ((k % 3) * 540, (k // 3) * 675))
+sh = Image.new('RGB', (2160, 1350), (15, 31, 61))
+for k, im in enumerate(ims): sh.paste(im.resize((540, 675)), ((k % 4) * 540, (k // 4) * 675))
 sh.save(f'{B}folha-super-premium.jpg', quality=88)
