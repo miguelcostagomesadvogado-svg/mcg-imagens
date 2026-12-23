@@ -31,6 +31,8 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 ## Visual
 - Fundo navy (#0F1F3D → #172D5E), dourado #e3c167, nunca preto. Selo fixo no topo esquerdo: «COMO TRABALHAMOS» (dourado, Archivo Black), e por baixo a etiqueta da linha: «CONSULTA JURÍDICA», «AVENÇAS · n/8», «ÁREAS DE PRÁTICA» ou «O ESCRITÓRIO».
 - Capa (e, nos carrosséis, o fecho) com fotografia real do Unsplash com forte ligação ao tema: senhora atraente e cuidada a usar o telemóvel ou o portátil, a ler um documento, numa videochamada, em casa ou num escritório; nos pacotes Emigrantes, ambiente claramente fora de Portugal mas sem país identificável (sem bandeiras, monumentos ou matrículas). Nunca repetir foto nem modelo (fotos/USADAS.md e fetch/*.txt). O fecho pode usar fotos/miguel-cover.jpg.
+- **Sem datas festivas (Dr. Miguel, 23 dez. 2026):** nada que aluda ao Natal, à Páscoa, à passagem de ano ou a outras datas festivas, nem na fotografia (árvores, enfeites, luzes, presentes) nem no texto, na legenda, nas hashtags ou no primeiro comentário («Natal», «consoada», «2027»), porque a publicação fica datada.
+- **Fotografias de família (Dr. Miguel, 23 dez. 2026):** quando a peça pedir uma família (por exemplo, os pacotes que abrangem o agregado), a foto mostra a família portuguesa típica como ele a descreveu: pai, mãe e dois filhos, rapaz e rapariga, caucasianos, de classe média alta, a sorrir, tranquilos, no sofá de casa.
 - Diapositivos interiores: lista numerada grande com círculos dourados (como os passos dos Reels), ou cartão do pacote com o nome em inglês a dourado e o valor em destaque sóbrio (Playfair Display). Linha «Avenças»: estética premium da linha «Património» (filetes dourados finos, muito espaço, serifa), sem néon nem balões.
 - Rodapé «MIGUEL COSTA GOMES · ADVOGADO» / «@MCG.ADVOGADO». 4:5 (1080x1350), JPEG 92, verificação de fundo navy por amostra de píxeis e folha de miniaturas antes de agendar.
 
@@ -187,7 +189,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Esteja onde estiver, estamos ao seu lado.» + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #herança · Comentário: «Vem a Portugal neste Natal? Sim ou não? 🎄»
 
-### 22. [x] 2026-12-23 agenda/2026-12-23-1000-como-trabalhamos-personal-lawyer-super-premium.json · qua 23 dez · CARROSSEL · AVENÇAS 6/8 — Personal Lawyer Super Premium (guia CONSULTA, por não haver guia de avenças; valores confirmados no site a 23 dez.; refeita antes de sair, a pedido do Dr. Miguel a 23 dez.: capa com uma família (pai, mãe e filho), 7 diapositivos, descrição menos técnica, «acesso simples, fácil e direto», «uma parceria para conduzir os negócios e a vida pessoal com mais segurança jurídica e tranquilidade» e a diferença nos custos por as 4 ações já estarem incluídas; os S2 a S6 abaixo são o guião anterior)
+### 22. [x] 2026-12-23 agenda/2026-12-23-1000-como-trabalhamos-personal-lawyer-super-premium.json · qua 23 dez · CARROSSEL · AVENÇAS 6/8 — Personal Lawyer Super Premium (guia CONSULTA, por não haver guia de avenças; valores confirmados no site a 23 dez.; refeita duas vezes antes de sair, a pedido do Dr. Miguel a 23 dez.: capa com uma família de quatro no sofá (pai, mãe, rapaz e rapariga), sem elementos festivos, 6 diapositivos com pouco texto: «Uma parceria na vida pessoal e nos negócios», «Mais tranquilidade e mais certeza jurídica em cada decisão», acesso ao advogado «simples, fácil e direto», «4 ações por ano, já incluídas. Uma diferença grande nos custos com honorários de processos judiciais»; os S2 a S6 abaixo são o guião anterior)
 - S1 (foto: empresária elegante num interior de bom gosto): «**Personal Lawyer Super Premium.** Acompanhamento jurídico próximo, com ações em tribunal incluídas.»
 - S2: Utilização razoável até 4 horas por mês. Contacto direto em todos os dias úteis, das 17h às 19h; as questões começam por escrito.
 - S3: Urgências reais atendidas de segunda a sexta, dentro do horário do escritório. 8 revisões de contratos por ano, duas por trimestre.
@@ -196,9 +198,9 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «5.000 € por ano.» + site + contactos.
 - Hashtags: #advogadopessoal #família #empresários · Comentário: «Para si, o que pesa mais num advogado: estar contactável ou conhecer o seu caso?»
 
-### 23. [ ] qui 24 dez · IMAGEM · O ESCRITÓRIO — Véspera de Natal
-- Foto: senhora em casa, mesa de Natal discreta, ambiente sereno. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Um Natal sereno para si e para os seus, esteja onde estiver.» (sem horário especial nem promessas).
-- Hashtags: #Natal #advogado #família · Comentário: «Bacalhau ou peru na consoada?»
+### 23. [ ] qui 24 dez · IMAGEM · O ESCRITÓRIO — «Cada cliente, pelo nome.» (era «Véspera de Natal»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
+- Foto: senhora em casa, ambiente sereno, sem decoração de Natal. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Esteja onde estiver, estamos ao seu lado.» (sem horário especial nem promessas).
+- Hashtags: #advogado #atendimento #família · Comentário: «Prefere tratar dos seus assuntos por telefone, por mensagem ou em pessoa?»
 
 ### 24. [ ] sex 25 dez · IMAGEM · O ESCRITÓRIO — «Explicação clara, decisão sua.»
 - Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples: as opções que tem e os riscos de cada uma. Depois, quem decide é sempre você.»
@@ -244,6 +246,6 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): site + contactos.
 - Hashtags: #avença #contratos #advogado · Comentário: «Lê sempre os contratos até ao fim antes de assinar? Seja sincero 🙂»
 
-### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — Fim de ano
-- Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial) ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Em 2027, continuamos ao seu lado, esteja onde estiver.»
-- Hashtags: #advogado #direitos #anonovo · Comentário: «Qual é o seu desejo para 2027? Numa palavra.»
+### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
+- Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial) ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Continuamos ao seu lado, esteja onde estiver.»
+- Hashtags: #advogado #direitos #contencioso · Comentário: «O que mais valoriza num advogado? Numa palavra.»
