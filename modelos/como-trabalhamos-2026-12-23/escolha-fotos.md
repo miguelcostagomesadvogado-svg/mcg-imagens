@@ -22,3 +22,5 @@ N.º · ficheiro em fotos/ · identificador Unsplash (os tri-* são pré-visuali
 18. tri-13.jpg · photo-1738093563011-df02426ea82a
 19. tri-11.jpg · photo-1720477188661-e2d06ff8c564
 20. ct-sp-fam-passeio.jpg · photo-1795151805955-61bc38605c50
+
+Escolhida pelo Dr. Miguel a 23 dez. 2026: a n.º 15 («Tem fotos boas aí, usa a 15 desta vez»), descarregada a 2000 px como fotos/ct-sp-familia-jardim.jpg. As outras 19 ficam disponíveis para peças futuras; as pré-visualizações tri-*.jpg foram apagadas do repositório (voltar a descarregar pelo identificador).

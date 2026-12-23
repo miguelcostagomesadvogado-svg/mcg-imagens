@@ -9,8 +9,8 @@ os.makedirs(OUT, exist_ok=True); os.makedirs(B, exist_ok=True)
 G = '/usr/share/fonts/truetype/google-fonts/ofl/'; PF = '/home/claude/fonts/package/files/'
 N = 7; PRE = '1000-como-trabalhamos-'
 import sys
-CAPA = sys.argv[1] if len(sys.argv) > 1 else 'ct-sp-f4-09.jpg'  # capa provisória até o Dr. Miguel escolher
-CAPA_CSS = sys.argv[2] if len(sys.argv) > 2 else 'left:-60px;top:130px;width:1200px'
+CAPA = sys.argv[1] if len(sys.argv) > 1 else 'ct-sp-familia-jardim.jpg'  # escolhida pelo Dr. Miguel (n.º 15 de escolha-fotos.md)
+CAPA_CSS = sys.argv[2] if len(sys.argv) > 2 else 'left:0;top:-490px;width:1080px'
 CSS = f"""
 @font-face{{font-family:AB;src:url(file://{G}archivoblack/ArchivoBlack-Regular.ttf)}}
 @font-face{{font-family:Mono;src:url(file://{G}anonymouspro/AnonymousPro-Bold.ttf)}}
@@ -55,9 +55,9 @@ FOOT = '<div class="foot"><span>MIGUEL COSTA GOMES · ADVOGADO</span><span>@MCG.
 SEAL = '<div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">AVENÇAS · 6/8</div></div>'
 def ul(items): return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
 S = []
-# 1. Capa: a família inteira à vista, texto por baixo
+# 1. Capa: a família à vista, texto por baixo
 S.append(f"""<img src="file://{F}{CAPA}" style="position:absolute;{CAPA_CSS}">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg,#0f1f3d 0%,#0f1f3d 9.6%,rgba(15,31,61,0) 20%,rgba(15,31,61,0) 54%,rgba(15,31,61,.92) 60%,#0f1f3d 65%)"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,61,.96) 0%,rgba(15,31,61,.86) 8%,rgba(15,31,61,0) 15.5%,rgba(15,31,61,0) 56%,rgba(15,31,61,.92) 62%,#0f1f3d 66%)"></div>
 <div class="bottom" style="bottom:112px"><div class="guia">COM GUIA · comente CONSULTA</div>
 <h1 style="font-size:66px;line-height:1.08;color:#e3c167">Personal Lawyer<br>Super Premium</h1>
 <h1 style="font-size:42px;margin-top:12px">O advogado que já conhece<br><em>a sua família e os seus negócios.</em></h1>
