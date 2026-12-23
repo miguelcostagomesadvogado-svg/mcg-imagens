@@ -357,8 +357,10 @@ def _norm(t):
     return " ".join(re.sub(r"[^a-z0-9 ]", " ", t).split())
 
 
-def guia_pedido(texto):
-    """Devolve o guia pedido no comentário (ou None). Só comentários curtos, para não apanhar conversas."""
+def guia_pedido(texto, pub_txt=None):
+    """Devolve o guia pedido no comentário (ou None). Só comentários curtos, para não apanhar conversas.
+    Um guia com "so_em" só conta nos comentários a publicações cuja 1.ª linha contenha um desses textos
+    (ex.: «Bom Natal» só no Reel de Natal de 23 dez. 2026, para não responder a votos de boas festas noutras peças)."""
     caminho = os.path.join(GUIAS, "guias.json")
     if not os.path.exists(caminho):
         return None
@@ -376,6 +378,8 @@ def guia_pedido(texto):
     nt = sing(nt)
     for g in guias:
         if not g.get("ativo") or not g.get("link"):
+            continue
+        if g.get("so_em") and not any(_norm(x) in _norm(pub_txt or "") for x in g["so_em"]):
             continue
         for frase in [g["palavra"]] + list(g.get("aceita", [])):
             if f" {sing(_norm(frase))} " in f" {nt} ":
@@ -395,6 +399,8 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
                "Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\n"
                "Miguel Costa Gomes · Advogado · C.P. 11209P\n"
                "Informação geral. Não dispensa a análise do caso concreto por um advogado.")
+    if g.get("privado"):  # texto próprio do guia (ex.: FERRAMENTAS e BOM NATAL, em «tu», Dr. Miguel, 23 dez. 2026)
+        privado = g["privado"].replace("{link}", link)
     destino = json.dumps({"comment_id": item[0]})
     for conta in ([PAGE, IG] if rede == "instagram" else [PAGE]):
         try:
@@ -406,6 +412,7 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
             reg["privado_erro"] = str(e)[:300]
     # Regra do Dr. Miguel (2 dez. 2026): o guia só segue por Direct. Nunca responder em público com o endereço.
     publico = "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem."
+    publico = g.get("publico") or publico
     try:
         if reg.get("privado") != "enviado":
             raise ErroMeta("mensagem privada não enviada; sem resposta pública")
@@ -462,7 +469,7 @@ def recolher_comentarios(forcar=False):
                         antigo = json.load(f)
                 except ValueError:
                     return
-                g = None if antigo.get("aprovado") else guia_pedido(_limpar_txt(item[1]))
+                g = None if antigo.get("aprovado") else guia_pedido(_limpar_txt(item[1]), pub_txt)
                 if g:
                     os.remove(pend)
                     enviar_guia(rede, alvo, item, g, pub_txt, link)
@@ -470,7 +477,7 @@ def recolher_comentarios(forcar=False):
         texto = _limpar_txt(item[1])
         if not texto:
             return
-        g = guia_pedido(texto)
+        g = guia_pedido(texto, pub_txt)
         if g:
             enviar_guia(rede, alvo, item, g, pub_txt, link)
             return
