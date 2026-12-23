@@ -156,7 +156,8 @@ def main(render, saida, palavra, texto, g1, g2, musica):
     # em grande plano, com o gancho por cima; evita capas com a boca a meio de uma palavra.
     capa = os.path.splitext(saida)[0] + '-capa.jpg'
     t_capa = max(seg[0][0] - 0.4, 0.1)
-    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t_capa:.2f}', '-i', render, '-frames:v', '1',
+    t_capa = d - 0.35  # fotograma depois da última palavra: boca fechada (antes da fala a boca já vem entreaberta); conferir sempre a capa
+    subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', render, '-ss', f'{t_capa:.2f}', '-frames:v', '1',
                            '-vf', PLANOS['Z'], os.path.join(tmp, 'capa.png')])
     im = Image.open(os.path.join(tmp, 'capa.png')).convert('RGBA')
     # o gancho vai para a altura do peito: a grelha do perfil mostra só o centro 3:4 (y 240 a 1680)

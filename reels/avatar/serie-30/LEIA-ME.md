@@ -8,3 +8,10 @@ teve muito sucesso. Pedido: 30 Reels iguais no molde, cada um com **tema, fato e
 - Render no HeyGen: voz «Miguel Costa Gomes - Advogado», motor HeyGen Voice, velocidade 1,1x, «Gestos e tom: Sem estilo · Sutil», 9:16, limpo (sem legendas, ícones ou grafismos do HeyGen).
 - Cada Reel leva um visual (look) novo do avatar, criado no HeyGen com o `fato` e o `fundo` do plano. Não repetir visuais nem usar os 8 antigos.
 - Depois de gerado e montado, atualizar `estado` no plano (`gerado`, `agendado`) e agendar um por dia às 18h00.
+
+## O que se aprendeu no 1.º Reel (23 dez. 2026, aprovado pelo Dr. Miguel)
+- Custos reais: visual novo 2 créditos, vídeo de 10 a 13 s 4 créditos (6 por Reel).
+- Visual: página do avatar «Miguel Costa Gomes - Advogado» → «Novo visual» → «Gerar com IA» → descrever fato e fundo (mesma pessoa, vertical 9:16, plano médio, de frente, aspeto de fotografia real) → «Salvar como look» no melhor dos dois → «Concluído».
+- Vídeo: passar o rato sobre o visual novo → ícone de vídeo → «Seguinte: Script» → colar o guião → «Próximo: Entrega» → Voz: motor HeyGen Voice, velocidade 1,1x, «Aplicar alterações» → «Gerar vídeo» (cerca de 2 minutos) → «Baixar» a 1080p.
+- O ficheiro vai para a pasta Transferências do PC (C:\Users\Utilizador\Downloads): pedir acesso só de leitura e trazê-lo com device_stage_files. O fetch/ não serve (tira o som).
+- A capa sai de um fotograma do fim do render (boca fechada); conferir sempre.
