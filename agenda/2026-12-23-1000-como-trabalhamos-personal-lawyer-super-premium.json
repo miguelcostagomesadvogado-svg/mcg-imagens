@@ -18,6 +18,6 @@
   "comentario": "O guia da consulta jurídica segue por mensagem privada: basta comentar CONSULTA. 📄",
   "formato": "como-trabalhamos",
   "angulo": "emocional",
-  "aprovado": false,
+  "aprovado": true,
   "via": "github"
 }
