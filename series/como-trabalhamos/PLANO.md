@@ -27,6 +27,12 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
    - restantes: «Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado.»
 10. Hashtags: exatamente 5 — #Portugal #DefendaOsSeusDireitos + as 3 indicadas. Primeiro comentário: o indicado (máx. 1 emoji); se já tiver sido usado noutra peça, escreve outro.
 11. **Heranças fora dos pacotes (decisão do Dr. Miguel, 3 dez. 2026):** nenhum pacote inclui heranças. No Super Premium Emigrantes nunca escrever «heranças simples», «habilitação de herdeiros», «partilha por acordo» nem «inventário».
+12. **Linha das peças de avenças (decisão do Dr. Miguel, 23 dez. 2026: «Sem dúvida, as próximas peças devem seguir esta linha»):** segue-se o carrossel do Personal Lawyer Super Premium de 23 dez. (modelos/como-trabalhamos-2026-12-23/gen.py, 7 diapositivos; prevalece sobre os geradores de avenças anteriores).
+   - **Pouco texto e nada técnico:** em cada diapositivo, um título curto e, no máximo, três linhas; linguagem do dia a dia. Primeiro o que o pacote dá à pessoa, só depois os números.
+   - **Ideias a pôr em destaque**, com as palavras dele: um advogado que já conhece a família, os negócios e os investimentos e está ao lado da pessoa no dia a dia; advocacia preventiva (ver onde podem nascer os problemas e indicar o caminho, para que nem cheguem a existir); soluções que protegem a família e fazem evoluir o trabalho, o negócio e os investimentos; tranquilidade para viver melhor e trabalhar com mais segurança jurídica e de forma mais fácil; acesso simples, fácil e direto ao advogado; uma parceria na vida pessoal e nos negócios.
+   - **A avença como investimento:** a ideia fica só sugerida pelos factos («Prevenir custa menos do que remediar», as ações em tribunal já incluídas). Nunca escrever que «se paga a si própria», «muito vantajosa», «barata» nem comparar valores (regras 1 e 2).
+   - **Condições e limites** (a partir de quando, o que não inclui, reduções): num só diapositivo «Às claras · O que convém saber», antes do fecho, e na legenda. Nunca se omitem.
+   - Sem promessas: «antecipar», «prevenir» e «acompanhar» descrevem a forma de trabalhar, não garantem resultados (regra 4).
 
 ## Visual
 - Fundo navy (#0F1F3D → #172D5E), dourado #e3c167, nunca preto. Selo fixo no topo esquerdo: «COMO TRABALHAMOS» (dourado, Archivo Black), e por baixo a etiqueta da linha: «CONSULTA JURÍDICA», «AVENÇAS · n/8», «ÁREAS DE PRÁTICA» ou «O ESCRITÓRIO».
@@ -206,13 +212,14 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples: as opções que tem e os riscos de cada uma. Depois, quem decide é sempre você.»
 - Hashtags: #direitos #advogado #família · Comentário: «Já assinou algum documento sem o perceber bem? Sim ou não?»
 
-### 25. [ ] sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes
-- S1 (foto: senhora elegante num apartamento no estrangeiro, com vista urbana não identificável): «**Personal Lawyer Super Premium Emigrantes.** Representação em Portugal, com ações incluídas.»
-- S2: Inclui tudo o que o Personal Lawyer Super Premium inclui: até 4 horas por mês, contacto direto nos dias úteis, 8 revisões de contratos e 4 ações por ano para o agregado.
-- S3: As 4 ações, uma por trimestre, são em família, cível, trabalho e penal, sem limite de valor. A primeira a partir do 4.º mês. (Sem heranças: ver regra 11.)
-- S4: Representação fiscal (sem a declaração de IRS) e representação global em Portugal. As deslocações em sua representação estão sempre incluídas.
-- S5: Oposição à renovação também por e-mail, com recibo de leitura. 5.000 € por ano.
-- S6 (fecho): site + contactos.
+### 25. [ ] sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes (reescrita a 23 dez. 2026 na linha da regra 12)
+- S1 (foto: família portuguesa a viver fora, como na regra das fotografias de família, tranquila, em casa ou num jardim; ambiente fora de Portugal mas sem país identificável; sem elementos festivos): «**Personal Lawyer Super Premium Emigrantes.** O seu advogado em Portugal já conhece a sua família e o que cá tem.»
+- S2 (O QUE É): «Um advogado em Portugal, ao seu lado todos os dias.» Já conhece a sua família, a casa, os negócios e os investimentos que cá tem.
+- S3 (ADVOCACIA PREVENTIVA): «Antecipar os problemas, antes de existirem.» Quem vive fora costuma saber dos problemas tarde. Aqui, há quem os veja a tempo e lhe indique o caminho.
+- S4 (TRANQUILIDADE): «Representado em Portugal, esteja onde estiver.» Representação global e representação fiscal em Portugal (sem a declaração de IRS). As deslocações em sua representação estão sempre incluídas. Fala diretamente com o advogado nos dias úteis; até 4 horas por mês; 8 contratos revistos por ano.
+- S5 (UM INVESTIMENTO): «Prevenir custa menos do que remediar.» 4 ações em tribunal por ano, já incluídas: família, cível, trabalho e penal, para todo o agregado familiar. (Sem heranças: ver regra 11.)
+- S6 (ÀS CLARAS · O que convém saber): Uma ação por trimestre, a primeira a partir do 4.º mês, sem limite de valor. O que não inclui, tal como estiver no site no dia. Oposição à renovação também por e-mail, com recibo de leitura.
+- S7 (fecho): «5.000 € por ano.» + site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Tem casa ou terreno em Portugal enquanto vive fora? Sim ou não?»
 
 ### 26. [ ] dom 27 dez · CARROSSEL · ÁREAS — Defesa criminal
@@ -224,8 +231,8 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #arguido #direitopenal #defesa · Comentário: «Sabia que o arguido pode ficar em silêncio? Sim ou não?» (S3 confirmado a 20 dez. 2026 no Código de Processo Penal, artigo 61.º, n.º 1, alíneas d) e f): https://pgdlisboa.pt/leis/lei_print_articulado.php?artigo_id=&nid=199&nversao=&tabela=leis&tabela=leis; juntar a referência à legenda, na frase da regra)
 
-### 27. [ ] seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made
-- Foto: senhora numa reunião discreta com papéis. Texto: «**Tailor-Made.** Quando nenhum dos pacotes serve, fazemos uma proposta à medida. Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.»
+### 27. [ ] seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made (reescrita a 23 dez. 2026 na linha da regra 12)
+- Foto: senhora numa reunião discreta com papéis, ambiente tranquilo, sem elementos festivos. Texto: «**Tailor-Made.** Um advogado ao seu lado, à medida da sua vida e dos seus negócios. Quando nenhum dos pacotes serve, fazemos uma proposta só para si. Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.»
 - Hashtags: #avença #advogado #empresas · Comentário: «Um pacote à medida faz-lhe mais sentido do que um pacote fixo? Sim ou não?»
 
 ### 28. [ ] ter 29 dez · CARROSSEL · ÁREAS — Arrendamento
@@ -237,13 +244,13 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #arrendamento #senhorio #inquilino · Comentário: «É senhorio ou inquilino?»
 
-### 29. [ ] qua 30 dez · CARROSSEL · AVENÇAS — Condições comuns
-- S1 (foto: senhora a ler um contrato com caneta): «Avenças. **Como funciona a adesão e a renovação.**»
-- S2: Adesão: escolhe o pacote no site, recebe o contrato e a ligação de pagamento por WhatsApp. O acompanhamento começa depois do pagamento.
-- S3: Contrato anual, renovado automaticamente. Na renovação, atualização segundo o IPC. Para não renovar, carta registada até 60 dias antes do fim.
-- S4: A redução nos honorários das ações aplica-se a partir do 4.º mês, a assuntos surgidos depois da adesão, e incide sobre os honorários fixos.
-- S5: Pagamento anual, de uma vez, ou em prestações no cartão de crédito. Adesão à distância: 14 dias para a resolver livremente.
-- S6 (fecho): site + contactos.
+### 29. [ ] qua 30 dez · CARROSSEL · AVENÇAS — Condições comuns (reescrita a 23 dez. 2026 na linha da regra 12: pouco texto, uma ideia por diapositivo)
+- S1 (foto: casal ou família tranquila no sofá de casa, a ler um documento; sem elementos festivos): «Avenças. **Tudo às claras, desde o primeiro dia.**»
+- S2 (COMO COMEÇA): «Simples, fácil e direto.» Escolhe o pacote no site e recebe o contrato e a ligação de pagamento por WhatsApp. O acompanhamento começa depois do pagamento.
+- S3 (UM ANO DE CADA VEZ): Contrato anual, renovado automaticamente. Na renovação, atualização segundo o IPC. Para não renovar, carta registada até 60 dias antes do fim.
+- S4 (NAS AÇÕES EM TRIBUNAL): A redução nos honorários fixos aplica-se a partir do 4.º mês, a assuntos surgidos depois da adesão.
+- S5 (PAGAMENTO): Anual, de uma vez, ou em prestações no cartão de crédito. Adesão à distância: 14 dias para a resolver livremente.
+- S6 (fecho): «Um advogado que já conhece a sua família e os seus negócios, o ano inteiro.» + site + contactos.
 - Hashtags: #avença #contratos #advogado · Comentário: «Lê sempre os contratos até ao fim antes de assinar? Seja sincero 🙂»
 
 ### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
