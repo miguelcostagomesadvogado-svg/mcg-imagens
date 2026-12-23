@@ -156,7 +156,10 @@ def main(render, saida, palavra, texto, g1, g2, musica):
     # em grande plano, com o gancho por cima; evita capas com a boca a meio de uma palavra.
     capa = os.path.splitext(saida)[0] + '-capa.jpg'
     t_capa = max(seg[0][0] - 0.4, 0.1)
-    t_capa = d - 0.35  # fotograma depois da última palavra: boca fechada (antes da fala a boca já vem entreaberta); conferir sempre a capa
+    # capa: fotograma do fim do render (boca fechada). REGRA (Dr. Miguel, 23 dez. 2026): nunca capas de olhos
+    # fechados, a pestanejar ou de boca aberta. Conferir SEMPRE a capa ampliada antes de agendar; se estiver mal,
+    # repetir com outra altura: CAPA_T=<segundos antes do fim> python3 reels/avatar/reel.py ...
+    t_capa = d - float(os.environ.get('CAPA_T', '0.35'))
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', render, '-ss', f'{t_capa:.2f}', '-frames:v', '1',
                            '-vf', PLANOS['Z'], os.path.join(tmp, 'capa.png')])
     im = Image.open(os.path.join(tmp, 'capa.png')).convert('RGBA')

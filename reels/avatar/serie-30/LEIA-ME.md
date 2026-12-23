@@ -15,3 +15,4 @@ teve muito sucesso. Pedido: 30 Reels iguais no molde, cada um com **tema, fato e
 - Vídeo: passar o rato sobre o visual novo → ícone de vídeo → «Seguinte: Script» → colar o guião → «Próximo: Entrega» → Voz: motor HeyGen Voice, velocidade 1,1x, «Aplicar alterações» → «Gerar vídeo» (cerca de 2 minutos) → «Baixar» a 1080p.
 - O ficheiro vai para a pasta Transferências do PC (C:\Users\Utilizador\Downloads): pedir acesso só de leitura e trazê-lo com device_stage_files. O fetch/ não serve (tira o som).
 - A capa sai de um fotograma do fim do render (boca fechada); conferir sempre.
+- CAPAS (Dr. Miguel, 23 dez. 2026, «já falámos nisso»): nunca olhos fechados, a pestanejar ou boca aberta. Conferir cada capa AMPLIADA (montar.py grava /tmp/out/capaN.jpg) antes de agendar; se estiver mal, repetir com CAPA_T=0.2, 0.5, 0.7… até ficar bem.
