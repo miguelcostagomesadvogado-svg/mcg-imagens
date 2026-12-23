@@ -1,9 +1,10 @@
 # Áudio dos Reels com a voz gravada pelo Dr. Miguel
 
-Atualizado a 23 dez. 2026, 11h00. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a volume e música.
+Atualizado a 23 dez. 2026, 11h08. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a volume e música.
 
 ## Voz
-- `natal-2026.mp3`: leitura 3 do Reel de Natal, escolhida por ele, cortada e limpa (cerca de 34 s). É este o áudio a carregar no HeyGen, sem música.
+- `natal-2026.mp3`: leitura 3 do Reel de Natal, escolhida por ele, cortada, limpa e acelerada 8 % a pedido dele, para ficar mais fluida (cerca de 31 s). É este o áudio a carregar no HeyGen, sem música e sem mexer mais na velocidade.
+- `natal-2026-velocidade-normal.mp3`: a mesma leitura à velocidade original (cerca de 34 s), de reserva.
 - `natal-2026-leitura1.mp3` e `natal-2026-leitura3.mp3`: reservas, não usar sem ele pedir.
 - `bom-ano-2027.*`: quando existir, é a voz do Reel de Bom Ano.
 
