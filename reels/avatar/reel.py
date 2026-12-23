@@ -78,6 +78,10 @@ def frases_render(render, texto):
     d = dur(render); sil = silencios(render)
     a = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     b = sil[-1][0] if sil and sil[-1][1] >= d - 0.05 else d
+    # os renders do HeyGen acabam muitas vezes com um resto de ruído depois da última palavra: se o último
+    # silêncio começa nos 20% finais e o que vem depois é curto, a fala acaba aí (senão as legendas desalinham)
+    if b == d and sil and sil[-1][0] > a + 0.8 * (d - a) and d - sil[-1][1] < 1.5:
+        b = sil[-1][0]
     meio = [s for s in sil if s[0] > a + 0.05 and s[1] < b - 0.05]
     meio = escolhe_pausas(meio, frases, a, b)
     if len(meio) != len(frases) - 1:
