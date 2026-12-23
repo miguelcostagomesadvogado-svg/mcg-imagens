@@ -1,17 +1,20 @@
 # Áudio dos Reels com a voz gravada pelo Dr. Miguel
 
-Atualizado a 23 dez. 2026, 11h08. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a volume e música.
+Atualizado a 23 dez. 2026, 11h20. Este ficheiro manda sobre o que estiver escrito nas tarefas agendadas quanto a texto falado, ficheiros de áudio, duração, volume e música.
 
-## Voz
-- `natal-2026.mp3`: leitura 3 do Reel de Natal, escolhida por ele, cortada, limpa e acelerada 8 % a pedido dele, para ficar mais fluida (cerca de 31 s). É este o áudio a carregar no HeyGen, sem música e sem mexer mais na velocidade.
-- `natal-2026-velocidade-normal.mp3`: a mesma leitura à velocidade original (cerca de 34 s), de reserva.
-- `natal-2026-leitura1.mp3` e `natal-2026-leitura3.mp3`: reservas, não usar sem ele pedir.
-- `bom-ano-2027.*`: quando existir, é a voz do Reel de Bom Ano.
+## Voz do Reel de Natal
+- `natal-2026.mp3` (16,8 s): VERSÃO CURTA aprovada por ele («ok»). É a leitura 3, cortada, limpa e 8 % mais rápida. É este o áudio a carregar no HeyGen, sem música e sem mexer mais na velocidade.
+- Texto que se ouve (conferido por transcrição): «Bom Natal para ti e para os teus. Obrigado pela confiança. Todos os dias trabalho a pensar em como te posso ajudar. Por isso estou a criar ferramentas jurídicas gratuitas, tudo para que possas conhecer melhor os teus direitos. Comenta, guarda e partilha: é assim que crescemos juntos.» As frases que faltam em relação ao roteiro longo foram cortadas por decisão dele: não é erro, não parar por causa disso.
+- Vídeo final com cerca de 20 s (voz + cartão final).
+- Reservas, não usar sem ele pedir: `natal-2026-longa-31s.mp3`, `natal-2026-velocidade-normal.mp3`, `natal-2026-leitura1.mp3`, `natal-2026-leitura3.mp3`.
+
+## Voz do Reel de Bom Ano
+- `bom-ano-2027.*`: quando existir. Pedir-lhe um roteiro curto (cerca de 17 a 20 s): ele achou 31 s «muito comprido».
 
 ## Música de fundo
-- `musica-fundo-mcg.mp3` (52 s): original da MCG, gerada por `musica-fundo-mcg.py`; não tem direitos de terceiros. Versão 2, pedida por ele («um pouco mais alta, mais emoção e confiança»): cordas, melodia lenta e crescendo dos 6 aos 28 s, a resolver no fim.
+- `musica-fundo-mcg.mp3` (22 s): original da MCG, gerada por `musica-fundo-mcg.py`; não tem direitos de terceiros. Versão 3, pedida por ele («som mais vibrante, com mais energia e confiança»): 120 bpm, pulsação suave, cordas em staccato, piano e melodia a crescer; oito acordes de 2 s e, aos 16 s, o acorde final, que fica a soar.
 - Junta-se só na montagem, nunca no HeyGen.
-- Início da música no segundo 0 do vídeo; a voz entra cerca de 0,6 s depois.
-- Volume: volume médio da música cerca de 11 a 12 dB abaixo do volume médio da voz (medir os dois com `volumedetect` e ajustar). Não baixar mais do que isto sem ele pedir.
-- A música continua por baixo do cartão final e sai em fundo decrescente de 2 a 3 s. Limitador no fim, para não distorcer.
+- Início da música no segundo 0 do vídeo; a voz entra 0,6 s depois e acaba por volta dos 17,4 s, já sobre o acorde final.
+- Volume: volume médio da música cerca de 11 dB abaixo do volume médio da voz (medir com `volumedetect`). Não baixar mais do que isto sem ele pedir. Limitador no fim.
+- FIM: ele não quer som a continuar depois de o vídeo acabar nem depois de a voz acabar sem imagem que o justifique. A música acaba com o vídeo: fundo decrescente de cerca de 1,2 s a terminar exatamente no último fotograma. Se o cartão final durar mais do que o acorde final, encurtar o cartão em vez de esticar a música.
 - Conferir que nenhuma palavra fica tapada; guardar também a versão sem música.
