@@ -24,3 +24,4 @@
 - mixkit-31.mp3 · 2026-12-23 · 2026-12-28-1800-pensao-depois-dos-18.mp4
 - mixkit-32.mp3 · 2026-12-23 · 2026-12-29-1800-viacao-tres-anos.mp4
 - mixkit-684.mp3 · 2026-12-23 · 2026-12-30-1800-arguido-silencio.mp4
+- mixkit-34.mp3 · 2026-12-24 · 2026-12-24-1330-jn-fraude-bancaria.mp4
