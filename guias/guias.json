@@ -59,6 +59,18 @@
     "pdf": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf"
   },
   {
+    "palavra": "FRAUDE",
+    "aceita": [
+      "fraude bancaria",
+      "guia fraude"
+    ],
+    "titulo": "Fraude bancária: o que fazer, passo a passo",
+    "ficheiro": "guias/fraude-bancaria.pdf",
+    "link": "https://mcgadvogado.pt/guias/fraude-bancaria.html",
+    "ativo": true,
+    "pdf": "https://mcgadvogado.pt/guias/fraude-bancaria.pdf"
+  },
+  {
     "palavra": "CONSULTA",
     "aceita": [
       "guia consulta",
