@@ -204,7 +204,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «5.000 € por ano.» + site + contactos.
 - Hashtags: #advogadopessoal #família #empresários · Comentário: «Para si, o que pesa mais num advogado: estar contactável ou conhecer o seu caso?»
 
-### 23. [ ] qui 24 dez · IMAGEM · O ESCRITÓRIO — «Cada cliente, pelo nome.» (era «Véspera de Natal»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
+### 23. [x] 2026-12-24 agenda/2026-12-24-1000-como-trabalhamos-cada-cliente-pelo-nome.json · qui 24 dez · IMAGEM · O ESCRITÓRIO — «Cada cliente, pelo nome.» (era «Véspera de Natal»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
 - Foto: senhora em casa, ambiente sereno, sem decoração de Natal. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Esteja onde estiver, estamos ao seu lado.» (sem horário especial nem promessas).
 - Hashtags: #advogado #atendimento #família · Comentário: «Prefere tratar dos seus assuntos por telefone, por mensagem ou em pessoa?»
 
