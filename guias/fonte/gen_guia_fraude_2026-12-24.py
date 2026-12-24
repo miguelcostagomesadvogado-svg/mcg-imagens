@@ -27,7 +27,7 @@ G = dict(
    ("O banco só pode adiar num caso", "Tem de ter motivos razoáveis para suspeitar de fraude do próprio cliente e de o comunicar por escrito às autoridades judiciárias. Fora disso, o atraso obriga‑o a pagar juros de mora agravados."),
    ("É o banco que tem de provar", "Negada a autorização, cabe ao banco provar que a operação foi autenticada e registada e que não houve avaria. O simples registo do uso do cartão ou dos códigos não chega, só por si, para provar que a autorizou ou que agiu com negligência grosseira."),
    ("Saiba o que pode ficar a seu cargo", "Com o cartão perdido ou furtado, o cliente pode ter de suportar até 50 euros. A negligência grosseira pode deixar‑lhe perdas maiores. É neste ponto que o banco e o cliente costumam discordar."),
-   ("Atenção ao prazo de 13 meses", "O aviso ao banco faz‑se logo que dá pelo movimento e, no máximo, até 13 meses depois da data do débito. Confira os extratos com regularidade."),
+   ("Não deixe passar tempo", "Avise o banco logo que dê pelo movimento. A lei fixa ainda um limite máximo de 13 meses a contar da data do débito, mas esperar só o prejudica. Confira os extratos com regularidade."),
    ("Foi o próprio a fazer a transferência, enganado?", "Estas regras valem para movimentos que não autorizou. Quando é o cliente a dar a ordem, convencido por um burlão, a análise é diferente e depende do que aconteceu. Em qualquer dos casos, apresente queixa às autoridades e guarde o comprovativo."),
   ],
   cx=["Extratos com os movimentos", "Data e hora do aviso ao banco", "Comprovativo ou referência do aviso", "Mensagens e e‑mails suspeitos",
