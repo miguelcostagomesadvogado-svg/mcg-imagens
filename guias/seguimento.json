@@ -1,0 +1,17 @@
+{
+  "_nota": "Seguimento dos guias (Dr. Miguel, 24 dez. 2026). DESLIGADO até ele aprovar os textos: só então passar \"ativo\" a true. Nada corre antes de \"inicio\". A Meta só deixa enviar UMA mensagem privada por comentário, por isso: (1) \"pergunta\" entra na mensagem privada do guia; (2) \"dias\" depois, sai UMA resposta pública no comentário de quem pediu o guia e não voltou a escrever. \"desde\": primeiro dia de guias enviados que recebem a resposta pública. Ver publicar/publicar.py (seguimento_guias) e guias/LEIA-ME.md.",
+  "ativo": false,
+  "inicio": "2026-12-26",
+  "desde": "2026-12-24",
+  "dias": 2,
+  "max_dias": 6,
+  "horas": [9, 21],
+  "max_por_ciclo": 5,
+  "excluir": ["FERRAMENTAS", "BOM NATAL"],
+  "pergunta": "Depois de ler o guia, se quiser, responda a esta mensagem e diga-me qual é a sua situação.",
+  "respostas_publicas": [
+    "Espero que o guia lhe tenha sido útil. Ficou com alguma dúvida depois de o ler?",
+    "Já teve oportunidade de ler o guia que lhe enviei por mensagem privada? Ficou alguma questão por esclarecer?",
+    "Conseguiu abrir o guia que lhe enviei? Se ficou alguma dúvida depois de o ler, diga."
+  ]
+}

@@ -399,6 +399,12 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
                "Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\n"
                "Miguel Costa Gomes · Advogado · C.P. 11209P\n"
                "Informação geral. Não dispensa a análise do caso concreto por um advogado.")
+    # Seguimento (Dr. Miguel, 24 dez. 2026): a mensagem do guia é a única privada que a Meta deixa enviar por
+    # comentário, por isso a pergunta à pessoa vai dentro dela. Só com guias/seguimento.json ativo.
+    seg = _seguimento_cfg()
+    if seg and (seg.get("pergunta") or "").strip() and not g.get("privado") and g["palavra"] not in seg.get("excluir", []):
+        privado = privado.replace("\n\nSe o guia lhe for útil", f"\n\n{seg['pergunta'].strip()}\n\nSe o guia lhe for útil", 1)
+        reg["pergunta"] = True
     if g.get("privado"):  # texto próprio do guia (ex.: FERRAMENTAS e BOM NATAL, em «tu», Dr. Miguel, 23 dez. 2026)
         privado = g["privado"].replace("{link}", link)
     destino = json.dumps({"comment_id": item[0]})
@@ -428,6 +434,106 @@ def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
     with open(os.path.join(COMENT, pasta, f"{rede}-{item[0]}.json"), "w", encoding="utf-8") as f:
         json.dump(reg, f, ensure_ascii=False, indent=2)
     print(f"Guia {g['palavra']} ({rede} {item[0]}): privado {reg.get('privado') or 'NÃO'} | resposta pública {'sim' if reg.get('resposta_id') else 'NÃO'}")
+
+
+# ---------- seguimento dos guias (decisão do Dr. Miguel de 24 dez. 2026) ----------
+# Objetivo: quem recebeu um guia e não voltou a escrever tem um segundo contacto, dois dias depois.
+# LIMITE DA META: por cada comentário só se pode enviar UMA mensagem privada (a do guia). Uma segunda só é
+# possível se a pessoa responder, e nas 24 horas seguintes. Por isso o seguimento tem duas partes:
+#   1) «pergunta»: frase acrescentada à mensagem privada do guia, para a pessoa responder (ver enviar_guia);
+#   2) «respostas_publicas»: «dias» depois do envio, UMA resposta pública curta no comentário de quem pediu o
+#      guia, se ninguém voltou a escrever nesse fio. Vale para os guias enviados a partir de «desde».
+# Tudo em guias/seguimento.json. Só corre com "ativo": true (o Dr. Miguel aprova primeiro os textos) e nunca
+# antes de «inicio». Não toca nos guias com texto próprio (FERRAMENTAS, BOM NATAL) nem nos de «excluir».
+def _seguimento_cfg():
+    try:
+        with open(os.path.join(GUIAS, "seguimento.json"), encoding="utf-8") as f:
+            cfg = json.load(f)
+        if not cfg.get("ativo") or agora().date() < dt.date.fromisoformat(cfg["inicio"]):
+            return None
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    return cfg
+
+
+def _hora_meta(txt):
+    return dt.datetime.fromisoformat(txt.replace("Z", "+00:00").replace("+0000", "+00:00")).astimezone(LX)
+
+
+def seguimento_guias(so_ver=False):
+    """Segunda resposta pública a quem recebeu um guia há «dias» dias e não voltou a escrever. Uma só por pedido.
+    so_ver=True: só mostra o que seria enviado, sem publicar nada."""
+    cfg = _seguimento_cfg()
+    textos = [t.strip() for t in (cfg or {}).get("respostas_publicas", []) if (t or "").strip()]
+    if not cfg or not textos:
+        if so_ver:
+            print("Seguimento dos guias: desligado (guias/seguimento.json sem \"ativo\": true, antes de «inicio» ou sem textos).")
+        return 0
+    n = agora()
+    h0, h1 = (list(cfg.get("horas") or []) + [9, 21])[:2]
+    if not so_ver and not (h0 <= n.hour < h1):  # nada de notificações de noite
+        return 0
+    try:
+        desde = dt.date.fromisoformat(cfg.get("desde") or cfg["inicio"])
+    except ValueError:
+        return 0
+    dias, max_dias = float(cfg.get("dias", 2)), float(cfg.get("max_dias", 6))
+    excluir, limite = set(cfg.get("excluir", [])), int(cfg.get("max_por_ciclo", 5))
+    try:
+        proprios = {g["palavra"] for g in json.load(open(os.path.join(GUIAS, "guias.json"), encoding="utf-8")) if g.get("privado")}
+    except (OSError, ValueError, KeyError):
+        proprios = set()
+    candidatos = []
+    for caminho in glob.glob(os.path.join(COMENT, "guias-enviados", "*.json")):
+        try:
+            with open(caminho, encoding="utf-8") as f:
+                r = json.load(f)
+            enviado = dt.datetime.strptime(r["tratado_em"], "%Y-%m-%d %H:%M").replace(tzinfo=LX)
+        except (OSError, ValueError, KeyError):
+            continue
+        if r.get("privado") != "enviado" or r.get("seguimento") or r.get("guia") in (excluir | proprios):
+            continue
+        idade = (n - enviado).total_seconds() / 86400
+        if enviado.date() < desde or idade < dias or idade > max_dias:
+            continue
+        candidatos.append((enviado, caminho, r))
+    feitos = 0
+    for enviado, caminho, r in sorted(candidatos, key=lambda x: x[0]):
+        if feitos >= limite:
+            break
+        rede, cid = r.get("rede"), r.get("comentario_id")
+        alvo = r.get("alvo") or cid
+        try:  # a pessoa (ou outra) voltou a escrever no fio depois do guia? Então segue o circuito normal dos comentários.
+            if rede == "instagram":
+                fio = pedido("GET", f"{alvo}/replies", {"fields": "id,username,timestamp", "limit": "50"}).get("data", [])
+                outros = [x for x in fio if x.get("username") != "mcg.advogado" and _hora_meta(x["timestamp"]) > enviado]
+            else:
+                fio = pedido("GET", f"{alvo}/comments", {"fields": "id,from,created_time", "limit": "50"}).get("data", [])
+                outros = [x for x in fio if (x.get("from") or {}).get("id") != PAGE and _hora_meta(x["created_time"]) > enviado]
+            if outros:
+                r["seguimento"] = {"estado": "dispensado", "motivo": "voltaram a escrever no fio", "quando": f"{n:%Y-%m-%d %H:%M}"}
+            else:
+                texto = textos[sum(map(ord, str(cid))) % len(textos)]
+                if so_ver:
+                    print(f"Seguimento (só ver) {rede} {cid} | guia {r.get('guia')} de {r['tratado_em']} | «{texto}»")
+                    feitos += 1
+                    continue
+                ponto = f"{cid}/replies" if rede == "instagram" else f"{cid}/comments"
+                rid = pedido("POST", ponto, {"message": texto}).get("id")
+                r["seguimento"] = {"estado": "enviado", "quando": f"{n:%Y-%m-%d %H:%M}", "id": rid, "texto": texto}
+                feitos += 1
+                print(f"Seguimento do guia {r.get('guia')} ({rede} {cid}): resposta pública publicada")
+        except ErroMeta as e:
+            r["seguimento_erros"] = int(r.get("seguimento_erros", 0)) + 1
+            r["seguimento_erro"] = str(e)[:300]
+            if r["seguimento_erros"] >= 2:  # comentário apagado ou recusado pela Meta: não insiste
+                r["seguimento"] = {"estado": "erro", "quando": f"{n:%Y-%m-%d %H:%M}"}
+            print(f"Seguimento do guia ({rede} {cid}): erro {e}")
+        if so_ver:
+            continue
+        with open(caminho, "w", encoding="utf-8") as f:
+            json.dump(r, f, ensure_ascii=False, indent=2)
+    return feitos
 
 
 def _limpar_txt(t):
@@ -856,6 +962,10 @@ def main():
     if modo == "comentarios":
         responder_aprovadas()
         recolher_comentarios(forcar=True)
+        seguimento_guias()
+        return
+    if modo == "seguimento":  # só mostra o que o seguimento dos guias enviaria; não publica nada
+        seguimento_guias(so_ver=True)
         return
     # Se a ligação à Meta falhar, não mexe na agenda (as peças não contam tentativas).
     try:
@@ -1011,7 +1121,7 @@ def main():
         metricas_reels_teste()
     except Exception as e:  # as métricas nunca podem travar a publicação
         print(f"Métricas dos Reels de teste: erro {e}")
-    for func in (responder_aprovadas, recolher_comentarios):
+    for func in (responder_aprovadas, recolher_comentarios, seguimento_guias):
         try:
             func()
         except Exception as e:  # os comentários nunca podem travar a publicação
