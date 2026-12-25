@@ -236,3 +236,6 @@ Outras não usadas deste dia: ct-sp-escritorio.jpg (photo-1726860770564, senhora
 
 ## 2026-12-24 (Como trabalhamos 10h00 · O Escritório, «Cada cliente, pelo nome.», imagem única, guia CONSULTA; Unsplash em baixo, usada foto já descarregada e nunca publicada)
 ct-essential-sofa-cinzento.jpg (photo-1792489067838: senhora de cabelo castanho comprido, blusa castanha sem mangas e calças brancas, sentada num sofá cinzento com almofada cor de laranja, a olhar para a câmara; não voltar a usar esta modelo; ct-premium-escritorio-claro.jpg e ct-premium-escritorio-b.jpg são da mesma sessão, confirmar se é a mesma senhora antes de as usar).
+
+## 2026-12-25 (Unsplash em baixo: sem fotos novas; usadas fotos já descarregadas e nunca publicadas)
+- senhora-2.jpg (10h30 «recusar testemunhar contra o irmão»: senhora de cabelo comprido com o dedo nos lábios, fundo escuro; não voltar a usar); feriado-loja.jpg (capa e fecho do carrossel A «Bruna, salário mínimo e subsídios»: empregada de loja a arrumar camisas num varão; não voltar a usar); viacao-mulher-carro-telemovel.jpg (capa e fecho do carrossel B «Vanessa, perda total»: senhora de camisola preta junto à porta aberta do carro, a olhar para o telemóvel; não voltar a usar). viacao-mulher-chamada-carro.jpg não serve (pessoa de chapéu a comer junto a um carro).
