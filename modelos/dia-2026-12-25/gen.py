@@ -25,17 +25,17 @@ def recibo(op=1):
 WA='CONSULTA'; GA='«A sua consulta jurídica, passo a passo»'
 FA='feriado-loja.jpg'
 A=[]
-A.append(photo(FA,'center 25%')+guia(WA,100)+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">SALÁRIO MÍNIMO: 970 € APROVADOS</div><div class="lab">A HISTÓRIA DA BRUNA</div>
+A.append(photo(FA,'center 25%')+guia(WA,100)+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">SALÁRIO MÍNIMO: 970 € EM 2027</div><div class="lab">A HISTÓRIA DA BRUNA</div>
 <h1 style="font-size:58px">O patrão soma o subsídio de Natal <em>para chegar ao mínimo. Pode?</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
-A.append(recibo()+"""<div class="wrap"><div class="lab">PASSO 1 · O CONFLITO</div><h1>970 euros. <em>No papel.</em></h1>
-<p>O Governo aprovou o novo salário mínimo: 970&nbsp;€. A Bruna trabalha numa loja a tempo inteiro. No recibo, o ordenado base fica abaixo disso. <b>O resto são os duodécimos do subsídio de Natal.</b></p></div>""")
+A.append(recibo()+"""<div class="wrap"><div class="lab">PASSO 1 · O CONFLITO</div><h1>O mínimo. <em>No papel.</em></h1>
+<p>O salário mínimo é de 920&nbsp;€ e passa a 970&nbsp;€ em janeiro de 2027. A Bruna trabalha numa loja a tempo inteiro. No recibo, o ordenado base fica abaixo do mínimo. <b>O resto são os duodécimos do subsídio de Natal.</b></p></div>""")
 A.append(recibo()+"""<div class="wrap"><div class="lab">PASSO 2 · O ERRO</div><div class="bubble">“Somando tudo, já passa do mínimo. Está certo.”</div>
 <div class="x"><i>✖</i>É o que muita gente pensa.</div><p>Não está. <b>Há parcelas do recibo que não entram nesta conta.</b></p></div>""")
 A.append(recibo(.6)+"""<div class="wrap"><div class="lab">PASSO 3 · A REGRA</div><h1>Os subsídios <em>ficam de fora.</em></h1>
 <p>Para saber se recebe o salário mínimo, não contam os subsídios nem os prémios pagos de vez em quando ou relativos a mais de um mês. <b>É o caso dos subsídios de férias e de Natal, mesmo pagos mês a mês.</b></p><div class="law">Código do Trabalho · art. 274.º, n.º 4</div></div>""")
 A.append(recibo(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · ATENÇÃO</div><h1>Faça a conta <em>sem os subsídios.</em></h1>
-<div class="warn">Pegue no recibo. Some o ordenado base, as comissões e os prémios de produção. <b>Deixe de fora os subsídios de férias e de Natal.</b></div>
-<p>Se a soma der menos do que o salário mínimo, a empresa está a pagar abaixo do que a lei manda. Guarde os recibos.</p></div>""")
+<div class="warn">Pegue no recibo e tire os duodécimos dos subsídios de férias e de Natal. <b>Esses pagam-se além do salário mínimo, não dentro dele.</b></div>
+<p>Guarde os recibos de vencimento. É por eles que a conta se faz.</p></div>""")
 A.append(photo(FA,'center 25%')+"""<div class="bottom"><div class="lab">O DIREITO DA BRUNA</div>
 <h1 style="font-size:48px">Tinha direito ao salário mínimo por inteiro, <em>e aos subsídios por cima.</em></h1>"""+com(WA,GA)+CONTACT+FIM)
 for i,b in enumerate(A,1): P[f'1230-carrossel-{i}']=doc(CSS,b+hud(i,'TRABALHO')+FOOT)
