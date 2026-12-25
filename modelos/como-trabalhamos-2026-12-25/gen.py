@@ -7,7 +7,7 @@ from PIL import Image
 R='/home/claude/mcg-imagens'; F=R+'/fotos/'; OUT=R+'/2026-12-25/'; B='/home/claude/build/ct25/'
 os.makedirs(OUT,exist_ok=True); os.makedirs(B,exist_ok=True)
 PECAS={
- 'decisao':dict(foto='ct-sp-janela.jpg',left=60,top=0,width=960,selo='O ESCRITÓRIO',saida='1000-como-trabalhamos-1.jpg',btop=790,fade=66,
+ 'decisao':dict(foto='ct-premium-sentada-chamada.jpg',left=0,top=-250,width=1080,selo='O ESCRITÓRIO',saida='1000-como-trabalhamos-1.jpg',btop=790,fade=66,
   h1='Explicação clara,<br><em>decisão sua.</em>',
   p='<b>O seu caso, em linguagem simples.</b><br>As opções que tem e os riscos de cada uma.<br>Depois, quem decide é sempre você.',
   guia='CONSULTA'),
