@@ -33,9 +33,9 @@ A.append(recibo()+"""<div class="wrap"><div class="lab">PASSO 2 · O ERRO</div><
 <div class="x"><i>✖</i>É o que muita gente pensa.</div><p>Não está. <b>Há parcelas do recibo que não entram nesta conta.</b></p></div>""")
 A.append(recibo(.6)+"""<div class="wrap"><div class="lab">PASSO 3 · A REGRA</div><h1>Os subsídios <em>ficam de fora.</em></h1>
 <p>Para saber se recebe o salário mínimo, não contam os subsídios nem os prémios pagos de vez em quando ou relativos a mais de um mês. <b>É o caso dos subsídios de férias e de Natal, mesmo pagos mês a mês.</b></p><div class="law">Código do Trabalho · art. 274.º, n.º 4</div></div>""")
-A.append(recibo(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · ATENÇÃO</div><h1>Leia o recibo, <em>linha a linha.</em></h1>
-<div class="warn">Contam para o mínimo as comissões de vendas e os prémios de produção. <b>E a alimentação ou o alojamento dados pela empresa, dentro dos limites da lei.</b></div>
-<p>Guarde os recibos de vencimento. É por eles que a conta se faz.</p></div>""")
+A.append(recibo(.6)+"""<div class="wrap"><div class="lab">PASSO 4 · ATENÇÃO</div><h1>Faça a conta <em>sem os subsídios.</em></h1>
+<div class="warn">Pegue no recibo. Some o ordenado base, as comissões e os prémios de produção. <b>Deixe de fora os subsídios de férias e de Natal.</b></div>
+<p>Se a soma der menos do que o salário mínimo, a empresa está a pagar abaixo do que a lei manda. Guarde os recibos.</p></div>""")
 A.append(photo(FA,'center 25%')+"""<div class="bottom"><div class="lab">O DIREITO DA BRUNA</div>
 <h1 style="font-size:48px">Tinha direito ao salário mínimo por inteiro, <em>e aos subsídios por cima.</em></h1>"""+com(WA,GA)+CONTACT+FIM)
 for i,b in enumerate(A,1): P[f'1230-carrossel-{i}']=doc(CSS,b+hud(i,'TRABALHO')+FOOT)
