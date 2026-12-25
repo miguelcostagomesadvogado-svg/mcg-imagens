@@ -239,3 +239,6 @@ ct-essential-sofa-cinzento.jpg (photo-1792489067838: senhora de cabelo castanho 
 
 ## 2026-12-25 (Unsplash em baixo: sem fotos novas; usadas fotos já descarregadas e nunca publicadas)
 - senhora-2.jpg (10h30 «recusar testemunhar contra o irmão»: senhora de cabelo comprido com o dedo nos lábios, fundo escuro; não voltar a usar); feriado-loja.jpg (capa e fecho do carrossel A «Bruna, salário mínimo e subsídios»: empregada de loja a arrumar camisas num varão; não voltar a usar); viacao-mulher-carro-telemovel.jpg (capa e fecho do carrossel B «Vanessa, perda total»: senhora de camisola preta junto à porta aberta do carro, a olhar para o telemóvel; não voltar a usar). viacao-mulher-chamada-carro.jpg não serve (pessoa de chapéu a comer junto a um carro).
+
+## 2026-12-25 (Como trabalhamos 10h00 · O Escritório, «Explicação clara, decisão sua.», imagem única, guia CONSULTA; Unsplash em baixo, usada foto já descarregada e nunca publicada)
+ct-sp-janela.jpg (photo-1726860771031: senhora de cabelo castanho com madeixas, fato azul-escuro e fio com coração, de perfil, a sorrir junto a uma janela; não voltar a usar esta modelo, que é a mesma de ct-sp-escritorio.jpg, photo-1726860770564).
