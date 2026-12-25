@@ -548,6 +548,33 @@ def _pendentes_do_fio(itens, eu):
     return [it for it in itens[ultimo_meu + 1:] if not it[2]]
 
 
+def diag_fontes_fb():
+    """Diagnóstico (25 dez. 2026): em que listas da Página aparecem as publicações recentes e quantos comentários têm.
+    Serve para encontrar publicações que o leitor de comentários não vê (ex.: Reel partilhado a partir do Instagram).
+    Não mostra nomes nem textos de comentários."""
+    lim = agora() - dt.timedelta(days=4)
+    for ponto, campos in ((f"{PAGE}/feed", "id,message,created_time,status_type,comments.limit(0).summary(true)"),
+                          (f"{PAGE}/published_posts", "id,message,created_time,status_type,comments.limit(0).summary(true)"),
+                          (f"{PAGE}/video_reels", "id,description,created_time,comments.limit(0).summary(true)"),
+                          (f"{PAGE}/videos", "id,description,created_time,comments.limit(0).summary(true)")):
+        try:
+            d = pedido("GET", ponto, {"fields": campos, "limit": "50"}).get("data", [])
+        except ErroMeta as e:
+            print(f"DIAG {ponto.split('/')[-1]}: ERRO {e}")
+            continue
+        print(f"DIAG {ponto.split('/')[-1]}: {len(d)} itens")
+        for x in d:
+            try:
+                if hora(x["created_time"]) < lim:
+                    continue
+            except Exception:
+                pass
+            t = (x.get("message") or x.get("description") or "").split("\n")[0][:45]
+            n = ((x.get("comments") or {}).get("summary") or {}).get("total_count")
+            print(f"DIAG   {x['id']} | {x.get('created_time','')[:16]} | {x.get('status_type','')} | coment={n} | {t}")
+
+
+
 def recolher_comentarios(forcar=False):
     os.makedirs(os.path.join(COMENT, "pendentes"), exist_ok=True)
     marca = os.path.join(COMENT, "ultima-recolha.txt")
@@ -958,6 +985,7 @@ def main():
         return
     if modo == "permissoes":
         ver_permissoes()
+        diag_fontes_fb()
         return
     if modo == "comentarios":
         responder_aprovadas()
