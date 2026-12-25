@@ -208,7 +208,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora em casa, ambiente sereno, sem decoração de Natal. Texto: «Cada cliente, pelo nome. Cada processo, ao pormenor. Esteja onde estiver, estamos ao seu lado.» (sem horário especial nem promessas).
 - Hashtags: #advogado #atendimento #família · Comentário: «Prefere tratar dos seus assuntos por telefone, por mensagem ou em pessoa?»
 
-### 24. [ ] sex 25 dez · IMAGEM · O ESCRITÓRIO — «Explicação clara, decisão sua.»
+### 24. [x] 2026-12-25 agenda/2026-12-25-1000-como-trabalhamos-explicacao-clara-decisao-sua.json · sex 25 dez · IMAGEM · O ESCRITÓRIO — «Explicação clara, decisão sua.» (guia CONSULTA; Unsplash em baixo, usada fotografia já descarregada e nunca publicada)
 - Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples: as opções que tem e os riscos de cada uma. Depois, quem decide é sempre você.»
 - Hashtags: #direitos #advogado #família · Comentário: «Já assinou algum documento sem o perceber bem? Sim ou não?»
 
