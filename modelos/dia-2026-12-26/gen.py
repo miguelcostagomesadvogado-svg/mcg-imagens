@@ -49,7 +49,7 @@ WB='EMIGRANTE'; GB='«Herdou em Portugal e vive no estrangeiro? O que fazer, pas
 FB='heranca-idosa-foto.jpg'
 TINT='<div style="position:absolute;inset:0;background:#1a3a7a;mix-blend-mode:color;z-index:1"></div><div style="position:absolute;inset:0;background:rgba(15,31,61,.35);z-index:1"></div>'
 Bq=[]
-Bq.append(photo(FB,'center 20%')+TINT+guia(WB,100)+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">HERANÇAS · AS REGRAS VÃO MUDAR</div><div class="lab">A HISTÓRIA DA CATARINA</div>
+Bq.append(photo(FB,'center 20%')+TINT+guia(WB,100)+"""<div class="bottom"><div class="sticker" style="margin-bottom:44px">HERANÇA DOS AVÓS · QUEM HERDA?</div><div class="lab">A HISTÓRIA DA CATARINA</div>
 <h1 style="font-size:58px">O pai morreu antes da avó. <em>Os netos herdam da avó?</em></h1><div class="swipe">DESLIZE ▶▶</div></div>""")
 Bq.append(arvore()+"""<div class="wrap"><div class="lab">PASSO 1 · O CONFLITO</div><h1>Uma casa, <em>dois tios.</em></h1>
 <p>A avó da Catarina morreu e deixou uma casa. O pai da Catarina, filho dela, tinha morrido anos antes. Ficaram dois tios. <b>A Catarina vive no estrangeiro e soube da partilha por uma prima.</b></p></div>""")
