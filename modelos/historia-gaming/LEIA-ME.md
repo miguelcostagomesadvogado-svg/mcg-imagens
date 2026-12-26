@@ -1,3 +1,5 @@
+> **MODELO VISUAL ANTIGO (26 dez. 2026):** serve só para a estrutura das histórias (6 diapositivos) e para a técnica. O desenho é agora o de `modelos/estilo-mcg/LEIA-ME.md` e `modelos/estilo-mcg/exemplos/`, por decisão do Dr. Miguel.
+
 # Modelo aprovado: "A história da Rita" (20 nov. 2026)
 
 O Dr. Miguel adorou este carrossel ("está tudo muito bem correlacionado") e pediu
