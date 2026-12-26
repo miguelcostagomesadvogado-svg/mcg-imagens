@@ -22,7 +22,7 @@ G = dict(
    ("Para ter ações em tribunal incluídas", "<b>Personal Lawyer Super Premium, 5.000&nbsp;€ por ano:</b> até quatro horas por mês, contacto direto nos dias úteis e quatro ações por ano para o agregado familiar, uma por trimestre, a partir do 4.º mês. Ficam de fora as cobranças de dívidas e a parte dos honorários que dependa do resultado."),
    ("Vive no estrangeiro?", "O Premium e o Super Premium têm versão <b>Emigrantes</b>, pelo mesmo valor, com representação fiscal em Portugal. O Super Premium Emigrantes junta a representação global e as deslocações em sua representação."),
    ("Nenhum lhe serve?", "O <b>Tailor‑Made</b> é uma proposta à medida do que precisa, sem valor mínimo."),
-   ("O que deve saber antes de assinar", "O contrato é anual e renova‑se sozinho, com atualização pela inflação. Para não renovar, basta uma carta registada até 60 dias antes do fim do período. Se for celebrado à distância, tem 14 dias para desistir. Os pacotes dão ainda uma redução de 10 a 40&nbsp;% nos honorários fixos de outras ações, a partir do 4.º mês e só em assuntos novos."),
+   ("O que deve saber antes de assinar", "O contrato é anual e renova‑se sozinho, com atualização pela inflação. Para não renovar, basta uma carta registada até 60 dias antes do fim do período. Os pacotes dão ainda uma redução de 10 a 40&nbsp;% nos honorários fixos de outras ações, a partir do 4.º mês e só em assuntos novos."),
   ],
   cx=["Tenho dúvidas várias vezes por ano?", "Recebo cartas ou contratos para analisar?", "Preciso de traduções com regularidade?", "Prevejo ter de ir a tribunal?",
       "É só para mim ou para a família?", "Vivo em Portugal ou no estrangeiro?", "Tenho assuntos nas Finanças?", "Prefiro pagar por ano ou por mês?"])
