@@ -251,3 +251,4 @@ Capa do n.º 4, do tipo (b): semanal-n4-senhora-banco.jpg (photo-1780387477222, 
 
 ## 2026-12-26 (Como trabalhamos 11h00 · Avenças 7/8, Personal Lawyer Super Premium Emigrantes, carrossel, guia AVENÇA; Unsplash em baixo, usada foto já descarregada e nunca publicada)
 ct-sp-f4-16.jpg (photo-1733146670084, capa: pai, mãe, rapaz e rapariga de branco à porta de casa; n.º 1 da lista de 23 dez.; não voltar a usar esta família); miguel-oficial-secretaria.jpg no fecho.
+Capa refeita a 26 dez. a pedido do Dr. Miguel («o fundo está errado, tem de ser algo alusivo ao estrangeiro»): ct-paris-10.jpg (photo-1570097703229, Torre Eiffel e Sena; não voltar a usar) ao lado da família, em duas fotografias separadas por filete dourado. Não usadas, disponíveis: ct-paris-2, 3, 4, 5, 6, 7, 8, 9 e 11.jpg (Torre Eiffel); ct-paris-1.jpg (turistas no Arco do Triunfo).

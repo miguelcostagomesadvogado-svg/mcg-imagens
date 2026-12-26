@@ -56,7 +56,10 @@ SEAL = '<div class="seal"><div class="s1">COMO TRABALHAMOS</div><div class="s2">
 def ul(items): return '<ul>' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
 S = []
 # 1. Capa: a família à vista, texto por baixo
-S.append(f"""<img src="file://{F}{CAPA}" style="position:absolute;{CAPA_CSS}">
+# (26 dez., a pedido do Dr. Miguel: alusão ao estrangeiro. Duas fotografias separadas por filete dourado, Paris e a família; nunca montar a família no cenário.)
+S.append(f"""<div style="position:absolute;left:0;top:0;width:436px;height:900px;overflow:hidden;background:#0f1f3d"><img src="file://{F}ct-paris-10.jpg" style="position:absolute;left:-14px;top:96px;height:780px;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 9%)"></div>
+<div style="position:absolute;left:444px;top:0;width:636px;height:900px;overflow:hidden"><img src="file://{F}{CAPA}" style="position:absolute;left:-268px;top:-290px;width:1080px"></div>
+<div style="position:absolute;left:436px;top:0;width:8px;height:900px;background:#e3c167"></div>
 <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,31,61,.96) 0%,rgba(15,31,61,.86) 8%,rgba(15,31,61,0) 14%,rgba(15,31,61,0) 55%,rgba(15,31,61,.92) 61%,#0f1f3d 65%)"></div>
 <div class="bottom" style="bottom:112px"><div class="guia">COM GUIA · comente AVENÇA</div>
 <h1 style="font-size:62px;line-height:1.08;color:#e3c167">Personal Lawyer<br>Super Premium Emigrantes</h1>
