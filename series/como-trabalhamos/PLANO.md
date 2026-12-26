@@ -212,7 +212,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Foto: senhora a conversar ao telefone junto à janela, luz de inverno. Texto: «Explicamos o seu caso em linguagem simples: as opções que tem e os riscos de cada uma. Depois, quem decide é sempre você.»
 - Hashtags: #direitos #advogado #família · Comentário: «Já assinou algum documento sem o perceber bem? Sim ou não?»
 
-### 25. [ ] sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes (reescrita a 23 dez. 2026 na linha da regra 12)
+### 25. [x] 2026-12-26 agenda/2026-12-26-1100-como-trabalhamos-personal-lawyer-super-premium-emigrantes.json · sáb 26 dez · CARROSSEL · AVENÇAS 7/8 — Personal Lawyer Super Premium Emigrantes (guia AVENÇA; valores confirmados no site a 26 dez.; reescrita a 23 dez. 2026 na linha da regra 12)
 - S1 (foto: família portuguesa a viver fora, como na regra das fotografias de família, tranquila, em casa ou num jardim; ambiente fora de Portugal mas sem país identificável; sem elementos festivos): «**Personal Lawyer Super Premium Emigrantes.** O seu advogado em Portugal já conhece a sua família e o que cá tem.»
 - S2 (O QUE É): «Um advogado em Portugal, ao seu lado todos os dias.» Já conhece a sua família, a casa, os negócios e os investimentos que cá tem.
 - S3 (ADVOCACIA PREVENTIVA): «Antecipar os problemas, antes de existirem.» Quem vive fora costuma saber dos problemas tarde. Aqui, há quem os veja a tempo e lhe indique o caminho.

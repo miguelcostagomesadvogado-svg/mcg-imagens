@@ -248,3 +248,6 @@ Capa do n.º 4, do tipo (b): semanal-n4-senhora-banco.jpg (photo-1780387477222, 
 
 ## 2026-12-26 (Unsplash em baixo: sem fotos novas; usadas fotos já descarregadas e nunca publicadas)
 - prenda-mulher-caixa-escura.jpg (10h30 «descontar prendas na pensão»: mãos de senhora com um embrulho de papel pardo; não voltar a usar); queixa-mulher-passeio-noite.jpg (capa e fecho do carrossel A «Joana, burla e indemnização»: senhora de casaco vermelho num passeio, à noite; não voltar a usar); heranca-idosa-foto.jpg (capa e fecho do carrossel B «Catarina, netos e herança da avó»: avó de óculos a mostrar um retrato antigo, tingida de azul-marinho; não voltar a usar).
+
+## 2026-12-26 (Como trabalhamos 11h00 · Avenças 7/8, Personal Lawyer Super Premium Emigrantes, carrossel, guia AVENÇA; Unsplash em baixo, usada foto já descarregada e nunca publicada)
+ct-sp-f4-16.jpg (photo-1733146670084, capa: pai, mãe, rapaz e rapariga de branco à porta de casa; n.º 1 da lista de 23 dez.; não voltar a usar esta família); miguel-oficial-secretaria.jpg no fecho.
