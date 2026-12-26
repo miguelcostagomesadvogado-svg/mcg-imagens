@@ -256,3 +256,111 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 ### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
 - Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial) ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Continuamos ao seu lado, esteja onde estiver.»
 - Hashtags: #advogado #direitos #contencioso · Comentário: «O que mais valoriza num advogado? Numa palavra.»
+
+> Entradas 31 a 44 acrescentadas a 26 dez. 2026. Cada uma indica o guia (regra do `agenda/README.md`): etiqueta na capa, 2.ª linha da legenda, apelo final e primeiro comentário. A pergunta de «Comentário» serve se o guia não estiver ativo no dia. As regras jurídicas estão em termos gerais: número de artigo só depois de confirmado no dia (regra 7).
+
+### 31. [ ] sex 1 jan · IMAGEM · O ESCRITÓRIO — «O mesmo advogado, do princípio ao fim.» (guia CONSULTA)
+- Foto: senhora a conversar numa secretária, ambiente sereno; sem nada que aluda à passagem de ano. Texto: «Quem o ouve no primeiro contacto é quem estuda o seu caso, escreve as peças e vai consigo a tribunal. Não precisa de contar tudo de novo a cada passo.»
+- Hashtags: #advogado #atendimento #direitos · Comentário: «Já teve de explicar o mesmo problema a várias pessoas? Sim ou não?»
+
+### 32. [ ] sáb 2 jan · CARROSSEL · AVENÇAS — «Um ano com um advogado ao lado» (guia AVENÇA; linha da regra 12; sem casos reais: situações do dia a dia, ditas como exemplos)
+- S1 (foto: senhora em casa, ao portátil, tranquila): «Um ano com um advogado ao lado. **O que muda no dia a dia.**»
+- S2 (ANTES DE ASSINAR): Chega um contrato. Antes de assinar, há quem o leia consigo.
+- S3 (QUANDO CHEGA UMA CARTA): Finanças, seguradora, senhorio, outros. Percebe o que diz e o que tem de fazer.
+- S4 (ANTES DE DECIDIR): Um negócio, uma casa, uma mudança de emprego. Pergunta primeiro, decide depois.
+- S5 (ÀS CLARAS · O que convém saber): Cada pacote tem o seu número de questões, horas ou documentos. Contrato anual, com renovação automática. Nenhum pacote inclui heranças.
+- S6 (fecho): site + contactos.
+- Hashtags: #avença #apoiojurídico #contratos · Comentário: «Qual foi o último contrato que assinou? Telefone, casa, trabalho ou outro?»
+
+### 33. [ ] dom 3 jan · CARROSSEL · ÁREAS — Divórcio (guia DIVÓRCIO)
+- S1 (foto: senhora pensativa à janela, sem rir): «Divórcio. **Por onde se começa.**»
+- S2: Há dois caminhos: por acordo, na conservatória ou no tribunal, ou sem acordo, no tribunal. O primeiro passo é perceber em qual está.
+- S3: O que é preciso decidir: filhos, casa, pensão de alimentos, bens e dívidas, outros.
+- S4: O que reunir: certidão de casamento, certidões de nascimento dos filhos, documentos da casa, créditos e contas.
+- S5: Escrevemos o acordo consigo, ponto por ponto, para que não fiquem dúvidas depois de assinado.
+- S6 (fecho): contactos.
+- Hashtags: #divórcio #direitodafamília #separação · Comentário: «Num divórcio, o que custa mais a decidir: a casa, as contas ou os horários dos filhos?»
+
+### 34. [ ] seg 4 jan · CARROSSEL · CONSULTA JURÍDICA — «O que vem escrito no parecer» (guia CONSULTA; destaque ao parecer prévio escrito, como pediu o Dr. Miguel a 25 dez.)
+- S1 (foto: senhora a ler um documento à mesa, com calma): «A sua consulta começa por escrito. **O que encontra no parecer.**»
+- S2: 1. Os factos, como os percebemos. Se algo não estiver certo, corrige-se logo.
+- S3: 2. A resposta à sua pergunta, em linguagem simples.
+- S4: 3. Os caminhos possíveis, com os riscos e os custos de cada um.
+- S5: 4. O passo seguinte e os prazos a respeitar. Só então, e se achar necessário, falamos.
+- S6 (fecho): «100 €. Se decidir avançar, são descontados nos honorários.» + contactos.
+- Hashtags: #parecerjurídico #consultajurídica #direitos · Comentário: «Já saiu de uma conversa sem saber ao certo o que fazer a seguir? Sim ou não?»
+
+### 35. [ ] ter 5 jan · CARROSSEL · ÁREAS — A alta da seguradora (acidentes de trabalho, ângulo novo face à entrada 3; guia ACIDENTE)
+- S1 (foto: trabalhadora com dores no ombro ou nas costas, ar sério): «Teve alta e continua com dores. **Como trabalhamos consigo.**»
+- S2: Lemos o boletim de alta: a data, as lesões e a incapacidade que a seguradora indicou.
+- S3: Vemos o que falta provar: exames, relatórios do seu médico, tratamentos que fez.
+- S4: Explicamos a fase no tribunal do trabalho: o exame médico, a tentativa de conciliação e, se não concordar com o resultado, a junta médica.
+- S5: Fazemos as contas consigo: retribuição, incapacidade e despesas. Não assine sem perceber o que está a aceitar.
+- S6 (fecho): contactos.
+- Hashtags: #acidentedetrabalho #juntamédica #incapacidade · Comentário: «Guardou o boletim de alta da seguradora? Sim ou não?» (respeitar o regime: tribunal do trabalho, sem negociação livre com a seguradora)
+
+### 36. [ ] qua 6 jan · IMAGEM · AVENÇAS — «E se eu não usar tudo?» (guia AVENÇA)
+- Foto: senhora ao telemóvel no sofá, a sorrir. Texto: «No Essential e no Essential Plus Videoconferência, as consultas escritas que não usar acumulam até três. Nos pacotes por horas, as horas não passam para o mês seguinte.» (confirmar no site, no dia)
+- Hashtags: #avença #consultajurídica #advogado · Comentário: «Costuma deixar as dúvidas para depois ou trata logo delas?»
+
+### 37. [ ] qui 7 jan · CARROSSEL · ÁREAS — Pensão de alimentos (guia PENSÃO)
+- S1 (foto: mãe a fazer contas à mesa, com caderno, ar concentrado): «Pensão de alimentos em falta. **Como trabalhamos.**»
+- S2: Começamos pelo que está escrito: o acordo ou a sentença, o valor, o dia do pagamento e a atualização anual.
+- S3: Fazemos o mapa: mês a mês, o que foi pago, o que falta e o que nunca foi atualizado.
+- S4: O que reunir: acordo ou sentença, extratos bancários, despesas de saúde e de escola com recibo.
+- S5: Explicamos os caminhos: pedir o cumprimento no tribunal, cobrar os valores em falta ou alterar o valor, se a vida mudou.
+- S6 (fecho): contactos.
+- Hashtags: #pensãodealimentos #filhos #direitodafamília · Comentário: «As despesas de escola devem ser sempre divididas ao meio? Sim ou não?»
+
+### 38. [ ] sex 8 jan · IMAGEM · O ESCRITÓRIO — «O que nos conta fica connosco.» (sigilo profissional; guia CONSULTA)
+- Foto: senhora em conversa reservada, luz suave. Texto: «O sigilo profissional começa no primeiro contacto, mesmo que não venha a ser nosso cliente. Pode falar à vontade: é assim que se percebe um caso.»
+- Hashtags: #sigiloprofissional #advogado #confiança · Comentário: «Sabia que o sigilo começa logo na primeira conversa? Sim ou não?»
+
+### 39. [ ] sáb 9 jan · CARROSSEL · AVENÇAS — Para quem tem um negócio (guia AVENÇA; linha da regra 12)
+- S1 (foto: empresária na sua loja ou atelier, sem marcas): «Tem um negócio. **E um advogado que o conhece?**»
+- S2 (CONTRATOS): Fornecedores, clientes, arrendamento da loja. Lidos antes de assinar.
+- S3 (PESSOAS): Contratar, mudar horários, terminar um contrato. Primeiro percebe as regras, depois decide.
+- S4 (PREVENIR): Ver onde podem nascer os problemas e indicar o caminho, para que nem cheguem a existir.
+- S5 (ÀS CLARAS · O que convém saber): Personal Lawyer Premium, 1.200 € por ano ou 12 prestações de 130 €; Personal Lawyer Super Premium, 5.000 € por ano, sem cobrança de dívidas; Tailor-Made, sob proposta.
+- S6 (fecho): site + contactos.
+- Hashtags: #empresários #avença #contratos · Comentário: «Qual é o contrato que mais dores de cabeça dá num negócio?»
+
+### 40. [ ] dom 10 jan · CARROSSEL · ÁREAS — Representação fiscal e Finanças para quem vive fora (guia ESTRANGEIRO)
+- S1 (foto: senhora a abrir correio num apartamento, sem país identificável): «Vive fora e as Finanças escrevem para Portugal. **Como trabalhamos.**»
+- S2: Primeiro vemos a sua situação: a morada que consta nas Finanças, os bens que tem cá e se precisa de representante fiscal.
+- S3: O que reunir: documento de identificação, comprovativo da morada no estrangeiro, cadernetas prediais, cartas das Finanças.
+- S4: Tratamos das notificações: o que dizem, que prazo dão e o que se pode responder.
+- S5: Tudo à distância: videochamada, documentos por e-mail ou WhatsApp e procuração.
+- S6 (fecho): contactos. (não incluímos a declaração de IRS; no dia, confirmar em termos gerais quando é obrigatório ter representante fiscal, e na dúvida não o afirmar)
+- Hashtags: #representaçãofiscal #emigrantes #finanças · Comentário: «A morada que tem nas Finanças é a atual? Sim ou não?»
+
+### 41. [ ] seg 11 jan · CARROSSEL · CONSULTA JURÍDICA — «Como contar o seu caso em cinco linhas» (guia CONSULTA)
+- S1 (foto: senhora a escrever no telemóvel, concentrada): «Como contar o seu caso. **Cinco linhas chegam.**»
+- S2: 1. Quem: as pessoas ou empresas envolvidas. 2. O quê: o que aconteceu, sem rodeios.
+- S3: 3. Quando: as datas que contam, mesmo aproximadas.
+- S4: 4. Papéis: o que tem por escrito e o que assinou.
+- S5: 5. O que quer saber: uma pergunta clara ajuda a dar uma resposta clara.
+- S6 (fecho): «Se recebeu uma carta com prazo, comece por aí.» + contactos.
+- Hashtags: #consultajurídica #direitos #advogado · Comentário: «O que é mais difícil: explicar o problema ou encontrar os papéis?»
+
+### 42. [ ] ter 12 jan · CARROSSEL · ÁREAS — Vítima de crime (ângulo novo face à entrada 26; guia: ver se já há um próprio, senão CONSULTA)
+- S1 (foto: senhora séria, em casa, luz de fim de tarde; sem violência nem etnia associada): «Foi vítima de um crime. **Como trabalhamos consigo.**»
+- S2: Ouvimos com calma e no seu ritmo. A segurança vem primeiro: em perigo imediato, 112.
+- S3: Explicamos a queixa: onde se apresenta, o que deve dizer e o prazo que pode existir.
+- S4: O que guardar: mensagens, fotografias, relatórios médicos, nomes de testemunhas.
+- S5: Pode ter um papel ativo no processo e pedir uma indemnização. Explicamos como e quando.
+- S6 (fecho): contactos.
+- Hashtags: #vítimas #queixacrime #direitopenal · Comentário: «Sabe a diferença entre queixa e denúncia? Sim ou não?»
+
+### 43. [ ] qua 13 jan · IMAGEM · O ESCRITÓRIO — «Honorários combinados antes de começar.» (guia CONSULTA)
+- Foto: senhora a ler uma proposta à mesa, descontraída. Texto: «Antes de qualquer trabalho, fica a saber o que vamos fazer e quanto custa. Dependem da complexidade e da fase do processo. Nada avança sem o seu acordo.»
+- Hashtags: #honorários #transparência #advogado · Comentário: «Costuma perguntar o preço logo no início ou só no fim?»
+
+### 44. [ ] qui 14 jan · CARROSSEL · AVENÇAS — «Avença ou consulta: qual a diferença?» (guia AVENÇA; informação objetiva, sem comparar valores nem dizer qual compensa)
+- S1 (foto: senhora a pensar, com caderno): «Avença ou consulta? **São duas formas de trabalhar.**»
+- S2 (CONSULTA JURÍDICA): Um assunto concreto. Análise dos documentos e parecer escrito. 100 €.
+- S3 (AVENÇA): Acompanhamento ao longo do ano, com um advogado que já o conhece. 8 pacotes.
+- S4 (QUANDO UMA, QUANDO OUTRA): Um problema que surgiu agora pede uma consulta. Dúvidas, contratos e papéis durante o ano são o terreno da avença.
+- S5 (ÀS CLARAS · O que convém saber): A avença é um contrato anual, com renovação automática. A redução nos honorários das ações vale a partir do 4.º mês, para assuntos surgidos depois da adesão.
+- S6 (fecho): site + contactos.
+- Hashtags: #avença #consultajurídica #apoiojurídico · Comentário: «Quantas vezes por ano precisa de perguntar alguma coisa a um advogado? Um número.»
