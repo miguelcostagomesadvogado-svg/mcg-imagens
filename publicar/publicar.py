@@ -350,6 +350,55 @@ def _ja_tratado(nome):
 GUIAS = _base("guias")
 
 
+def antigas():
+    """Publicações antigas com palavras próprias (comentarios/publicacoes-antigas.json, Dr. Miguel, 26 dez. 2026)."""
+    try:
+        with open(os.path.join(COMENT, "publicacoes-antigas.json"), encoding="utf-8") as f:
+            return json.load(f).get("publicacoes", [])
+    except (OSError, ValueError):
+        return []
+
+
+def rotulo(pid, texto):
+    """Nome da publicação nos registos: a etiqueta fixa das antigas (não muda se a legenda for editada) ou a 1.ª linha."""
+    for a in antigas():
+        if pid in (a.get("instagram"), a.get("facebook")):
+            return a["etiqueta"]
+    return (texto or "").split("\n")[0][:120]
+
+
+def procurar_antigas():
+    """Só leitura: mostra os IDs das publicações cuja legenda contém o texto "procurar" (para preencher a lista)."""
+    for a in antigas():
+        alvo = _norm(a.get("procurar"))
+        for ponto, campo, campos in ((f"{IG}/media", "caption", "id,caption,permalink,timestamp,comments_count"),
+                                     (f"{PAGE}/published_posts", "message", "id,message,permalink_url,created_time")):
+            dados, n, achados = {"fields": campos, "limit": "100" if campo == "caption" else "50"}, 0, 0
+            try:
+                for _ in range(20):
+                    d = pedido("GET", ponto, dados)
+                    for x in d.get("data", []):
+                        n += 1
+                        if alvo and alvo in _norm(x.get(campo)):
+                            achados += 1
+                            print(f"ANTIGA {ponto.split('/')[-1]} n.º {n}: {x['id']} | {x.get('timestamp') or x.get('created_time')} | "
+                                  f"coment={x.get('comments_count')} | {x.get('permalink') or x.get('permalink_url')} | {(x.get(campo) or '')[:90]!r}")
+                    prox = ((d.get("paging") or {}).get("cursors") or {}).get("after")
+                    if not prox or not (d.get("paging") or {}).get("next"):
+                        break
+                    dados["after"] = prox
+            except ErroMeta as e:
+                print(f"ANTIGA {ponto.split('/')[-1]}: ERRO {e}")
+            print(f"ANTIGA {ponto.split('/')[-1]}: {achados} encontradas em {n}")
+        for rede in ("instagram", "facebook"):
+            if a.get(rede):
+                try:
+                    k = len(pedido("GET", f"{a[rede]}/comments", {"fields": "id", "limit": "50"}).get("data", []))
+                    print(f"ANTIGA leitura {rede} {a[rede]}: ok ({k} comentários)")
+                except ErroMeta as e:
+                    print(f"ANTIGA leitura {rede} {a[rede]}: ERRO {e}")
+
+
 def _norm(t):
     import unicodedata
     t = unicodedata.normalize("NFD", (t or "").lower())
@@ -381,6 +430,8 @@ def guia_pedido(texto, pub_txt=None):
             continue
         if g.get("so_em") and not any(_norm(x) in _norm(pub_txt or "") for x in g["so_em"]):
             continue
+        if any(f" {_norm(x)} " in f" {_norm(texto)} " for x in g.get("exceto", [])):
+            continue  # ex.: «obrigado pelo guia» não é um pedido
         for frase in [g["palavra"]] + list(g.get("aceita", [])):
             if f" {sing(_norm(frase))} " in f" {nt} ":
                 return g
@@ -647,7 +698,7 @@ def recolher_comentarios(forcar=False):
         if hora(m["timestamp"]) < limite and cache.get(m["id"]) == n:
             continue
         cache[m["id"]] = n
-        pub = (m.get("caption") or "").split("\n")[0][:120]
+        pub = rotulo(m["id"], m.get("caption"))
         try:
             lst = pedido("GET", f"{m['id']}/comments", {"fields": "id,text,username,timestamp,replies{id,text,username,timestamp}", "limit": "50"}).get("data", [])
         except ErroMeta as e:
@@ -669,6 +720,7 @@ def recolher_comentarios(forcar=False):
         ig_anuncios = (json.load(open(os.path.join(COMENT, "anuncios.json"), encoding="utf-8")).get(str(PAGE)) or {}).get("instagram", [])
     except (OSError, ValueError):
         ig_anuncios = []
+    ig_anuncios = list(dict.fromkeys(ig_anuncios + [a["instagram"] for a in antigas() if a.get("instagram")]))
     ja_lidas = {m["id"] for m in media}
     for mid in ig_anuncios:
         if mid in ja_lidas:
@@ -684,7 +736,7 @@ def recolher_comentarios(forcar=False):
                 fio.append((r["id"], r.get("text"), r.get("username") == "mcg.advogado", hora(r["timestamp"])))
             for it in _pendentes_do_fio(fio, "mcg.advogado"):
                 if it[3] >= limite:
-                    guardar_pend("instagram", c["id"], it, "Anúncio no Instagram", "")
+                    guardar_pend("instagram", c["id"], it, rotulo(mid, "Anúncio no Instagram"), "")
 
     # Facebook (publicações e Reels da Página)
     posts = []
@@ -706,12 +758,15 @@ def recolher_comentarios(forcar=False):
                 lidas.discard("facebook")
     for pid in anuncios.get("facebook", []):
         posts.append({"id": pid, "message": "Anúncio no Facebook", "permalink_url": f"https://www.facebook.com/{pid}", "_anuncio": True})
+    for a in antigas():
+        if a.get("facebook"):
+            posts.append({"id": a["facebook"], "message": a["etiqueta"], "permalink_url": f"https://www.facebook.com/{a['facebook']}", "_anuncio": True})
     vistos = set()
     for p in posts:
         if p["id"] in vistos:
             continue
         vistos.add(p["id"])
-        pub = (p.get("message") or p.get("description") or "").split("\n")[0][:120]
+        pub = rotulo(p["id"], p.get("message") or p.get("description"))
         try:
             lst = pedido("GET", f"{p['id']}/comments", {"fields": "id,message,from,created_time,comments.limit(25){id,message,from,created_time}", "limit": "50"}).get("data", [])
         except ErroMeta as e:
@@ -985,6 +1040,7 @@ def main():
         return
     if modo == "permissoes":
         ver_permissoes()
+        procurar_antigas()
         diag_fontes_fb()
         return
     if modo == "comentarios":
