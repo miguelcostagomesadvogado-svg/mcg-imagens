@@ -10,5 +10,11 @@
   "tratado_em": "2026-12-24 01:25",
   "privado": "enviado",
   "resposta_id": "17971783902227803",
-  "resposta": "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem."
+  "resposta": "Enviei-lhe o guia por mensagem privada. Se não o vir, espreite os pedidos de mensagem.",
+  "seguimento": {
+    "estado": "enviado",
+    "quando": "2026-12-26 09:00",
+    "id": "18139774636776816",
+    "texto": "Conseguiu abrir o guia que lhe enviei? Se ficou alguma dúvida depois de o ler, diga."
+  }
 }
