@@ -1,3 +1,5 @@
+> **ESTILO MCG (Dr. Miguel, 26 dez. 2026):** «A partir de agora os nossos posts e carrosséis e reels são assim.» O desenho segue `modelos/estilo-mcg/LEIA-ME.md` e os exemplos dessa pasta, e não os geradores antigos nem as regras visuais mais abaixo que o contrariem (texto justificado, tudo em azul, vários pedidos no último diapositivo). Textos, valores, calendário, fotografias e regras da Ordem mantêm-se.
+
 > **SÓ REELS COM AVATAR HEYGEN (Dr. Miguel, 21 dez. 2026):** os Reels feitos com vídeos do Mixkit, fotografias animadas ou diapositivos eram fracos e acabaram. Não se fazem nem se agendam mais Reels, a não ser os do avatar HeyGen (`reels/avatar/`). Acabaram: o Reel automático das 18h00 (nos dias sem Reel com avatar, às 18h00 sai a imagem única «O Advogado comenta»), o Reel bilingue PT/EN de quinta (passa a carrossel em inglês), o Reel do MCG Semanal de domingo, os Reels de bom dia, «Como trabalho» e os Reels de teste. Prevalece sobre qualquer outra regra deste repositório.
 
 # Peças em inglês e francês (pedido do Dr. Miguel, 11 dez. 2026)

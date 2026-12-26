@@ -1,3 +1,5 @@
+> **ESTILO MCG (Dr. Miguel, 26 dez. 2026):** «A partir de agora os nossos posts e carrosséis e reels são assim.» O desenho segue `modelos/estilo-mcg/LEIA-ME.md` e os exemplos dessa pasta, e não os geradores antigos nem as regras visuais mais abaixo que o contrariem (texto justificado, tudo em azul, vários pedidos no último diapositivo). Textos, valores, calendário, fotografias e regras da Ordem mantêm-se.
+
 # Série «Como trabalhamos» — MCG Advogado
 
 Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório trabalha, em que áreas, a consulta jurídica e cada uma das avenças, bem explicada.
