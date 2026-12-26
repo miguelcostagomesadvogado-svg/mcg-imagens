@@ -80,3 +80,9 @@ Temas ainda sem guia próprio a 21 dez. 2026: direito do trabalho no dia a dia (
 - Não se aplica aos guias com texto próprio (FERRAMENTAS, BOM NATAL).
 - LIGAR: só depois do «ok» do Dr. Miguel aos textos, passar `"ativo": true` em `guias/seguimento.json`. Para ver o que sairia sem publicar nada: correr a ação «Publicar nas redes» com o modo `seguimento`.
 - Testado a 24 dez. 2026 com dados fictícios (sem tocar na Meta): desligado não envia; antes de 26 dez. não envia; não repete; dispensa quem voltou a escrever; a mensagem do guia fica igual à de hoje enquanto estiver desligado. Falta a prova real na Meta, a fazer no primeiro envio.
+
+## 26 dez. 2026 — guia AVENÇA, SIMULADOR e publicações antigas (pedido do Dr. Miguel)
+- Guia novo «Avenças: como funcionam e como escolher» (palavra AVENÇA; `avencas.pdf`, gerador `fonte/gen_guia_avencas_2026-12-26.py`). Os preços vêm de mcgadvogado.pt/avencas.html: se mudarem lá, corrigir aqui e no site.
+- Publicações antigas escolhidas por ele: `comentarios/publicacoes-antigas.json` (lidas mesmo fora das 100/50 mais recentes). A `etiqueta` é fixa e serve de `so_em`, por isso editar a legenda não estraga nada.
+- Carrossel «Magoou-se no trabalho?» (5 nov.): GUIA ou ACIDENTE envia o guia; SIMULADOR envia o simulador de acidentes de trabalho; quem pede os dois recebe os dois na mesma mensagem. Carrossel da consulta (2 dez.): GUIA ou CONSULTA. Carrossel das avenças (3 dez.): GUIA ou AVENÇA.
+- `exceto` em `guias.json`: expressões que anulam o pedido (ex.: «obrigado pelo guia»).

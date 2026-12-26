@@ -22,10 +22,11 @@ AREA = {
     "heranca-emigrantes": ("partilhas-e-herancas.html", "Partilhas e heranças"),
     "senhorios-rendas-em-atraso": ("arrendamento.html", "Arrendamento"),
     "fraude-bancaria": ("consulta-juridica.html", "Consulta jurídica"),
+    "avencas": ("avencas.html", "Avenças"),
 }
 ORDEM = ["acidente-de-trabalho", "acidente-de-trabalho-falta-de-seguranca", "acidente-de-viacao", "despedimento",
          "divorcio", "responsabilidades-parentais", "pensao-de-alimentos", "heranca-emigrantes",
-         "emigrantes-assuntos-em-portugal", "arguido", "senhorios-rendas-em-atraso", "fraude-bancaria", "consulta-juridica"]
+         "emigrantes-assuntos-em-portugal", "arguido", "senhorios-rendas-em-atraso", "fraude-bancaria", "avencas", "consulta-juridica"]
 
 molde = open(os.path.join(SITE, "divorcio.html"), encoding="utf-8").read()
 TOPO = molde[molde.index('<a class="skip"'):molde.index('<main id="conteudo">')]
