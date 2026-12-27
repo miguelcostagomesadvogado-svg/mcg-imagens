@@ -21,7 +21,8 @@
     "instagram": "17991014906895600"
   },
   "erros": [
-    "2026-12-27 11:30 facebook: 649405248528469/photos: Missing or invalid image file"
+    "2026-12-27 11:30 facebook: 649405248528469/photos: Missing or invalid image file",
+    "2026-12-27 11:32 facebook: 649405248528469/photos: Missing or invalid image file"
   ],
-  "tentativas": 1
+  "tentativas": 2
 }
