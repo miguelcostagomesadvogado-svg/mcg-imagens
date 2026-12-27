@@ -23,7 +23,8 @@
   "feito": {},
   "erros": [
     "2026-12-27 17:00 facebook: 649405248528469/photos: Missing or invalid image file",
-    "2026-12-27 17:02 facebook: 649405248528469/photos: Missing or invalid image file"
+    "2026-12-27 17:02 facebook: 649405248528469/photos: Missing or invalid image file",
+    "2026-12-27 17:05 facebook: 649405248528469/photos: Missing or invalid image file"
   ],
-  "tentativas_cedo": 2
+  "tentativas_cedo": 3
 }
