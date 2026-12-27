@@ -19,5 +19,15 @@
   "via": "github",
   "comentario": "Já lhe ligaram do trabalho durante uma baixa? Sim ou não? Comente DESPEDIMENTO e envio-lhe o guia por mensagem.",
   "formato": "historia",
-  "angulo": "problema-solucao"
+  "angulo": "problema-solucao",
+  "feito": {
+    "instagram": "18136665463805825"
+  },
+  "comentado": {
+    "instagram": "18623175712064455"
+  },
+  "erros": [
+    "2026-12-27 12:31 facebook: 649405248528469/photos: Missing or invalid image file"
+  ],
+  "tentativas": 1
 }
