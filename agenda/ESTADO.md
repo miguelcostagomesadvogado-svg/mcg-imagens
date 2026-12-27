@@ -2,6 +2,6 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-27 12:36 (Lisboa)
-Com erro (ver agenda/erros/): 2026-12-27-1230-carrossel-tania-baixa-suspensao.json
+Última execução: 2026-12-27 18:01 (Lisboa)
+Publicadas nesta execução: 2026-12-27-1800-reel-avatar-inquilino-3-meses.json
 Há peças em agenda/erros/ por resolver.
