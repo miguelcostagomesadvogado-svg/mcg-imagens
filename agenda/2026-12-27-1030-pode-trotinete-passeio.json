@@ -13,5 +13,15 @@
   "via": "github",
   "comentario": "Na sua rua, as trotinetes andam na estrada ou no passeio? 🛴 Comente VIAÇÃO e envio-lhe o guia por mensagem.",
   "formato": "pode-nao-pode",
-  "angulo": "duvida-frequente"
+  "angulo": "duvida-frequente",
+  "feito": {
+    "instagram": "18104943119431370"
+  },
+  "comentado": {
+    "instagram": "17991014906895600"
+  },
+  "erros": [
+    "2026-12-27 11:30 facebook: 649405248528469/photos: Missing or invalid image file"
+  ],
+  "tentativas": 1
 }
