@@ -235,53 +235,56 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Hashtags: #arguido #direitopenal #defesa · Comentário: «Sabia que o arguido pode ficar em silêncio? Sim ou não?» (S3 confirmado a 20 dez. 2026 no Código de Processo Penal, artigo 61.º, n.º 1, alíneas d) e f): https://pgdlisboa.pt/leis/lei_print_articulado.php?artigo_id=&nid=199&nversao=&tabela=leis&tabela=leis; juntar a referência à legenda, na frase da regra)
 
 ### 27. [ ] seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made (reescrita a 23 dez. 2026 na linha da regra 12)
-- Foto: senhora numa reunião discreta com papéis, ambiente tranquilo, sem elementos festivos. Texto: «**Tailor-Made.** Um advogado ao seu lado, à medida da sua vida e dos seus negócios. Quando nenhum dos pacotes serve, fazemos uma proposta só para si. Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.»
+- Foto: senhora numa reunião discreta com papéis, ambiente tranquilo, sem elementos festivos. Texto: «**Tailor-Made.** À medida da sua vida e dos seus negócios. Quando nenhum dos pacotes serve, fazemos uma proposta só para si.» Na legenda, não na imagem: «Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.» O âmbito, os limites e as condições constam da proposta.
+- Desenho (ESTILO MCG): uma folha de proposta, «Exemplo ilustrativo», com linhas por preencher: questões, contratos, reuniões, outros. Guia AVENÇA.
 - Hashtags: #avença #advogado #empresas · Comentário: «Um pacote à medida faz-lhe mais sentido do que um pacote fixo? Sim ou não?»
 
 ### 28. [ ] ter 29 dez · CARROSSEL · ÁREAS — Arrendamento
-- S1 (foto: senhora à porta de um apartamento com chaves): «Arrendamento. **Como trabalhamos.**»
-- S2: Senhorios e inquilinos: rendas em atraso, fim do contrato, obras, despejo, atualização de rendas.
-- S3: O que reunir: contrato de arrendamento, recibos de renda, cartas trocadas, fotografias do estado da casa.
-- S4: Uma carta bem feita, enviada a tempo, evita muitos processos. Os prazos e a forma das comunicações contam.
-- S5: Quando não há acordo, seguimos o caminho próprio: procedimento especial de despejo ou tribunal.
-- S6 (fecho): contactos.
+- S1 (foto: senhora à porta de um apartamento com chaves e uma carta na mão, ar preocupado): «Arrendamento. **Antes da carta, a conta e a data.**»
+- S2: Senhorio ou inquilino, começamos pelo mesmo: o contrato. Quando começou, quando acaba e o que ficou combinado. (documento com a data de fim assinalada)
+- S3: Depois, as rendas: o que se pagou, quando e como. (talão com os meses, um por pagar)
+- S4: Uma carta bem feita, enviada a tempo, evita muitos processos. A forma e o prazo contam. (carta registada com aviso de receção, os dois pontos assinalados)
+- S5: Quando não há acordo, há dois caminhos: o procedimento especial de despejo ou o tribunal. Explicamos qual serve. (dois caminhos lado a lado)
+- S6 (fecho): retrato do Dr. Miguel e um só pedido: comente SENHORIO. Contactos só na legenda. Na legenda: o que reunir (contrato, recibos de renda, cartas trocadas, fotografias da casa, outros).
 - Hashtags: #arrendamento #senhorio #inquilino · Comentário: «É senhorio ou inquilino?»
 
 ### 29. [ ] qua 30 dez · CARROSSEL · AVENÇAS — Condições comuns (reescrita a 23 dez. 2026 na linha da regra 12: pouco texto, uma ideia por diapositivo)
 - S1 (foto: casal ou família tranquila no sofá de casa, a ler um documento; sem elementos festivos): «Avenças. **Tudo às claras, desde o primeiro dia.**»
-- S2 (COMO COMEÇA): «Simples, fácil e direto.» Escolhe o pacote no site e recebe o contrato e a ligação de pagamento por WhatsApp. O acompanhamento começa depois do pagamento.
-- S3 (UM ANO DE CADA VEZ): Contrato anual, renovado automaticamente. Na renovação, atualização segundo o IPC. Para não renovar, carta registada até 60 dias antes do fim.
-- S4 (NAS AÇÕES EM TRIBUNAL): A redução nos honorários fixos aplica-se a partir do 4.º mês, a assuntos surgidos depois da adesão.
-- S5 (PAGAMENTO): Anual, de uma vez, ou em prestações no cartão de crédito. Adesão à distância: 14 dias para a resolver livremente.
-- S6 (fecho): «Um advogado que já conhece a sua família e os seus negócios, o ano inteiro.» + site + contactos.
+- S2 (COMO COMEÇA): «Simples, fácil e direto.» Escolhe o pacote no site. Recebe por WhatsApp o contrato e a ligação de pagamento. Feito o pagamento, o acompanhamento começa. (três passos)
+- S3 (UM ANO DE CADA VEZ): Contrato anual, renovado automaticamente. Na renovação, o valor é atualizado pelo índice de preços no consumidor. Para não renovar, carta registada até 60 dias antes do fim. (calendário de 12 meses com os últimos dois assinalados)
+- S4 (NAS AÇÕES EM TRIBUNAL): A redução nos honorários fixos aplica-se a partir do 4.º mês, a assuntos surgidos depois da adesão. (linha do tempo com o 4.º mês a dourado)
+- S5 (PAGAMENTO): Anual, de uma vez, ou em prestações no cartão de crédito. O Personal Lawyer Premium e o Personal Lawyer Premium Emigrantes também podem pagar-se por mês, com compromisso de 12 meses. Todos os valores são finais. (dois talões lado a lado). A frase dos 14 dias para resolver a adesão à distância só entra se for confirmada no dia no contrato ou no guia AVENÇA: a 27 dez. não apareceu na página das avenças.
+- S6 (fecho): «Um advogado que já conhece a sua família e os seus negócios, o ano inteiro.» Um só pedido: comente AVENÇA. Site e contactos só na legenda.
 - Hashtags: #avença #contratos #advogado · Comentário: «Lê sempre os contratos até ao fim antes de assinar? Seja sincero 🙂»
 
 ### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
-- Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial) ou senhora a olhar pela janela ao fim do dia. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso. Continuamos ao seu lado, esteja onde estiver.»
+- Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial), sem retoque do rosto. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso.»
+- Guia CONSULTA na etiqueta. Na legenda, uma ideia de cada lado, sem adjetivos: o escudo é ler antes de assinar, responder a tempo, prevenir; a espada é ir a tribunal quando não há outro caminho.
 - Hashtags: #advogado #direitos #contencioso · Comentário: «O que mais valoriza num advogado? Numa palavra.»
 
 > Entradas 31 a 44 acrescentadas a 26 dez. 2026. Cada uma indica o guia (regra do `agenda/README.md`): etiqueta na capa, 2.ª linha da legenda, apelo final e primeiro comentário. A pergunta de «Comentário» serve se o guia não estiver ativo no dia. As regras jurídicas estão em termos gerais: número de artigo só depois de confirmado no dia (regra 7).
 
 ### 31. [ ] sex 1 jan · IMAGEM · O ESCRITÓRIO — «O mesmo advogado, do princípio ao fim.» (guia CONSULTA)
-- Foto: senhora a conversar numa secretária, ambiente sereno; sem nada que aluda à passagem de ano. Texto: «Quem o ouve no primeiro contacto é quem estuda o seu caso, escreve as peças e vai consigo a tribunal. Não precisa de contar tudo de novo a cada passo.»
+- Foto: senhora a conversar numa secretária, ambiente sereno; sem nada que aluda à passagem de ano. Texto: «Quem o ouve no primeiro contacto é quem estuda o seu caso, escreve as peças e vai consigo a tribunal.» Na legenda: «Não precisa de contar tudo de novo a cada passo.»
+- Desenho (ESTILO MCG): linha com quatro pontos, o mesmo traço dourado do princípio ao fim: primeiro contacto, estudo, peças, tribunal.
 - Hashtags: #advogado #atendimento #direitos · Comentário: «Já teve de explicar o mesmo problema a várias pessoas? Sim ou não?»
 
 ### 32. [ ] sáb 2 jan · CARROSSEL · AVENÇAS — «Um ano com um advogado ao lado» (guia AVENÇA; linha da regra 12; sem casos reais: situações do dia a dia, ditas como exemplos)
 - S1 (foto: senhora em casa, ao portátil, tranquila): «Um ano com um advogado ao lado. **O que muda no dia a dia.**»
-- S2 (ANTES DE ASSINAR): Chega um contrato. Antes de assinar, há quem o leia consigo.
-- S3 (QUANDO CHEGA UMA CARTA): Finanças, seguradora, senhorio, outros. Percebe o que diz e o que tem de fazer.
-- S4 (ANTES DE DECIDIR): Um negócio, uma casa, uma mudança de emprego. Pergunta primeiro, decide depois.
-- S5 (ÀS CLARAS · O que convém saber): Cada pacote tem o seu número de questões, horas ou documentos. Contrato anual, com renovação automática. Nenhum pacote inclui heranças.
-- S6 (fecho): site + contactos.
+- S2 (ANTES DE ASSINAR): Chega um contrato. Antes de assinar, há quem o leia consigo. (contrato com uma cláusula assinalada)
+- S3 (QUANDO CHEGA UMA CARTA): Finanças, seguradora, senhorio, outros. Percebe o que diz e o que tem de fazer. (envelope aberto com a data a vermelho)
+- S4 (ANTES DE DECIDIR): Um negócio, uma casa, uma mudança de emprego. Pergunta primeiro, decide depois. (dois caminhos a partir do mesmo ponto)
+- S5 (ÀS CLARAS · O que convém saber): Cada pacote tem o seu número de questões, horas ou documentos. Contrato anual, com renovação automática. Nenhum pacote inclui heranças. (ficha simples com três linhas)
+- S6 (fecho): retrato do Dr. Miguel e um só pedido: comente AVENÇA. Site e contactos só na legenda.
 - Hashtags: #avença #apoiojurídico #contratos · Comentário: «Qual foi o último contrato que assinou? Telefone, casa, trabalho ou outro?»
 
 ### 33. [ ] dom 3 jan · CARROSSEL · ÁREAS — Divórcio (guia DIVÓRCIO)
 - S1 (foto: senhora pensativa à janela, sem rir): «Divórcio. **Por onde se começa.**»
-- S2: Há dois caminhos: por acordo, na conservatória ou no tribunal, ou sem acordo, no tribunal. O primeiro passo é perceber em qual está.
-- S3: O que é preciso decidir: filhos, casa, pensão de alimentos, bens e dívidas, outros.
-- S4: O que reunir: certidão de casamento, certidões de nascimento dos filhos, documentos da casa, créditos e contas.
-- S5: Escrevemos o acordo consigo, ponto por ponto, para que não fiquem dúvidas depois de assinado.
-- S6 (fecho): contactos.
+- S2: Há dois caminhos: por acordo, na conservatória ou no tribunal, ou sem acordo, no tribunal. O primeiro passo é perceber em qual está. (caminho que se divide em dois)
+- S3: O que é preciso decidir: filhos, casa, pensão de alimentos, bens e dívidas, outros. (planta de uma casa com um assunto em cada divisão)
+- S4: O que reunir: certidão de casamento, certidões de nascimento dos filhos, documentos da casa, créditos e contas, outros. (pasta aberta)
+- S5: Escrevemos o acordo consigo, ponto por ponto, para que se perceba bem o que se vai assinar. (acordo com os pontos numerados, «Exemplo ilustrativo»)
+- S6 (fecho): retrato do Dr. Miguel e um só pedido: comente DIVÓRCIO, com «Basta a palavra, sem contar o seu caso.» Contactos só na legenda.
 - Hashtags: #divórcio #direitodafamília #separação · Comentário: «Num divórcio, o que custa mais a decidir: a casa, as contas ou os horários dos filhos?»
 
 ### 34. [ ] seg 4 jan · CARROSSEL · CONSULTA JURÍDICA — «O que vem escrito no parecer» (guia CONSULTA; destaque ao parecer prévio escrito, como pediu o Dr. Miguel a 25 dez.)
