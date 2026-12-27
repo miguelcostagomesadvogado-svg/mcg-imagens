@@ -19,5 +19,10 @@
   "via": "github",
   "comentario": "Doava a casa aos filhos em vida? Sim ou não? Comente CONSULTA e envio-lhe o guia por mensagem.",
   "formato": "historia",
-  "angulo": "prazo"
+  "angulo": "prazo",
+  "feito": {},
+  "erros": [
+    "2026-12-27 17:00 facebook: 649405248528469/photos: Missing or invalid image file"
+  ],
+  "tentativas_cedo": 1
 }
