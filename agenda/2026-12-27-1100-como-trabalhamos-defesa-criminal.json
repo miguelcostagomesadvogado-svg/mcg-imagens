@@ -19,5 +19,15 @@
   "formato": "como-trabalhamos",
   "angulo": "emocional",
   "aprovado": true,
-  "via": "github"
+  "via": "github",
+  "feito": {
+    "instagram": "18115915469195016"
+  },
+  "comentado": {
+    "instagram": "17899875924654030"
+  },
+  "erros": [
+    "2026-12-27 11:01 facebook: 649405248528469/photos: Missing or invalid image file"
+  ],
+  "tentativas": 1
 }
