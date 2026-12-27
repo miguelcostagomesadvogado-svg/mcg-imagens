@@ -225,7 +225,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S7 (fecho): «5.000 € por ano.» + site + contactos.
 - Hashtags: #emigrantes #portuguesesnoestrangeiro #representaçãofiscal · Comentário: «Tem casa ou terreno em Portugal enquanto vive fora? Sim ou não?»
 
-### 26. [x] 2026-12-27 agenda/2026-12-27-1600-como-trabalhamos-defesa-criminal.json · dom 27 dez (às 16h00) · CARROSSEL · ÁREAS — Defesa criminal
+### 26. [x] 2026-12-27 agenda/2026-12-27-1100-como-trabalhamos-defesa-criminal.json · dom 27 dez (às 11h00) · CARROSSEL · ÁREAS — Defesa criminal
 - S1 (foto: senhora sentada, em silêncio, ambiente noturno; nunca associar etnia ao crime): «Defesa criminal. **Como trabalhamos.**»
 - S2: Constituição de arguido, interrogatórios, acusações, julgamentos. E também quem foi vítima de um crime.
 - S3: Antes de falar, saiba os seus direitos. O arguido tem direito a ser assistido por um defensor em todos os atos em que participe e a não responder a perguntas sobre os factos que lhe são imputados.

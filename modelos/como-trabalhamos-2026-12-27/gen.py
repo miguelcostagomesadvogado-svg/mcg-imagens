@@ -55,8 +55,8 @@ S.append(('n','''<img class="a" src="eu.jpg" style="width:1080px;left:120px;top:
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page(viewport={'width':1080,'height':1350})
     for i,(c,h) in enumerate(S,1):
-        open('t.html','w').write(f'<meta charset=utf8><style>{css}</style><body class="{c}">{h}{fr(i)}');g.goto('file://'+os.getcwd()+'/t.html');g.evaluate('document.fonts.ready');g.screenshot(path=f'1600-como-trabalhamos-{i}.jpg',type='jpeg',quality=92)
+        open('t.html','w').write(f'<meta charset=utf8><style>{css}</style><body class="{c}">{h}{fr(i)}');g.goto('file://'+os.getcwd()+'/t.html');g.evaluate('document.fonts.ready');g.screenshot(path=f'1100-como-trabalhamos-{i}.jpg',type='jpeg',quality=92)
     b.close()
 s=Image.new('RGB',(1840,1150),'#999')
-for i in range(N):s.paste(Image.open(f'1600-como-trabalhamos-{i+1}.jpg').resize((448,560)),(10+i%4*458,10+i//4*570))
+for i in range(N):s.paste(Image.open(f'1100-como-trabalhamos-{i+1}.jpg').resize((448,560)),(10+i%4*458,10+i//4*570))
 s.save('folha.jpg',quality=90)
