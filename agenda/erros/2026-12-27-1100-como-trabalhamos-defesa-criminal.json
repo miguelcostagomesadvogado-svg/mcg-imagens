@@ -28,7 +28,8 @@
   },
   "erros": [
     "2026-12-27 11:01 facebook: 649405248528469/photos: Missing or invalid image file",
-    "2026-12-27 11:03 facebook: 649405248528469/photos: Missing or invalid image file"
+    "2026-12-27 11:03 facebook: 649405248528469/photos: Missing or invalid image file",
+    "2026-12-27 11:05 facebook: 649405248528469/photos: Missing or invalid image file"
   ],
-  "tentativas": 2
+  "tentativas": 3
 }
