@@ -234,7 +234,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): contactos.
 - Hashtags: #arguido #direitopenal #defesa · Comentário: «Sabia que o arguido pode ficar em silêncio? Sim ou não?» (S3 confirmado a 20 dez. 2026 no Código de Processo Penal, artigo 61.º, n.º 1, alíneas d) e f): https://pgdlisboa.pt/leis/lei_print_articulado.php?artigo_id=&nid=199&nversao=&tabela=leis&tabela=leis; juntar a referência à legenda, na frase da regra)
 
-### 27. [ ] seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made (reescrita a 23 dez. 2026 na linha da regra 12)
+### 27. [x] 2026-12-28 agenda/2026-12-28-1000-como-trabalhamos-tailor-made.json · seg 28 dez · IMAGEM · AVENÇAS 8/8 — Tailor-Made (guia AVENÇA; a 28 dez. o site não esteve acessível à tarefa: texto conforme o guia AVENÇA de 26 dez. e o carrossel aprovado de 3 dez.; reescrita a 23 dez. 2026 na linha da regra 12)
 - Foto: senhora numa reunião discreta com papéis, ambiente tranquilo, sem elementos festivos. Texto: «**Tailor-Made.** À medida da sua vida e dos seus negócios. Quando nenhum dos pacotes serve, fazemos uma proposta só para si.» Na legenda, não na imagem: «Sem valor mínimo, por um valor substancialmente inferior à soma dos serviços contratados à parte.» O âmbito, os limites e as condições constam da proposta.
 - Desenho (ESTILO MCG): uma folha de proposta, «Exemplo ilustrativo», com linhas por preencher: questões, contratos, reuniões, outros. Guia AVENÇA.
 - Hashtags: #avença #advogado #empresas · Comentário: «Um pacote à medida faz-lhe mais sentido do que um pacote fixo? Sim ou não?»

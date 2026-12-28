@@ -263,3 +263,6 @@ Não usadas: 2026-12-27-trotinete-1.jpg (Pexels 13344135, marca visível), 2026-
 
 ## 2026-12-28 (peças em inglês e francês da semana; fotos já descarregadas e nunca publicadas)
 creditos-mulher-doc.jpg (photo-1758876201660, capa EN de 29 dez.: senhora de cabelo preto e óculos a ler um documento; não voltar a usar); 2026-12-14-carta-a.jpg (photo-1759339645614, capa EN de 31 dez.: senhora a conduzir à noite; não voltar a usar); heranca-escadas-papeis.jpg (photo-1768877625240, capa FR de 2 jan.: senhora de casaco vermelho nos degraus de uma casa antiga; não voltar a usar); miguel-oficial-secretaria.jpg, miguel-cover.jpg e miguel-oficial-emigrantes.jpg nos fechos.
+
+## 2026-12-28 (Como trabalhamos 10h00 · Avenças 8/8, Tailor-Made, imagem única, guia AVENÇA; Unsplash sem ligação, usada foto já descarregada e nunca publicada)
+2026-12-28-apelido-d.jpg (Pexels 8730384: senhora de cabelo apanhado, blazer bege e gola alta preta, pensativa à secretária; não voltar a usar esta modelo, que é a mesma de Pexels 8730361).
