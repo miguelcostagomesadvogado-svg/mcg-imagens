@@ -1,0 +1,32 @@
+DIA = '2027-01-02'; HORA = '1600'; LINGUA = 'fr'; AREA = 'Successions au Portugal'
+def _p(x, cor, r=''):
+    return f'<g fill="{cor}"><circle cx="{x}" cy="60" r="38"/><path d="M{x-72} 188a72 72 0 0 1 144 0z"/></g>' + r
+def _e(k, forte, txt):
+    return (f'<div style="display:flex;gap:30px;align-items:center;background:#fff;border-radius:14px;padding:24px 32px;height:158px">'
+            f'<b style="font:700 54px/1 C;color:#8C6518;width:260px;flex:none">{forte}</b><p style="font-size:35px;line-height:1.26">{txt}</p></div>')
+SLIDES = [
+    capa('heranca-escadas-papeis.jpg', 'width:1240px;left:-70px;bottom:-250px', 'Un seul héritier peut <span class="g">faire vendre la maison ?</span>',
+         'Portugal : la règle change pour les successions non partagées.', 'Avec guide : commentez EMIGRANTE', tam=96,
+         grad='linear-gradient(#14223B 0,#14223Bf2 32%,#14223B99 41%,#14223B00 52%,#14223B00 78%,#14223Bf2)'),
+    ('c', '<div class="a" style="left:80px;right:60px;top:140px"><h1 style="font-size:100px">Quatre héritiers. <span class="g">Un seul suffit.</span></h1></div>'
+     '<svg class="a" style="left:80px;top:420px" width="920" height="480" viewBox="0 0 920 480">' + _p(100, '#14223B') + _p(340, '#14223B') + _p(580, '#14223B') + _p(820, '#B3372F')
+     + '<g font-family="P" font-weight="800" font-size="34" text-anchor="middle" fill="#14223B"><text x="100" y="236">Non</text><text x="340" y="236">Non</text><text x="580" y="236">Sans réponse</text><text x="820" y="236" fill="#B3372F">Vendre</text></g>'
+     '<path d="M820 256V380H590" stroke="#B3372F" stroke-width="7" fill="none"/><path d="M604 362l-22 18 22 18" fill="none" stroke="#B3372F" stroke-width="7"/><g fill="#14223B"><path d="M330 372L450 274l120 98v96H330z"/></g><path d="M425 400h50v68h-50z" fill="#E2C482"/></svg>'
+     '''<div class="a" style="left:80px;right:80px;top:912px"><p>En cas de désaccord, un héritier peut demander au tribunal la vente d'un bien immobilier de la succession, <b>sans le consentement des autres.</b></p><p style="margin-top:26px"><span class="lei">Decreto-Lei n.º 233/2026</span></p></div>'''),
+    ('n', '''<div class="a" style="left:80px;right:60px;top:140px"><h1 style="font-size:80px">Mais pas <span class="g">tout de suite.</span></h1><p style="margin-top:14px">En règle générale, il faut attendre deux ans.</p></div>
+<div class="a" style="left:80px;right:80px;top:350px;background:#F7F3E9;color:#14223B;border-radius:16px;padding:30px 40px 24px"><b style="font-size:38px">Décès avant 2027, succession non partagée</b>
+<svg style="margin-top:20px;display:block" width="840" height="130" viewBox="0 0 840 130"><path d="M30 36H810" stroke="#14223B" stroke-width="7"/><circle cx="30" cy="36" r="22" fill="#14223B"/><circle cx="420" cy="36" r="12" fill="#14223B"/><circle cx="810" cy="36" r="22" fill="#B3372F"/><g font-family="P" font-weight="800" font-size="34" fill="#14223B"><text x="8" y="108">Janvier 2027</text><text x="420" y="108" text-anchor="middle">1 an</text><text x="832" y="108" text-anchor="end" fill="#B3372F">Janvier 2029</text></g></svg></div>
+<div class="a" style="left:80px;right:80px;top:655px;background:#F7F3E9;color:#14223B;border-radius:16px;padding:30px 40px 24px"><b style="font-size:38px">Décès à partir de 2027</b>
+<svg style="margin-top:20px;display:block" width="840" height="130" viewBox="0 0 840 130"><path d="M30 36H810" stroke="#14223B" stroke-width="7"/><circle cx="30" cy="36" r="22" fill="#14223B"/><circle cx="420" cy="36" r="12" fill="#14223B"/><circle cx="810" cy="36" r="22" fill="#B3372F"/><g font-family="P" font-weight="800" font-size="34" fill="#14223B"><text x="8" y="108">Décès</text><text x="420" y="108" text-anchor="middle">1 an</text><text x="832" y="108" text-anchor="end" fill="#B3372F">2 ans après</text></g></svg></div>
+<div class="a" style="left:80px;right:80px;top:985px;font-size:39px"><p>Exception : si un inventaire (le partage devant le tribunal ou le notaire) est déjà demandé, ce délai ne s'applique pas.</p><p style="margin-top:24px"><span class="lei">Decreto-Lei n.º 233/2026</span></p></div>'''),
+    ('o', '<div class="a" style="left:80px;right:60px;top:140px"><h1 style="font-size:98px">Ce qui se passe au tribunal.</h1></div><div class="a" style="left:80px;right:80px;top:400px;display:grid;gap:18px">'
+     + _e(1, 'Demande', "Avec un prix fondé sur une évaluation indépendante du bien.") + _e(2, '30 jours', 'Pour que les autres héritiers répondent ou contestent le prix.')
+     + _e(3, '6 mois', "Sur demande, pour négocier une vente ou un partage amiable.") + _e(4, 'Vente', "Sans accord, en règle générale aux enchères en ligne.")
+     + '</div><div class="a" style="left:80px;right:80px;top:1130px;font-size:38px"><b>Vous vivez à l’étranger ? Ne laissez pas passer les 30 jours.</b></div>'),
+    ('c', '''<div class="a" style="left:80px;right:60px;top:140px"><h1 style="font-size:104px">Garder la maison <span class="g">reste possible.</span></h1></div>
+<div class="a" style="left:80px;right:80px;top:440px;display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:36px;line-height:1.3">
+<div style="background:#14223B;color:#fff;border-radius:16px;padding:36px;height:610px"><svg width="150" height="130" viewBox="0 0 150 130"><path d="M10 62L75 8l65 54v62H10z" fill="#E2C482"/><path d="M58 82h34v42H58z" fill="#14223B"/></svg><p style="margin-top:22px"><b class="g" style="color:#E2C482;font-size:40px">Le conjoint survivant</b></p><p style="margin-top:14px">Son logement familial est protégé : en règle générale, pas de vente sans son accord.</p></div>
+<div style="background:#fff;border-radius:16px;padding:36px;height:610px"><svg width="150" height="130" viewBox="0 0 150 130"><circle cx="42" cy="62" r="30" fill="none" stroke="#8C6518" stroke-width="14"/><path d="M72 62h70M120 62v26M142 62v20" stroke="#8C6518" stroke-width="14" fill="none"/></svg><p style="margin-top:22px"><b style="font-size:40px">Les autres héritiers</b></p><p style="margin-top:14px">Ils peuvent acheter le bien au prix de la vente, à condition de déposer la totalité du prix.</p></div></div>
+<div class="a" style="left:80px;top:1105px"><span class="lei">Decreto-Lei n.º 233/2026</span></div>'''),
+    fecho('fr', 'miguel-oficial-emigrantes.jpg', 'height:1350px;left:0;top:200px', 'La maison est au Portugal.<br><span class="g">Vos droits aussi.</span>', 'EMIGRANTE', fundo='#14223B', tam=72, larg=920, topo=140, grad='linear-gradient(#14223B 27%,#14223B00 40%,#14223B00 66%,#0b0f18 93%)'),
+]

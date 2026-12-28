@@ -62,6 +62,7 @@ Reel bilingue (`pt-en`): legenda em português como sempre (com o bloco de conta
 Fecho: «Reply in the comments. / Save and share.» e «Répondez dans les commentaires. / Enregistrez et partagez.».
 
 ## Como fazer
+- **Desde 28 dez. 2026 (estilo MCG):** usar `modelos/linguas/estilo.py` (instruções no topo do ficheiro; exemplos em `pecas/2026-12-29`, `2026-12-31` e `2027-01-02`), com 6 ou 7 diapositivos, etiqueta do guia na capa e um só pedido no fim. Dizer sempre que o guia é em português. O `gen.py` da linha seguinte é o modelo antigo.
 - **Carrossel EN/FR:** escrever `modelos/linguas/pecas/AAAA-MM-DD-<en|fr>-<slug>.py` (ver os de 12 e 15 dez.) e correr `python3 modelos/linguas/gen.py <ficheiro>` (gera `AAAA-MM-DD/1600-carrossel-1..6.jpg`). Ver a folha antes de agendar. Fotografias pelo `fetch/` como sempre.
 - **Reel bilingue:** `modelos/reel-auto/LEIA-ME.md`, com `"traducao"` (até 2 linhas, ~70 caracteres) e `"lingua": "en"` na peça; saída `reels/auto/AAAA-MM-DD-1600-<slug>.mp4`.
 - **Agenda:** ficheiro `agenda/AAAA-MM-DD-1600-<lingua>-<tipo>-<slug>.json` com `"lingua"`, `"formato"`, `"angulo"`, `"comentario"` e `"aprovado": true`. Correr `python3 publicar/variedade.py` e corrigir os avisos.

@@ -65,7 +65,7 @@ OBRIGATORIO = {
     "pt-en": ["Miguel Costa Gomes · Advogado · C.P. 11209P", "+351 960 225 890", "In English:"],
     "pt-fr": ["Miguel Costa Gomes · Advogado · C.P. 11209P", "+351 960 225 890", "En français :"],
 }
-CADENCIA = {"en": 1, "fr": 1, "pt-en": 1}  # por semana (segunda a domingo), ver agenda/LINGUAS.md
+CADENCIA = {"en": 2, "fr": 1}  # por semana (segunda a domingo), ver agenda/LINGUAS.md
 
 
 def verificar_lingua(p):
