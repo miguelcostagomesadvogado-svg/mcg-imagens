@@ -1,0 +1,8 @@
+ct-tailor-1.jpg https://images.pexels.com/photos/9852976/pexels-photo-9852976.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-2.jpg https://images.pexels.com/photos/6766240/pexels-photo-6766240.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-3.jpg https://images.pexels.com/photos/6765514/pexels-photo-6765514.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-4.jpg https://images.pexels.com/photos/36363691/pexels-photo-36363691.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-5.jpg https://images.pexels.com/photos/31762172/pexels-photo-31762172.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-6.jpg https://images.pexels.com/photos/7959844/pexels-photo-7959844.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-7.jpg https://images.pexels.com/photos/40423278/pexels-photo-40423278.jpeg?auto=compress&cs=tinysrgb&w=2000
+ct-tailor-8.jpg https://images.pexels.com/photos/39432824/pexels-photo-39432824.jpeg?auto=compress&cs=tinysrgb&w=2000
