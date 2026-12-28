@@ -210,6 +210,37 @@ def fb_capa(vid, caminho):
         print("AVISO: a Meta recusou a capa do Reel no Facebook; fica a automática.", msg)
 
 
+def fb_foto(caminho, extra):
+    """Envia uma fotografia para a Página. Primeiro pelo URL; se a Meta não a conseguir ir buscar
+    («Missing or invalid image file», como a 27 dez. 2026), envia o próprio ficheiro."""
+    try:
+        return pedido("POST", f"{PAGE}/photos", {"url": url_imagem(caminho), **extra})
+    except ErroMeta as e:
+        if "image" not in str(e).lower() or not os.path.exists(caminho):
+            raise
+        print("AVISO: o Facebook não leu o URL da imagem; envio o ficheiro.", caminho)
+    limite = "----mcgfoto"
+    partes = b""
+    for k, v in {**extra, "access_token": TOKEN}.items():
+        partes += f"--{limite}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n".encode() + str(v).encode() + b"\r\n"
+    with open(caminho, "rb") as fh:
+        img = fh.read()
+    partes += (f"--{limite}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"foto.jpg\"\r\n"
+               f"Content-Type: image/jpeg\r\n\r\n").encode() + img + f"\r\n--{limite}--\r\n".encode()
+    req = urllib.request.Request(f"{API}/{PAGE}/photos", data=partes, method="POST",
+                                 headers={"Content-Type": f"multipart/form-data; boundary={limite}"})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        txt = e.read().decode(errors="replace")
+        try:
+            msg = json.loads(txt).get("error", {}).get("message", txt)
+        except Exception:
+            msg = txt
+        raise ErroMeta(f"{PAGE}/photos (ficheiro): {msg}") from None
+
+
 def fb_publicar(peca):
     tipo, imgs, leg = peca["tipo"], peca.get("imagens", []), limitar_hashtags(peca.get("legenda", ""))
     if tipo == "texto":
@@ -222,14 +253,14 @@ def fb_publicar(peca):
             ids.append(str(r.get("post_id") or r.get("id") or foto))
         return ",".join(ids)
     if tipo == "imagem" or len(imgs) == 1:
-        r = pedido("POST", f"{PAGE}/photos", {"url": url_imagem(imgs[0]), "message": leg})
+        r = fb_foto(imgs[0], {"message": leg})
         return r.get("post_id") or r["id"]
     if tipo == "reel":
         return fb_reel(peca, leg)
     if tipo == "carrossel":
         dados = {"message": leg}
         for n, i in enumerate(imgs):
-            foto = pedido("POST", f"{PAGE}/photos", {"url": url_imagem(i), "published": "false"})["id"]
+            foto = fb_foto(i, {"published": "false"})["id"]
             dados[f"attached_media[{n}]"] = json.dumps({"media_fbid": foto})
         return pedido("POST", f"{PAGE}/feed", dados)["id"]
     raise ErroMeta(f"tipo desconhecido: {tipo}")
