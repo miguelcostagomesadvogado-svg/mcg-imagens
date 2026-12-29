@@ -239,7 +239,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - Desenho (ESTILO MCG): uma folha de proposta, «Exemplo ilustrativo», com linhas por preencher: questões, contratos, reuniões, outros. Guia AVENÇA.
 - Hashtags: #avença #advogado #empresas · Comentário: «Um pacote à medida faz-lhe mais sentido do que um pacote fixo? Sim ou não?»
 
-### 28. [ ] ter 29 dez · CARROSSEL · ÁREAS — Arrendamento
+### 28. [x] 2026-12-29 agenda/2026-12-29-1000-como-trabalhamos-arrendamento.json · ter 29 dez · CARROSSEL · ÁREAS — Arrendamento (guia SENHORIO; regras em termos gerais, sem artigos, por não ter sido possível abrir o texto oficial nem o site a 29 dez.)
 - S1 (foto: senhora à porta de um apartamento com chaves e uma carta na mão, ar preocupado): «Arrendamento. **Antes da carta, a conta e a data.**»
 - S2: Senhorio ou inquilino, começamos pelo mesmo: o contrato. Quando começou, quando acaba e o que ficou combinado. (documento com a data de fim assinalada)
 - S3: Depois, as rendas: o que se pagou, quando e como. (talão com os meses, um por pagar)
