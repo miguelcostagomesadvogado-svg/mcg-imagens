@@ -248,7 +248,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): retrato do Dr. Miguel e um só pedido: comente SENHORIO. Contactos só na legenda. Na legenda: o que reunir (contrato, recibos de renda, cartas trocadas, fotografias da casa, outros).
 - Hashtags: #arrendamento #senhorio #inquilino · Comentário: «É senhorio ou inquilino?»
 
-### 29. [ ] qua 30 dez · CARROSSEL · AVENÇAS — Condições comuns (reescrita a 23 dez. 2026 na linha da regra 12: pouco texto, uma ideia por diapositivo)
+### 29. [x] 2026-12-30 agenda/2026-12-30-1000-como-trabalhamos-avencas-condicoes-comuns.json · qua 30 dez · CARROSSEL · AVENÇAS — Condições comuns (guia AVENÇA; a 30 dez. o site não esteve acessível à tarefa: condições e valores conforme o guia AVENÇA de 26 dez.; sem a frase dos 14 dias; capa com fotos/ct-sp-f4-11.jpg; reescrita a 23 dez. 2026 na linha da regra 12: pouco texto, uma ideia por diapositivo)
 - S1 (foto: casal ou família tranquila no sofá de casa, a ler um documento; sem elementos festivos): «Avenças. **Tudo às claras, desde o primeiro dia.**»
 - S2 (COMO COMEÇA): «Simples, fácil e direto.» Escolhe o pacote no site. Recebe por WhatsApp o contrato e a ligação de pagamento. Feito o pagamento, o acompanhamento começa. (três passos)
 - S3 (UM ANO DE CADA VEZ): Contrato anual, renovado automaticamente. Na renovação, o valor é atualizado pelo índice de preços no consumidor. Para não renovar, carta registada até 60 dias antes do fim. (calendário de 12 meses com os últimos dois assinalados)
