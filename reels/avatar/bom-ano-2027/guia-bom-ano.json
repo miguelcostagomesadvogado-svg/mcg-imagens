@@ -1,11 +1,11 @@
 {
   "palavra": "BOM ANO",
   "aceita": ["feliz ano", "feliz ano novo", "bom ano novo", "bom 2027", "feliz 2027", "ainda vou a tempo"],
-  "so_em": ["Em 2027, desejo-te que não precises de mim"],
+  "so_em": ["Em 2027, desejo que não precises de mim"],
   "titulo": "Ferramenta «Ainda vou a tempo?» (acesso antecipado)",
   "link": "https://mcgadvogado.pt/ferramentas/ainda-vou-a-tempo.html",
   "ativo": true,
-  "privado": "Bom ano! Aqui tens o acesso à ferramenta «Ainda vou a tempo?», antes do lançamento ao público:\n{link}\n\nExperimenta com um caso teu e diz o que achaste: a tua opinião conta antes do lançamento. Se faltar algum prazo, pede-o na própria ferramenta.\n\nSe te for útil, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
-  "publico": "Bom ano! O acesso já foi enviado por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
-  "nota": "Filme de Bom Ano 2027 (em «tu»). Só conta nos comentários a esse Reel (campo so_em). Para o anúncio, juntar a so_em «Anúncio no Facebook»/«Anúncio no Instagram» enquanto estiver ativo. Resposta sem personalizar («já foi enviado»), regra do Dr. Miguel de 30 dez. 2026. Entra em guias/guias.json só quando a página estiver publicada e o Reel aprovado."
+  "privado": "Bom ano! Segue o acesso à ferramenta «Ainda vou a tempo?», antes do lançamento ao público:\n{link}\n\nBasta escolher a situação e indicar a data. Se faltar algum prazo, pode ser pedido na própria ferramenta.\n\nSe for útil, um gosto na publicação, guardá-la e partilhá-la ajuda a chegar a quem precisa. Seguir a página é a forma de ver as próximas publicações e as novas ferramentas.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Bom ano! O acesso já foi enviado por mensagem privada. Se não aparecer, convém ver os pedidos de mensagem.",
+  "nota": "Filme de Bom Ano 2027. Só conta nos comentários a esse Reel (campo so_em: a 1.ª linha da legenda tem de ser essa). Para o anúncio, juntar a so_em «Anúncio no Facebook»/«Anúncio no Instagram» enquanto estiver ativo. Respostas sem personalizar e com pouco «tu» («Bom ano!», «já foi enviado», nunca «enviei-te»), regras do Dr. Miguel de 30 dez. 2026. Entra em guias/guias.json só quando a página estiver publicada e o Reel aprovado."
 }

@@ -1,35 +1,39 @@
 # Filme de Bom Ano 2027: textos (para aprovação do Dr. Miguel; nada publicado)
 
 Plano aprovado a 30 dez. 2026: https://claude.ai/artifact/6syM63EL1hTgqpod4DHWwF
-Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --voz VOZ --avatar RENDER.mp4 --tempos ...`
-Música: `reels/avatar/audio/musica-filme-bom-ano.py` (o acorde final cai quando entra o avatar).
-Cenas (Mixkit, Free License; ids): 25145, 8729, 1436, 47755, 5559, 33784, 35982, 46415, 6472.
+Versão de 30 dez. 2026 à noite, depois das indicações do Dr. Miguel: mais calor e emoção, uma área do escritório em
+cada desejo, pouco «tu» («fiz», não «fiz-te»; «enviado», não «enviei-te»), letras novas e a ferramenta no fecho.
 
-## Narração (voz do Dr. Miguel, em «tu»)
+Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --narracao narracao.wav --avatar RENDER.mp4 --musica M.wav --tempos t1,...,t7 --cortes a,b`
+Música: `reels/avatar/audio/musica-filme-bom-ano.py SAIDA.wav INSTANTE_DO_FECHO CAUDA` (o acorde final cai quando entra o avatar).
+Ecrãs da ferramenta: `python3 reels/avatar/bom-ano-2027/ecras.py` (ecra-a.png e ecra-b.png).
+Cenas (Mixkit, Free License; ids): 4643, 1436, 8729, 47755, 5559, 27760, 45977, 5383, 21632, 6472.
 
-1. Em 2027, desejo-te que não precises de mim.
-2. Que voltes sempre a casa em segurança.
-3. Que o teu trabalho seja valorizado e os teus direitos respeitados.
-4. Que tenhas saúde e tempo para quem amas.
-5. Que tenhas mais motivos para celebrar do que problemas para resolver.
-6. (avatar) Mas, se um dia precisares de mim, que vás a tempo.
-7. (avatar) Bom ano para ti e para os teus.
+## Narração (voz do Dr. Miguel)
+
+1. Em 2027, desejo que não precises de mim.
+2. Que chegues sempre a casa, do trabalho e da estrada. (acidentes de trabalho e de viação)
+3. Que o trabalho seja pago e respeitado. (trabalho)
+4. Que à mesa não falte ninguém. (família e emigrantes)
+5. E que as heranças demorem muitos anos a chegar. (sucessões)
+6. Quase tudo na vida tem solução. Um prazo que passou, não.
+7. (avatar) Por isso fiz uma ferramenta que responde à pergunta certa: ainda vou a tempo? Comenta BOM ANO para a receber. Bom ano!
 
 ## Legenda
 
-Em 2027, desejo-te que não precises de mim.
+Em 2027, desejo que não precises de mim.
 
-Este vídeo traz uma prenda: comenta BOM ANO e recebes, por mensagem privada, o acesso à nova ferramenta «Ainda vou a tempo?».
+Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada, o acesso à nova ferramenta «Ainda vou a tempo?».
 
-Que voltes sempre a casa em segurança. Que o teu trabalho seja valorizado e os teus direitos respeitados. Que tenhas saúde e tempo para quem amas. Que tenhas mais motivos para celebrar do que problemas para resolver.
+Que chegues sempre a casa, do trabalho e da estrada. Que o trabalho seja pago e respeitado. Que à mesa não falte ninguém. E que as heranças demorem muitos anos a chegar.
 
-Mas, se um dia precisares de mim, que vás a tempo. Um direito que não é exercido no prazo perde-se. Por isso criei esta ferramenta: escolhes a situação, indicas a data e vês até quando podes agir. Para já, é só para quem me segue.
+Quase tudo na vida tem solução. Um prazo que passou, não. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
 
-Comenta BOM ANO e envio-te o acesso.
+Comenta BOM ANO para a receber.
 
 Envia este vídeo a quem desejas um bom ano. Gostar, comentar, guardar, partilhar e seguir é o que faz esta informação chegar a quem precisa.
 
-Bom ano para ti e para os teus.
+Bom ano!
 
 Miguel Costa Gomes · Advogado · C.P. 11209P
 +20 anos de experiência como Advogado
@@ -45,22 +49,22 @@ Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado
 
 ## Primeiro comentário
 
-Comenta BOM ANO e recebes por mensagem privada o acesso à ferramenta «Ainda vou a tempo?», que te diz até quando podes exercer um direito. Bom ano para ti e para os teus.
+Comenta BOM ANO para receber, por mensagem privada, o acesso à ferramenta «Ainda vou a tempo?», que mostra até quando se pode exercer um direito. Bom ano!
 
 ## Palavra BOM ANO (guias/guias.json; só neste Reel e no anúncio dele)
 
 - aceita: feliz ano, bom 2027, feliz 2027, ainda vou a tempo
-- so_em: «Em 2027, desejo-te que não precises de mim» (+ «Anúncio no Facebook» / «Anúncio no Instagram» enquanto o anúncio estiver ativo)
+- so_em: «Em 2027, desejo que não precises de mim» (+ «Anúncio no Facebook» / «Anúncio no Instagram» enquanto o anúncio estiver ativo)
 - link: https://mcgadvogado.pt/ferramentas/ainda-vou-a-tempo.html (página escondida até 8 jan. 2027)
-- resposta pública (regra de 30 dez.: sem personalizar, «já foi enviado»): Bom ano! O acesso já foi enviado por mensagem privada. Se não o vires, espreita os pedidos de mensagem.
+- resposta pública (sem personalizar: «Bom ano!» e «já foi enviado»): Bom ano! O acesso já foi enviado por mensagem privada. Se não aparecer, convém ver os pedidos de mensagem.
 - mensagem privada:
 
-Bom ano! Aqui tens o acesso à ferramenta «Ainda vou a tempo?», antes do lançamento ao público:
+Bom ano! Segue o acesso à ferramenta «Ainda vou a tempo?», antes do lançamento ao público:
 {link}
 
-Experimenta com um caso teu e diz o que achaste: a tua opinião conta antes do lançamento. Se faltar algum prazo, pede-o na própria ferramenta.
+Basta escolher a situação e indicar a data. Se faltar algum prazo, pode ser pedido na própria ferramenta.
 
-Se te for útil, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas.
+Se for útil, um gosto na publicação, guardá-la e partilhá-la ajuda a chegar a quem precisa. Seguir a página é a forma de ver as próximas publicações e as novas ferramentas.
 
 Miguel Costa Gomes · Advogado · C.P. 11209P
 Informação geral. Não dispensa a análise do caso concreto por um advogado.

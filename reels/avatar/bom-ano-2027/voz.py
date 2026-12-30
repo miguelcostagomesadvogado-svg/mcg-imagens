@@ -1,22 +1,29 @@
 #!/usr/bin/env python3
 """Prepara a gravação do Dr. Miguel para o filme de Bom Ano 2027.
 
-Uso: python3 voz.py GRAVACAO [--leitura 2] [--ruido -34] [--pausa 0.32] [--cortes "a-b,c-d,..."] [--saida PASTA]
+Uso: python3 voz.py GRAVACAO [--leitura 2] [--ruido -34] [--pausa 0.32] [--grupos 1,1,1,1,1,2,3]
+                   [--cortes "a-b,c-d,..."] [--saida PASTA]
 
 A gravação tem as 7 frases do guião (ver textos.md), uma ou duas leituras seguidas, com uma pausa entre frases.
-O programa encontra as frases pelos silêncios e escreve na pasta de saída:
-  narracao.wav  frases 1 a 5, com as pausas dele limitadas a 0,45 s (vai por cima das cenas)
-  avatar.mp3    frases 6 e 7 (carrega-se no HeyGen como áudio da cena, sem espelhar a voz)
-  tempos.txt    os 7 tempos para --tempos e o instante do acorde final da música
-Se o número de frases encontradas não for 7 (ou 14), mostra os troços e pára: afina --ruido/--pausa ou dá --cortes.
+O programa encontra os troços de fala pelos silêncios e junta-os por frase segundo --grupos: por omissão, as frases
+1 a 5 são um troço cada, a 6 são dois («Quase tudo na vida tem solução.» | «Um prazo que passou, não.») e a 7 são
+três («Por isso fiz uma ferramenta... ainda vou a tempo?» | «Comenta BOM ANO para a receber.» | «Bom ano!»).
+Escreve na pasta de saída:
+  narracao.wav  frases 1 a 6, com as pausas dele limitadas a 0,45 s (vai por cima das cenas)
+  avatar.mp3    frase 7 (carrega-se no HeyGen como áudio da cena, sem espelhar a voz)
+  tempos.txt    os 7 tempos para --tempos, os --cortes da ferramenta e o instante do acorde final da música
+Se o número de troços não bater com --grupos (ou com o dobro, em duas leituras), mostra os troços e pára:
+afinar --ruido/--pausa, mudar --grupos ou dar --cortes.
 Não altera a velocidade nem o timbre: só limpa o início e o fim e iguala o volume.
 """
 import argparse, os, re, subprocess, sys
 
 ap = argparse.ArgumentParser(); ap.add_argument('gravacao'); ap.add_argument('--leitura', type=int, default=0)
 ap.add_argument('--ruido', type=float, default=-34.0); ap.add_argument('--pausa', type=float, default=0.32)
-ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
+ap.add_argument('--grupos', default='1,1,1,1,1,2,3'); ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
 a = ap.parse_args(); os.makedirs(a.saida, exist_ok=True)
+G = [int(x) for x in a.grupos.split(',')]; assert len(G) == 7, '--grupos tem 7 números, um por frase'
+N = sum(G)
 wav = os.path.join(a.saida, 'limpo.wav')
 # mono, 44,1 kHz, corte dos graves de manuseamento e volume igualado (sem mexer na velocidade)
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', a.gravacao, '-ac', '1', '-ar', '44100',
@@ -34,10 +41,10 @@ else:
         t = e
     if tot - t > 0.25: fal.append((max(t - 0.05, 0), tot))
 print('troços de fala:', ' | '.join(f'{i + 1}: {s:.2f}-{e:.2f} ({e - s:.2f} s)' for i, (s, e) in enumerate(fal)))
-if len(fal) == 14:
-    fal = fal[7:] if a.leitura != 1 else fal[:7]; print('duas leituras: uso a', 'primeira' if a.leitura == 1 else 'segunda')
-if len(fal) != 7:
-    sys.exit(f'encontrei {len(fal)} troços em vez de 7: afinar --ruido/--pausa ou indicar --cortes')
+if len(fal) == 2 * N:
+    fal = fal[N:] if a.leitura != 1 else fal[:N]; print('duas leituras: uso a', 'primeira' if a.leitura == 1 else 'segunda')
+if len(fal) != N:
+    sys.exit(f'encontrei {len(fal)} troços em vez de {N}: afinar --ruido/--pausa, mudar --grupos ou indicar --cortes')
 PAUSA = 0.45
 
 
@@ -53,11 +60,16 @@ def junta(trocos, saida, extra=(), entrada=0.0):
     return ini, t
 
 
-ini, dn = junta(fal[:5], os.path.join(a.saida, 'narracao.wav'))
-ia, da = junta(fal[5:], os.path.join(a.saida, 'avatar.mp3'), ('-b:a', '192k'), entrada=0.30)  # o avatar aparece e só depois fala
-AVANCO = 0.30   # a voz entra 0,3 s depois do primeiro fotograma
-T = [(ini[i + 1] if i < 4 else dn + 0.35) - (ini[i] if i else -AVANCO) for i in range(5)]
-T += [ia[1] + 0.0, da - ia[1] + 0.30]
-final = sum(T[:5])
-open(os.path.join(a.saida, 'tempos.txt'), 'w').write(','.join(f'{x:.2f}' for x in T) + f'\nacorde_final={final:.2f}\nnarracao={dn:.2f}\navatar={da:.2f}\n')
-print('tempos:', ','.join(f'{x:.2f}' for x in T), f'| filme {sum(T):.1f} s | acorde final aos {final:.2f} s | avatar {da:.2f} s')
+nn = sum(G[:6])                                   # troços da narração (frases 1 a 6)
+ini, dn = junta(fal[:nn], os.path.join(a.saida, 'narracao.wav'))
+ia, da = junta(fal[nn:], os.path.join(a.saida, 'avatar.mp3'), ('-b:a', '192k'), entrada=0.30)  # o avatar aparece e só depois fala
+AVANCO = 0.30                                     # a voz entra 0,3 s depois do primeiro fotograma
+pf = [ini[sum(G[:i])] for i in range(6)]          # instante em que começa cada frase, dentro da narração
+T = [(pf[i + 1] if i < 5 else dn + 0.35) - (pf[i] if i else -AVANCO) for i in range(6)]
+T.append(da + 0.30)
+final = sum(T[:6])
+# a ferramenta entra depois de «Por isso fiz uma ferramenta» e sai quando começa «Comenta BOM ANO»
+d1 = fal[nn][1] - fal[nn][0]
+c0 = ia[0] + 0.38 * d1; c1 = (ia[1] - 0.05) if len(ia) > 1 else ia[0] + d1
+open(os.path.join(a.saida, 'tempos.txt'), 'w').write(','.join(f'{x:.2f}' for x in T) + f'\ncortes={c0:.2f},{c1:.2f}\nacorde_final={final:.2f}\nnarracao={dn:.2f}\navatar={da:.2f}\n')
+print('tempos:', ','.join(f'{x:.2f}' for x in T), f'| cortes {c0:.2f},{c1:.2f} | filme {sum(T):.1f} s | acorde final aos {final:.2f} s | avatar {da:.2f} s')
