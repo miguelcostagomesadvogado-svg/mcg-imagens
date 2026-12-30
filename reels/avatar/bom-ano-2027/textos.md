@@ -7,7 +7,9 @@ cada desejo, pouco «tu» («fiz», não «fiz-te»; «enviado», não «enviei-
 Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --narracao narracao.wav --avatar RENDER.mp4 --musica M.wav --tempos t1,...,t7 --cortes a,b`
 Música: `reels/avatar/audio/musica-filme-bom-ano.py SAIDA.wav INSTANTE_DO_FECHO CAUDA` (o acorde final cai quando entra o avatar).
 Ecrãs da ferramenta: `python3 reels/avatar/bom-ano-2027/ecras.py` (ecra-a.png e ecra-b.png).
-Cenas (Mixkit, Free License; ids): 4643, 1436, 8729, 47755, 5559, 27760, 45977, 5383, 21632, 6472.
+Cenas (Mixkit, Free License; ids): 4643, 1436, 8729, 47755, 5559, 27760, 45977, 5383, 6472.
+Auditoria do ChatGPT (30 dez. 2026, 23h): aproveitada a viragem em espelho da abertura, a ferramenta mais simples no ecrã,
+a data do exemplo em dia útil e o botão «Seguir» só no fecho; ficou por decidir fotografia ou avatar no fecho.
 
 ## Narração (voz do Dr. Miguel)
 
@@ -16,8 +18,8 @@ Cenas (Mixkit, Free License; ids): 4643, 1436, 8729, 47755, 5559, 27760, 45977, 
 3. Que o trabalho seja pago e respeitado. (trabalho)
 4. Que à mesa não falte ninguém. (família e emigrantes)
 5. E que as heranças demorem muitos anos a chegar. (sucessões)
-6. Quase tudo na vida tem solução. Um prazo que passou, não.
-7. (avatar) Por isso fiz uma ferramenta que responde à pergunta certa: ainda vou a tempo? Comenta BOM ANO para a receber. Bom ano!
+6. Mas, se precisares, desejo que ainda vás a tempo.
+7. (fecho, com a fotografia ou com o avatar) Os direitos têm prazo. Por isso fiz uma ferramenta: «Ainda vou a tempo?». Comenta BOM ANO para a receber. Bom ano!
 
 ## Legenda
 
@@ -27,7 +29,7 @@ Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada,
 
 Que chegues sempre a casa, do trabalho e da estrada. Que o trabalho seja pago e respeitado. Que à mesa não falte ninguém. E que as heranças demorem muitos anos a chegar.
 
-Quase tudo na vida tem solução. Um prazo que passou, não. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
+Mas, se precisares, desejo que ainda vás a tempo. Os direitos têm prazo. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
 
 Comenta BOM ANO para a receber.
 

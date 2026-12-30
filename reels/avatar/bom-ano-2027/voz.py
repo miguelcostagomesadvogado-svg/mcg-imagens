@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Prepara a gravação do Dr. Miguel para o filme de Bom Ano 2027.
 
-Uso: python3 voz.py GRAVACAO [--leitura 2] [--ruido -34] [--pausa 0.32] [--grupos 1,1,1,1,1,2,3]
+Uso: python3 voz.py GRAVACAO [--leitura 2] [--ruido -34] [--pausa 0.32] [--grupos 1,1,1,1,1,1,4]
                    [--cortes "a-b,c-d,..."] [--saida PASTA]
 
 A gravação tem as 7 frases do guião (ver textos.md), uma ou duas leituras seguidas, com uma pausa entre frases.
 O programa encontra os troços de fala pelos silêncios e junta-os por frase segundo --grupos: por omissão, as frases
-1 a 5 são um troço cada, a 6 são dois («Quase tudo na vida tem solução.» | «Um prazo que passou, não.») e a 7 são
-três («Por isso fiz uma ferramenta... ainda vou a tempo?» | «Comenta BOM ANO para a receber.» | «Bom ano!»).
+1 a 6 são um troço cada e a 7 são quatro («Os direitos têm prazo.» | «Por isso fiz uma ferramenta: Ainda vou a
+tempo?» | «Comenta BOM ANO para a receber.» | «Bom ano!»).
 Escreve na pasta de saída:
   narracao.wav  frases 1 a 6, com as pausas dele limitadas a 0,45 s (vai por cima das cenas)
   avatar.mp3    frase 7 (carrega-se no HeyGen como áudio da cena, sem espelhar a voz)
@@ -20,7 +20,7 @@ import argparse, os, re, subprocess, sys
 
 ap = argparse.ArgumentParser(); ap.add_argument('gravacao'); ap.add_argument('--leitura', type=int, default=0)
 ap.add_argument('--ruido', type=float, default=-34.0); ap.add_argument('--pausa', type=float, default=0.32)
-ap.add_argument('--grupos', default='1,1,1,1,1,2,3'); ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
+ap.add_argument('--grupos', default='1,1,1,1,1,1,4'); ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
 a = ap.parse_args(); os.makedirs(a.saida, exist_ok=True)
 G = [int(x) for x in a.grupos.split(',')]; assert len(G) == 7, '--grupos tem 7 números, um por frase'
 N = sum(G)
@@ -68,8 +68,11 @@ pf = [ini[sum(G[:i])] for i in range(6)]          # instante em que começa cada
 T = [(pf[i + 1] if i < 5 else dn + 0.35) - (pf[i] if i else -AVANCO) for i in range(6)]
 T.append(da + 0.30)
 final = sum(T[:6])
-# a ferramenta entra depois de «Por isso fiz uma ferramenta» e sai quando começa «Comenta BOM ANO»
-d1 = fal[nn][1] - fal[nn][0]
-c0 = ia[0] + 0.38 * d1; c1 = (ia[1] - 0.05) if len(ia) > 1 else ia[0] + d1
+# a ferramenta entra a meio de «Por isso fiz uma ferramenta: Ainda vou a tempo?» e sai quando começa «Comenta BOM ANO»
+tr = fal[nn:]
+if len(ia) >= 3:
+    c0 = ia[1] + 0.5 * (tr[1][1] - tr[1][0]); c1 = ia[2] - 0.05
+else:
+    c0 = 0.30 * da; c1 = 0.56 * da
 open(os.path.join(a.saida, 'tempos.txt'), 'w').write(','.join(f'{x:.2f}' for x in T) + f'\ncortes={c0:.2f},{c1:.2f}\nacorde_final={final:.2f}\nnarracao={dn:.2f}\navatar={da:.2f}\n')
 print('tempos:', ','.join(f'{x:.2f}' for x in T), f'| cortes {c0:.2f},{c1:.2f} | filme {sum(T):.1f} s | acorde final aos {final:.2f} s | avatar {da:.2f} s')

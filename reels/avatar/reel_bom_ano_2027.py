@@ -35,21 +35,21 @@ FRASES = [
     ('Que o trabalho seja pago', 'e respeitado.'),                # trabalho
     ('Que à mesa', 'não falte ninguém.'),                         # família e emigrantes
     ('E que as heranças demorem', 'muitos anos a chegar.'),       # sucessões
-    ('Quase tudo na vida tem solução.', 'Um prazo que passou, não.'),  # viragem
+    ('Mas, se precisares, desejo', 'que ainda vás a tempo.'),     # viragem, em espelho da abertura
 ]
 ESTILOS = [2, 1, 1, 1, 1, 2]
-FECHO = ('Por isso fiz uma ferramenta', 'que responde à pergunta certa:')
+FECHO = ('Os direitos têm prazo.', 'Por isso fiz uma ferramenta:')
 # Planos de cada frase: (id do Mixkit, início no original em s, peso, margem esquerda do corte 0..0.68, brilho)
 PLANOS = [
     [('4643', 1.6, 1.0, 0.342, 0.0)],
     [('1436', 2.0, 0.8, 0.20, 0.0), ('8729', 5.8, 1.2, 0.40, 0.0)],
     [('47755', 3.0, 1.0, 0.55, 0.02), ('5559', 6.0, 1.0, 0.27, -0.07)],
-    [('27760', 2.0, 0.8, 0.342, 0.0), ('45977', 3.0, 1.2, 0.342, -0.02)],
-    [('5383', 2.0, 1.25, 0.342, -0.05), ('21632', 2.0, 0.75, 0.342, -0.05)],
+    [('27760', 2.0, 0.85, 0.342, 0.0), ('45977', 3.0, 1.15, 0.342, -0.02)],
+    [('5383', 2.0, 1.0, 0.342, -0.05)],
     [('6472', 5.6, 1.0, 0.52, 0.04)],
 ]
-TEMPOS = [3.6, 3.4, 3.0, 3.0, 3.4, 4.2, 8.0]  # estimativa; com a voz, medem-se na gravação
-CORTES = (2.7, 5.5)
+TEMPOS = [3.6, 3.4, 3.0, 3.0, 3.4, 3.6, 8.6]  # estimativa; com a voz, medem-se na gravação
+CORTES = (2.5, 4.7)
 FOTO_FINAL = os.path.join(REPO, 'fotos', 'miguel-oficial-retrato.jpg')  # só na pré-montagem
 GRADE = ('eq=contrast=1.06:saturation=0.92:gamma=0.97:brightness={b},'
          'colorbalance=rs=0.01:bs=0.0:rm=0.04:bm=-0.03:rh=0.05:bh=-0.06,'
@@ -145,30 +145,32 @@ def gradiente(saida):
     im = Image.new('RGBA', (W, H), (6, 14, 30, 0)); im.putalpha(g.resize((W, H))); im.save(saida)
 
 
-def ecra(captura, saida):
-    """A ferramenta em ecrã inteiro, durante a frase do fecho: título e o ecrã verdadeiro do site."""
+def ecra(capturas, saida):
+    """A ferramenta em ecrã inteiro, durante a frase do fecho: o nome, quantos prazos tem e os ecrãs verdadeiros do
+    site (primeiro a pergunta, depois também a resposta). Pouco texto, para se ler em dois segundos."""
     im = Image.new('RGBA', (W, H), (13, 22, 43, 255)); d = ImageDraw.Draw(im)
     f1 = _f('montserrat-600-normal', 34); t1 = '34 PRAZOS DO DIA A DIA'
-    _escreve(d, (W - _larg(d, t1, f1, 8)) / 2, 196, t1, f1, WHITE + (215,), 8)
-    f2 = _f('playfair-display-700-italic', 92); t2 = 'Ainda vou a tempo?'
-    _escreve(d, (W - _larg(d, t2, f2)) / 2, 258, t2, f2, GOLD + (255,))
-    c = Image.open(captura).convert('RGB'); lw = 900; c = c.resize((lw, int(c.height * lw / c.width)), Image.LANCZOS)
-    if c.height > 976:
-        c = c.crop((0, 0, lw, 976))
-    x, y = (W - lw) // 2, 452
-    d.rounded_rectangle((x - 5, y - 5, x + lw + 4, y + c.height + 4), radius=40, outline=GOLD + (255,), width=4)
-    m = Image.new('L', c.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, lw - 1, c.height - 1), radius=36, fill=255)
-    im.paste(c, (x, y), m); im.save(saida)
+    _escreve(d, (W - _larg(d, t1, f1, 8)) / 2, 236, t1, f1, WHITE + (215,), 8)
+    f2 = _f('playfair-display-700-italic', 96); t2 = 'Ainda vou a tempo?'
+    _escreve(d, (W - _larg(d, t2, f2)) / 2, 300, t2, f2, GOLD + (255,))
+    lw = 940; x = (W - lw) // 2; y = 520
+    for cap in capturas:
+        c = Image.open(cap).convert('RGB'); c = c.resize((lw, int(c.height * lw / c.width)), Image.LANCZOS)
+        d.rounded_rectangle((x - 5, y - 5, x + lw + 4, y + c.height + 4), radius=40, outline=GOLD + (255,), width=4)
+        m = Image.new('L', c.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, lw - 1, c.height - 1), radius=36, fill=255)
+        im.paste(c, (x, y), m); y += c.height + 48
+    im.save(saida)
 
 
 def cartao(saida):
-    """Cartão final: a ferramenta e a palavra. Aparece quando a ferramenta sai do ecrã."""
+    """Cartão final, com um só apelo: a ferramenta, a palavra e a assinatura."""
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    x0, x1, y0, y1 = 96, W - 96, 1196, 1396
+    x0, x1, y0, y1 = 96, W - 96, 1176, 1420
     d.rounded_rectangle((x0, y0, x1, y1), 34, fill=NAVY + (238,), outline=GOLD + (255,), width=3)
     f = _f('playfair-display-700-italic', 58); t = '«Ainda vou a tempo?»'
-    _escreve(d, (W - _larg(d, t, f)) / 2, y0 + 30, t, f, GOLD + (255,))
-    d.text((W / 2, y0 + 146), 'Comenta BOM ANO para a receber', font=marca._f('s', 36), fill=WHITE + (255,), anchor='mm')
+    _escreve(d, (W - _larg(d, t, f)) / 2, y0 + 26, t, f, GOLD + (255,))
+    d.text((W / 2, y0 + 140), 'Comenta BOM ANO para a receber', font=marca._f('s', 38), fill=WHITE + (255,), anchor='mm')
+    d.text((W / 2, y0 + 204), 'MIGUEL COSTA GOMES  ·  ADVOGADO  ·  mcgadvogado.pt', font=marca._f('s', 26), fill=GOLD + (235,), anchor='mm')
     im.save(saida)
 
 
@@ -235,12 +237,15 @@ def main():
     tf = sum(T[:6])
     n = os.path.join(tmp, 'nome.png'); nome(n); cam.append((n, tf + 0.3, tf + c0))
     p = os.path.join(tmp, 'fecho.png'); letras(FECHO, p, 1, topo=1196, k=0.86); cam.append((p, tf + 0.12, tf + c0))
-    ea = os.path.join(tmp, 'ecra-a.png'); ecra(os.path.join(PASTA, 'ecra-a.png'), ea); cam.append((ea, tf + c0, tf + cm + 0.3))
-    eb = os.path.join(tmp, 'ecra-b.png'); ecra(os.path.join(PASTA, 'ecra-b.png'), eb); cam.append((eb, tf + cm - 0.28, tf + c1))
+    pa, pb = os.path.join(PASTA, 'ecra-a.png'), os.path.join(PASTA, 'ecra-b.png')
+    ca = tf + c0 + 0.38 * (c1 - c0)   # a resposta junta-se à pergunta um pouco antes de meio
+    ea = os.path.join(tmp, 'ecra-a.png'); ecra([pa], ea); cam.append((ea, tf + c0, ca + 0.3))
+    eb = os.path.join(tmp, 'ecra-b.png'); ecra([pa, pb], eb); cam.append((eb, ca - 0.28, tf + c1))
     c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, tf + c1 - 0.1, None))
-    p = os.path.join(tmp, 'bomano.png'); letras(('', 'Bom ano!'), p, 2, topo=980, k=1.15)
+    p = os.path.join(tmp, 'bomano.png'); letras(('', 'Bom ano!'), p, 2, topo=950, k=1.15)
     cam.append((p, min(tf + c1 + 0.9, total - 1.4), None))
-    s = os.path.join(tmp, 'seguir.png'); marca.seguir(s); cam.append((s, None, None))
+    # o botão «Seguir» só aparece no fecho, quando o Dr. Miguel entra, para não quebrar o filme
+    s = os.path.join(tmp, 'seguir.png'); marca.seguir(s); cam.append((s, tf + 0.2, None))
     if a.avatar:
         ia = os.path.join(tmp, 'ia.png'); nota_ia(ia); cam.append((ia, tf, None))
     ent = ['-i', base]; filt = []; prev = '0:v'
