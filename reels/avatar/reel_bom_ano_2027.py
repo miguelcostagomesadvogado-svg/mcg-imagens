@@ -2,10 +2,10 @@
 """Filme de Bom Ano 2027 da MCG: cenas reais, narração gravada pelo Dr. Miguel e frase final com o avatar.
 
 Uso:
-  python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--voz VOZ.mp3] [--avatar RENDER.mp4] [--musica M.wav]
+  python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--narracao narracao.wav] [--avatar RENDER.mp4] [--musica M.wav]
           [--tempos 3.8,3.0,4.4,3.6,4.4,3.3,2.3] [--sem-cartao]
 
-Sem --voz nem --avatar sai a pré-montagem: tempos estimados, fotografia no lugar do avatar e só música.
+Sem --narracao nem --avatar sai a pré-montagem: tempos estimados, fotografia no lugar do avatar e só música.
 Regras (Dr. Miguel, 30 dez. 2026): filme com as pessoas como protagonistas; o Dr. Miguel só aparece no fim;
 o apelo «comenta BOM ANO» não é dito, fica no cartão final; acaba com a voz; sem ecrã preto; botão «Seguir»
 em baixo à esquerda; música original da MCG 11 dB abaixo da voz.
@@ -137,7 +137,7 @@ def nota_ia(saida):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--voz'); ap.add_argument('--avatar')
+    ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--narracao'); ap.add_argument('--avatar')
     ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--sem-cartao', action='store_true')
     a = ap.parse_args()
@@ -206,14 +206,18 @@ def main():
         filt.append(f'[{k}:v]{fx}[o{k}];[{prev}][o{k}]overlay=0:0{en}[v{k}]'); prev = f'v{k}'
     # 5) som
     nm = len(cam) + 1; ent += ['-i', a.musica]
-    if a.voz:
+    if a.narracao:
         def vol(f):
-            o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
+            o = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-vn', '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr
             return float(re.search(r'mean_volume: (-?[\d.]+)', o).group(1))
-        gv = -16.5 - vol(a.voz); gm = (-16.5 - 11.0) - vol(a.musica)
-        ent += ['-i', a.voz]
-        filt.append(f'[{nm}:a]volume={gm:.1f}dB,afade=t=out:st={total - 0.6:.2f}:d=0.6[m];[{nm + 1}:a]volume={gv:.1f}dB[vz];'
-                    f'[m][vz]amix=inputs=2:normalize=0,alimiter=limit=0.89,atrim=0:{total:.3f}[a]')
+        # voz = narração (entra 0,30 s depois do primeiro fotograma) + som do render do avatar (no início do fecho)
+        gv = -16.5 - vol(a.narracao); gm = (-16.5 - 11.0) - vol(a.musica)
+        ent += ['-i', a.narracao]; mist = f'[{nm + 1}:a]volume={gv:.1f}dB,adelay=300[n];'; vozes = '[n]'; k = 2
+        if a.avatar:
+            ga = -16.5 - vol(a.avatar); ent += ['-i', a.avatar]
+            mist += f'[{nm + 2}:a]volume={ga:.1f}dB,adelay={int(tf * 1000)}[av];'; vozes += '[av]'; k = 3
+        filt.append(f'[{nm}:a]volume={gm:.1f}dB,afade=t=out:st={total - 0.6:.2f}:d=0.6[m];' + mist +
+                    f'[m]{vozes}amix=inputs={k}:normalize=0,alimiter=limit=0.89,atrim=0:{total:.3f}[a]')
     else:
         filt.append(f'[{nm}:a]afade=t=out:st={total - 0.6:.2f}:d=0.6,alimiter=limit=0.89,atrim=0:{total:.3f}[a]')
     run(ent + ['-filter_complex', ';'.join(filt), '-map', f'[{prev}]', '-map', '[a]', '-t', f'{total:.3f}', '-r', str(FPS),
