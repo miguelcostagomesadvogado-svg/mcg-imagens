@@ -4,6 +4,7 @@
 Uso:
   python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--narracao narracao.wav] [--voz-fecho fecho.mp3 | --avatar RENDER.mp4]
           [--musica M.wav] [--tempos 3.8,3.4,3.2,3.4,3.2,3.4,3.4,9.2] [--cortes 2.6,4.8] [--seguir fecho|sempre] [--com-cartao] [--capa-inicio 0.5]
+          [--ecra-final perola|base]
 
 --tempos: sete frases de narração e a duração do fecho. --cortes: instantes, dentro do fecho, em que entra
 «que ainda vás a tempo.» e em que entra o ecrã final. Sem --narracao sai a pré-montagem (tempos estimados, só música).
@@ -166,25 +167,39 @@ def cartao(saida):
 OURO_ADV, CREME = (137, 81, 8), (250, 243, 226)  # o dourado de «ADVOGADO» na capa; o creme do site
 
 
-def ecra_final(saida, topo=1076):
-    """Ecrã final com as cores da marca, como na capa: «Bom ano!» e «ADVOGADO» no dourado da capa, «MCG» e o nome no
-    azul-marinho da marca, sobre um cartão creme (o azul-marinho só se lê sobre base clara). Sem traços."""
+PEROLA = (247, 243, 233)  # branco-pérola
+
+
+def ecra_final(saida, topo=1110, estilo='perola'):
+    """Ecrã final sem cartão e sem traços (Dr. Miguel, 31 dez. 2026).
+    'perola': letras em branco-pérola diretamente sobre a fotografia, que escurece suavemente por baixo delas;
+    'base': a fotografia dissolve-se em branco-pérola e as letras ficam nas cores da capa (dourado e azul-marinho)."""
     S = 2  # desenha ao dobro e reduz, para as letras ficarem lisas
     im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    caixa = (96, topo, W - 96, topo + 520)
-    d.rounded_rectangle(tuple(v * S for v in caixa), radius=46 * S, fill=CREME + (247,))
+    c1, c2 = (OURO_ADV, NAVY) if estilo == 'base' else (PEROLA, PEROLA)
 
     def centro(t, f, y, cor, tr=0):
         _escreve(d, (W * S - _larg(d, t, f, tr)) / 2, y * S, t, f, cor + (255,), tr)
-    centro('Bom ano!', _f('lora-700-italic', 132 * S), topo + 24, OURO_ADV)
-    centro('MCG', _f('playfair-display-700-normal', 112 * S), topo + 190, NAVY)
-    centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 330, NAVY)
-    centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 394, OURO_ADV, 12 * S)
-    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 448, NAVY)
+    centro('Bom ano!', _f('lora-700-italic', 132 * S), topo, c1)
+    centro('MCG', _f('playfair-display-700-normal', 112 * S), topo + 172, c2)
+    centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 312, c2)
+    centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 378, c1, 12 * S)
+    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 434, c2)
     im = im.resize((W, H), Image.LANCZOS)
-    som = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(som).rounded_rectangle((caixa[0], caixa[1] + 10, caixa[2], caixa[3] + 14), radius=46, fill=(0, 0, 0, 150))
-    Image.alpha_composite(som.filter(ImageFilter.GaussianBlur(22)), im).save(saida)
+
+    def suave(x):
+        x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+    g = Image.new('L', (1, H), 0)
+    for y in range(H):
+        if estilo == 'base':
+            g.putpixel((0, y), int(255 * suave((y - (topo - 250)) / 235)))
+        else:
+            g.putpixel((0, y), int(205 * suave((y - (topo - 300)) / 380)))
+    fundo = Image.new('RGBA', (W, H), (PEROLA if estilo == 'base' else (6, 14, 30)) + (0,)); fundo.putalpha(g.resize((W, H)))
+    if estilo != 'base':  # sombra macia atrás das letras claras
+        som = Image.new('RGBA', (W, H), (0, 0, 0, 0)); som.putalpha(im.getchannel('A').point(lambda v: int(v * 0.55)))
+        fundo = Image.alpha_composite(fundo, som.filter(ImageFilter.GaussianBlur(9)))
+    Image.alpha_composite(fundo, im).save(saida)
 
 
 def nota_ia(saida):
@@ -199,6 +214,7 @@ def main():
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir', choices=('nao', 'fecho', 'sempre'), default='nao')
     ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
+    ap.add_argument('--ecra-final', choices=('perola', 'base'), default='perola', help='letras em branco-pérola sobre a fotografia, ou fundo branco-pérola com as cores da capa')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
@@ -256,7 +272,7 @@ def main():
     if a.com_cartao:
         letras(('', 'Bom ano!'), p, 2, topo=930, k=1.2, extra=(('MIGUEL COSTA GOMES  ·  ADVOGADO', 30, WHITE), ('mcgadvogado.pt', 26, GOLD)))
     else:
-        ecra_final(p)  # letras da capa, a pedido do Dr. Miguel (31 dez. 2026)
+        ecra_final(p, estilo=a.ecra_final)  # sem cartão nem traços, a pedido do Dr. Miguel (31 dez. 2026)
     cam.append((p, tf + c1 + 0.1, None))
     if a.com_cartao:  # 31 dez. 2026: o Dr. Miguel tirou o apelo do vídeo; fica na legenda e no primeiro comentário
         c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, min(tf + c1 + 0.9, total - 2.6), None))
@@ -288,12 +304,13 @@ def main():
         ent += ['-i', a.narracao]; mist = f'[{nm + 1}:a]volume={gv:.1f}dB,adelay={int(300 + ci * 1000)}[n];'; vozes = '[n]'; k = 2
         fecho = a.avatar or a.voz_fecho
         if fecho:
-            ga = -16.5 - vol(fecho); ent += ['-i', fecho]
+            ga = gv if a.voz_fecho else -16.5 - vol(fecho)   # a gravação dele leva o mesmo ganho na narração e no fecho
+            ent += ['-i', fecho]
             mist += f'[{nm + 2}:a]volume={ga:.1f}dB,adelay={int(tf * 1000)}[av];'; vozes += '[av]'; k = 3
         filt.append(f'[{nm}:a]volume={gm:.1f}dB,afade=t=out:st={total - 0.6:.2f}:d=0.6[m];' + mist +
-                    f'[m]{vozes}amix=inputs={k}:normalize=0,alimiter=limit=0.89,atrim=0:{total:.3f}[a]')
+                    f'[m]{vozes}amix=inputs={k}:normalize=0,alimiter=limit=0.84:level=false,atrim=0:{total:.3f}[a]')
     else:
-        filt.append(f'[{nm}:a]afade=t=out:st={total - 0.6:.2f}:d=0.6,alimiter=limit=0.89,atrim=0:{total:.3f}[a]')
+        filt.append(f'[{nm}:a]afade=t=out:st={total - 0.6:.2f}:d=0.6,alimiter=limit=0.84:level=false,atrim=0:{total:.3f}[a]')
     run(ent + ['-filter_complex', ';'.join(filt), '-map', f'[{prev}]', '-map', '[a]', '-t', f'{total:.3f}', '-r', str(FPS),
                '-c:v', 'libx264', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                '-movflags', '+faststart', a.saida])
