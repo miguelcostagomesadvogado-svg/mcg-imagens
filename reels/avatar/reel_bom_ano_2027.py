@@ -10,8 +10,8 @@ Uso:
 O fecho usa a fotografia verdadeira do Dr. Miguel (com --voz-fecho, a voz dele por cima) ou, com --avatar, o render.
 
 Regras (Dr. Miguel, 30 e 31 dez. 2026): menos anúncio, mais cinema, mais humanidade: rostos, abraços e luz quente;
-cada desejo liga a uma área do escritório; pouco «tu»; o Dr. Miguel só aparece no fim; a ferramenta não é demonstrada
-no filme, fica numa linha do ecrã final e na legenda; letras de título de cinema na abertura e na viragem e serifa
+cada desejo liga a uma área do escritório; pouco «tu»; o Dr. Miguel só aparece no fim; a ferramenta não entra no filme
+(nem demonstração nem apelo «comenta»): fica na legenda e no primeiro comentário; letras de título de cinema na abertura e na viragem e serifa
 cheia nas frases do meio; acaba com a voz; sem ecrã preto; botão «Seguir» em baixo à esquerda, só no fecho (com
 --seguir-sempre, o filme todo); música original da MCG 11 dB abaixo da voz.
 """
@@ -175,6 +175,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--narracao'); ap.add_argument('--avatar')
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir-sempre', action='store_true')
+    ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
@@ -227,9 +228,10 @@ def main():
     p = os.path.join(tmp, 'fecho1.png'); letras(FECHO_1, p, 1, topo=1180, k=0.92); cam.append((p, tf + 0.14, tf + c0))
     p = os.path.join(tmp, 'fecho2.png'); letras(FECHO_2, p, 2, topo=1170, k=0.92); cam.append((p, tf + c0 + 0.05, tf + c1))
     p = os.path.join(tmp, 'bomano.png')
-    letras(('', 'Bom ano!'), p, 2, topo=930, k=1.2, extra=(('MIGUEL COSTA GOMES  ·  ADVOGADO', 30, WHITE), ('mcgadvogado.pt', 26, GOLD)))
+    letras(('', 'Bom ano!'), p, 2, topo=930 if a.com_cartao else 1030, k=1.2, extra=(('MIGUEL COSTA GOMES  ·  ADVOGADO', 30, WHITE), ('mcgadvogado.pt', 26, GOLD)))
     cam.append((p, tf + c1 + 0.1, None))
-    c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, min(tf + c1 + 0.9, total - 2.6), None))
+    if a.com_cartao:  # 31 dez. 2026: o Dr. Miguel tirou o apelo do vídeo; fica na legenda e no primeiro comentário
+        c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, min(tf + c1 + 0.9, total - 2.6), None))
     # o botão «Seguir» só aparece no fecho, quando o Dr. Miguel entra, para não quebrar o filme
     s = os.path.join(tmp, 'seguir.png'); marca.seguir(s); cam.append((s, None if a.seguir_sempre else tf + 0.2, None))
     if a.avatar:

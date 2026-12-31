@@ -52,7 +52,7 @@ Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado
 
 #Portugal #DefendaOsSeusDireitos #BomAno #AnoNovo2027 #ConheçaOsSeusDireitos
 
-## Primeiro comentário
+## Primeiro comentário (fixar no topo: o apelo saiu do vídeo a 31 dez. 2026, por decisão do Dr. Miguel, e vive aqui e na legenda)
 
 Comenta BOM ANO para receber, por mensagem privada, o acesso à ferramenta «Ainda vou a tempo?», que mostra até quando se pode exercer um direito. Bom ano!
 
