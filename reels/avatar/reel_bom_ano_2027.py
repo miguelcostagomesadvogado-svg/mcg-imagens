@@ -45,7 +45,7 @@ FECHO_1 = ('Mas, se algum dia', 'precisares de mim…')
 FECHO_2 = ('', 'que ainda vás a tempo.')
 # Planos de cada frase: (id do Mixkit, início no original em s, peso, margem esquerda do corte 0..0.68, brilho[, velocidade])
 PLANOS = [
-    [('4643', 0.3, 1.0, 0.342, 0.0, 0.85)],  # do encontro ao abraço, um pouco mais lento: o rosto fica sempre no enquadramento
+    [('4643', 0.3, 0.58, 0.342, 0.0), ('7678', 0.8, 0.42, 0.40, -0.02)],   # abraço à velocidade natural (o rosto sai da imagem depois dos 3,9 s) + pai a levantar a criança ao pôr do sol  # do encontro ao abraço, um pouco mais lento: o rosto fica sempre no enquadramento
     [('18258', 3.0, 0.8, 0.40, -0.04), ('52242', 3.0, 1.2, 0.342, -0.02)],
     [('1436', 2.0, 1.0, 0.20, 0.0), ('4872', 3.0, 1.0, 0.342, -0.02)],
     [('23046', 3.0, 0.8, 0.342, 0.0), ('23095', 3.0, 1.2, 0.342, -0.04)],

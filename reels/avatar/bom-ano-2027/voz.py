@@ -2,7 +2,7 @@
 """Prepara a gravação do Dr. Miguel para o filme de Bom Ano 2027.
 
 Uso: python3 voz.py GRAVACAO [--janela 98.5-129.5] [--leitura 2] [--limiar 27] [--pausa 0.32]
-                   [--grupos 1,1,1,1,1,1,1,3] [--cortes "a-b,c-d,..."] [--forte] [--saida PASTA]
+                   [--grupos 1,1,1,1,1,1,1,3] [--cortes "a-b,c-d,..."] [--igualar voz-referencia.json] [--forte] [--saida PASTA]
 
 A gravação tem as 8 frases do guião (ver textos.md), uma ou mais leituras seguidas, com uma pausa entre frases.
 O programa:
@@ -32,6 +32,7 @@ ap.add_argument('--janela'); ap.add_argument('--limiar', type=float, default=27.
 ap.add_argument('--grupos', default='1,1,1,1,1,1,1,3'); ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
 ap.add_argument('--reducao', type=float, default=0.9, help='quanto do ruído de fundo se tira (0 a 1)')
 ap.add_argument('--entre-frases', default='0.40-0.60', help='pausa mínima e máxima entre frases, em segundos')
+ap.add_argument('--igualar', help='ficheiro de referência (voz-referencia.json): acerta o timbre médio desta gravação pelo da referência, com um filtro fixo (sem portas nem cortes no tempo)')
 ap.add_argument('--esses', type=float, default=-7.0, help='com --forte: quanto descem os «s» e «ch» acima dos 3,6 kHz, em dB (telemóvel perto de mais da boca)')
 ap.add_argument('--forte', action='store_true', help='limpeza mais forte, para gravações com mais sopro ou eco da sala: tira mais ruído, baixa o que fica entre as palavras e amacia os agudos')
 a = ap.parse_args(); os.makedirs(a.saida, exist_ok=True)
@@ -76,6 +77,25 @@ ruido = np.concatenate(amostra) if amostra else x[:SR]
 y = nr.reduce_noise(y=x, sr=SR, y_noise=ruido[:SR * 20], stationary=True, prop_decrease=max(a.reducao, 0.97) if a.forte else a.reducao, n_fft=2048,
                     n_std_thresh_stationary=1.5, time_mask_smooth_ms=60, freq_mask_smooth_hz=400)
 y = sosfiltfilt(butter(4, 105, 'highpass', fs=SR, output='sos'), y) if a.forte else sosfiltfilt(butter(2, 80, 'highpass', fs=SR, output='sos'), y)
+if a.igualar:
+    # timbre igual ao da gravação de referência: compara-se o espetro médio da fala (só nos troços usados) com o da
+    # referência e aplica-se a diferença como um filtro fixo, suave (1/6 de oitava), entre -14 e +4 dB
+    import json
+    from scipy.signal import stft, firwin2, fftconvolve
+    R = json.load(open(a.igualar, encoding='utf-8')); cs = np.array(R['hz']); alvo_db = np.array(R['db'])
+    if a.cortes:
+        jan = [tuple(float(v) for v in c.split('-')) for c in a.cortes.split(',')]; base = np.concatenate([y[int(u * SR):int(v * SR)] for u, v in jan])
+    elif a.janela:
+        u, v = [float(k) for k in a.janela.split('-')]; base = y[int(u * SR):int(v * SR)]
+    else:
+        base = y
+    fq, _, Z = stft(base, SR, nperseg=4096, noverlap=3072); P = np.abs(Z) ** 2
+    tt = P[(fq >= 150) & (fq < 4000)].sum(axis=0); S = P[:, tt > np.percentile(tt, 95) * 10 ** (-2.5)].mean(axis=1)
+    cur = np.array([10 * np.log10(S[(fq >= c * 2 ** (-1 / 12)) & (fq < c * 2 ** (1 / 12))].mean() + 1e-20) for c in cs]); cur -= cur[(cs >= 200) & (cs <= 1500)].mean()
+    gdb = np.clip(alvo_db - cur, -14.0, 4.0); gdb = np.convolve(np.pad(gdb, 2, mode='edge'), np.ones(5) / 5, mode='valid'); gdb[cs < 150] = 0.0
+    print('igualar (Hz:dB):', ' '.join(f'{c:.0f}:{v:+.0f}' for c, v in zip(cs[::3], gdb[::3])))
+    ff = np.concatenate(([0.0], cs, [SR / 2])); gg = 10 ** (np.concatenate(([0.0], gdb, [gdb[-1]])) / 20)
+    h = firwin2(2049, ff, gg, fs=SR); y = fftconvolve(y, h, mode='full')[1024:1024 + len(y)]
 if a.forte:
     # sopro agarrado à voz (só existe enquanto ele fala, por isso o perfil dos silêncios não o apanha): nos instantes de
     # vogal, o que está acima dos 5 kHz é quase só sopro e desce 14 dB; nos «s» e «ch», que vivem aí, não se mexe
