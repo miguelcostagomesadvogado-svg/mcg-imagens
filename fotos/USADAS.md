@@ -276,3 +276,6 @@ ct-arrend-4.jpg (Pexels 6964345, capa: senhora de cabelo preto comprido e camiso
 
 ## 2026-12-30 (Como trabalhamos 10h00 · Avenças, condições comuns, carrossel de 6, guia AVENÇA; Unsplash sem ligação, usada foto já descarregada e nunca publicada)
 ct-sp-f4-11.jpg (photo-1677028096666, capa: pai, mãe, filho pequeno e bebé num sofá verde, a sorrir; n.º 4 da lista de 23 dez.; não voltar a usar esta família, que é a mesma de ct-sp-f4-08, -09, -10 e -12) · miguel-oficial-retrato.jpg no fecho.
+
+## 2026-12-31 (Pexels; Unsplash sem ligação)
+2026-12-31-cama-a.jpg (pexels 9462741, 10h30, senhora a estender um lençol na cama; não voltar a usar) · 2026-12-31-extrato-d.jpg (pexels 6919757, capa 12h30, senhora de preto com a mão na cabeça e papéis na mesa; não voltar a usar) · 2026-12-31-pai-a.jpg (pexels 2450224, 18h00, pai com criança a dormir ao ombro) · 2026-12-31-janela-d.jpg (pexels 35391620, capa 20h00 Património, senhora loira à janela; não voltar a usar) · miguel-cover.jpg nos fechos. Não usadas: cama-b (9788327, roupa pouco profissional), cama-c (9462328, disponível), extrato-a (7640436, disponível), extrato-b (5900093, logótipo no portátil), extrato-c (6964334, disponível), janela-a (9870242, disponível), janela-b (4383361, de costas), janela-c (8202857, disponível), pai-b (12847983, de costas, preto e branco), pai-c (3617855, disponível).
