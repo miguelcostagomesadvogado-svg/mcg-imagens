@@ -163,6 +163,38 @@ def cartao(saida):
     im.save(saida)
 
 
+OURO_CAPA, CREME = (238, 176, 54), (250, 243, 226)
+
+
+def ecra_final(saida, topo=990):
+    """Ecrã final com as letras da capa: «Bom ano!» em itálico dourado, o traço dourado em arco e a marca MCG."""
+    import math
+    S = 2  # desenha ao dobro e reduz, para o traço ficar liso
+    im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+
+    def centro(t, f, y, cor, tr=0):
+        _escreve(d, (W * S - _larg(d, t, f, tr)) / 2, y * S, t, f, cor + (255,), tr)
+    centro('Bom ano!', _f('lora-700-italic', 156 * S), topo, OURO_CAPA)
+    x0, x1, yb, alt, esp = (W / 2 - 300) * S, (W / 2 + 300) * S, (topo + 234) * S, 26 * S, 9 * S
+    cima = []; baixo = []
+    for i in range(61):
+        t = i / 60; x = x0 + (x1 - x0) * t; y = yb - alt * math.sin(math.pi * t) + 10 * S * t
+        cima.append((x, y)); baixo.append((x, y + esp * math.sin(math.pi * t) ** 0.7))
+    d.polygon(cima + baixo[::-1], fill=OURO_CAPA + (255,))
+    centro('MCG', _f('playfair-display-700-normal', 118 * S), topo + 250, CREME)
+    centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 396, CREME)
+    centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 458, OURO_CAPA, 12 * S)
+    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 514, CREME)
+    im = im.resize((W, H), Image.LANCZOS)
+    som = Image.new('RGBA', (W, H), (0, 0, 0, 0)); som.paste((0, 0, 0, 255), (0, 0, W, H), im.split()[3])
+    mancha = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(mancha).rounded_rectangle((60, topo - 90, W - 60, topo + 620), radius=160, fill=(6, 10, 20, 170))
+    out = mancha.filter(ImageFilter.GaussianBlur(90))
+    for desf in (16, 6):
+        out = Image.alpha_composite(out, som.filter(ImageFilter.GaussianBlur(desf)))
+    Image.alpha_composite(out, im).save(saida)
+
+
 def nota_ia(saida):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.text((W / 2, 52), 'Imagem final gerada com IA · avatar autorizado de Miguel Costa Gomes', font=marca._f('s', 19),
@@ -227,7 +259,10 @@ def main():
     p = os.path.join(tmp, 'fecho1.png'); letras(FECHO_1, p, 1, topo=1180, k=0.92); cam.append((p, tf + 0.14, tf + c0))
     p = os.path.join(tmp, 'fecho2.png'); letras(FECHO_2, p, 2, topo=1170, k=0.92); cam.append((p, tf + c0 + 0.05, tf + c1))
     p = os.path.join(tmp, 'bomano.png')
-    letras(('', 'Bom ano!'), p, 2, topo=930 if a.com_cartao else 1030, k=1.2, extra=(('MIGUEL COSTA GOMES  ·  ADVOGADO', 30, WHITE), ('mcgadvogado.pt', 26, GOLD)))
+    if a.com_cartao:
+        letras(('', 'Bom ano!'), p, 2, topo=930, k=1.2, extra=(('MIGUEL COSTA GOMES  ·  ADVOGADO', 30, WHITE), ('mcgadvogado.pt', 26, GOLD)))
+    else:
+        ecra_final(p)  # letras da capa, a pedido do Dr. Miguel (31 dez. 2026)
     cam.append((p, tf + c1 + 0.1, None))
     if a.com_cartao:  # 31 dez. 2026: o Dr. Miguel tirou o apelo do vídeo; fica na legenda e no primeiro comentário
         c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, min(tf + c1 + 0.9, total - 2.6), None))
