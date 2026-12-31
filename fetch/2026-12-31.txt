@@ -1,0 +1,14 @@
+2026-12-31-cama-a.jpg https://images.pexels.com/photos/9462741/pexels-photo-9462741.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-cama-b.jpg https://images.pexels.com/photos/9788327/pexels-photo-9788327.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-cama-c.jpg https://images.pexels.com/photos/9462328/pexels-photo-9462328.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-extrato-a.jpg https://images.pexels.com/photos/7640436/pexels-photo-7640436.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-extrato-b.jpg https://images.pexels.com/photos/5900093/pexels-photo-5900093.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-extrato-c.jpg https://images.pexels.com/photos/6964334/pexels-photo-6964334.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-extrato-d.jpg https://images.pexels.com/photos/6919757/pexels-photo-6919757.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-pai-a.jpg https://images.pexels.com/photos/2450224/pexels-photo-2450224.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-pai-b.jpg https://images.pexels.com/photos/12847983/pexels-photo-12847983.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-pai-c.jpg https://images.pexels.com/photos/3617855/pexels-photo-3617855.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-janela-a.jpg https://images.pexels.com/photos/9870242/pexels-photo-9870242.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-janela-b.jpg https://images.pexels.com/photos/4383361/pexels-photo-4383361.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-janela-c.jpg https://images.pexels.com/photos/8202857/pexels-photo-8202857.jpeg?auto=compress&cs=tinysrgb&w=1600
+2026-12-31-janela-d.jpg https://images.pexels.com/photos/35391620/pexels-photo-35391620.jpeg?auto=compress&cs=tinysrgb&w=1600
