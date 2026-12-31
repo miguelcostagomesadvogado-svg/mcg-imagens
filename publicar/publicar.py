@@ -298,7 +298,7 @@ PERGUNTAS = _base("perguntas")
 def recolher_perguntas(forcar=False):
     """Ao domingo (a partir das 04h00), junta as dúvidas deixadas nos comentários das
     publicações dos últimos 7 dias em perguntas/AAAA-MM-DD.md, para a "Pergunta da semana".
-    RGPD: guarda só o texto da pergunta — nunca nomes, @ ou identificadores de quem comentou."""
+    Privacidade (Dr. Miguel, 31 dez. 2026): guarda só quantas perguntas há em cada publicação, nunca o texto."""
     hoje = agora()
     if not forcar and (hoje.weekday() != 6 or hoje.hour < 4):
         return None
@@ -306,7 +306,7 @@ def recolher_perguntas(forcar=False):
     if os.path.exists(destino):
         return None
     limite = hoje - dt.timedelta(days=7)
-    perguntas, vistos = [], set()
+    contagem, vistos = {}, set()
     for caminho in sorted(glob.glob(os.path.join(AGENDA, "publicado", "*.json"))):
         with open(caminho, encoding="utf-8") as f:
             peca = json.load(f)
@@ -340,19 +340,19 @@ def recolher_perguntas(forcar=False):
                 if chave in vistos:
                     continue
                 vistos.add(chave)
-                perguntas.append((os.path.basename(caminho)[:-5], t))
+                contagem[(os.path.basename(caminho)[:-5], rede)] = contagem.get((os.path.basename(caminho)[:-5], rede), 0) + 1
     os.makedirs(PERGUNTAS, exist_ok=True)
     linhas = [f"# Perguntas da semana até {hoje:%d/%m/%Y}", "",
-              "Recolhidas automaticamente dos comentários. Só o texto (sem nomes nem @).",
+              "Contagem automática. O texto das perguntas não se guarda aqui: ler nos comentários da publicação.",
               "Responder sempre em termos gerais, sem identificar quem perguntou.", ""]
-    if perguntas:
-        for origem, t in perguntas:
-            linhas.append(f"- ({origem}) {t}")
+    if contagem:
+        for (origem, rede), n in contagem.items():
+            linhas.append(f"- ({origem}) {rede}: {n} pergunta(s)")
     else:
         linhas.append("- (nenhuma pergunta nos comentários desta semana)")
     with open(destino, "w", encoding="utf-8") as f:
         f.write("\n".join(linhas) + "\n")
-    print(f"Perguntas guardadas em {destino}: {len(perguntas)}")
+    print(f"Perguntas guardadas em {destino}: {sum(contagem.values())}")
     return destino
 
 
@@ -361,7 +361,9 @@ def recolher_perguntas(forcar=False):
 #   o Claude escreve "resposta"; o Dr. Miguel aprova -> "aprovado": true -> a Action responde
 #   "ignorar": true -> arquiva sem responder
 # comentarios/respondidos/ e comentarios/ignorados/ -> arquivo
-# RGPD (repositório público): guarda só o texto do comentário, nunca nomes nem @.
+# PRIVACIDADE (repositório público; decisão do Dr. Miguel de 31 dez. 2026): NUNCA guardar aqui o texto dos
+# comentários, nem nomes, nem @. Guarda-se só o registo (IDs, datas, estado) e a ligação à publicação; o texto
+# lê-se na própria rede. O nome do ficheiro impede guias e respostas repetidas: não apagar os registos.
 
 COMENT = _base("comentarios")
 DIAS_COMENT = 7
@@ -471,7 +473,7 @@ def guia_pedido(texto, pub_txt=None):
 
 def enviar_guia(rede, alvo, item, g, pub_txt, link_pub):
     titulo, link = g["titulo"], g["link"]
-    reg = {"rede": rede, "alvo": alvo, "comentario_id": item[0], "comentario": _limpar_txt(item[1]),
+    reg = {"rede": rede, "alvo": alvo, "comentario_id": item[0],
            "quando": item[3].strftime("%Y-%m-%d %H:%M"), "publicacao": pub_txt, "link": link_pub,
            "guia": g["palavra"], "tratado_em": f"{agora():%Y-%m-%d %H:%M}"}
     # Pedido do Dr. Miguel (21 dez. 2026): além do guia, pedir gosto, guardar, partilhar e seguir a página.
@@ -622,6 +624,14 @@ def _limpar_txt(t):
     return re.sub(r"@[\w.]+", "", t or "").strip()
 
 
+def _sem_textos(c):
+    """Privacidade: tira do registo o texto do comentário e o da resposta (que pode repetir dados da pessoa)."""
+    c.pop("comentario", None)
+    if c.get("resposta"):
+        c["resposta"] = "(texto não guardado; ver na publicação)"
+    return c
+
+
 def _pendentes_do_fio(itens, eu):
     """itens: lista (id, texto, autor_e_eu, quando) do fio (comentário + respostas).
     Devolve os comentários de terceiros feitos depois da última intervenção da MCG."""
@@ -696,7 +706,7 @@ def recolher_comentarios(forcar=False):
         if g:
             enviar_guia(rede, alvo, item, g, pub_txt, link)
             return
-        dados = {"rede": rede, "alvo": alvo, "comentario_id": item[0], "comentario": texto,
+        dados = {"rede": rede, "alvo": alvo, "comentario_id": item[0],
                  "quando": item[3].strftime("%Y-%m-%d %H:%M"), "publicacao": pub_txt, "link": link,
                  "resposta": "", "aprovado": False}
         with open(os.path.join(COMENT, "pendentes", nome), "w", encoding="utf-8") as f:
@@ -753,6 +763,7 @@ def recolher_comentarios(forcar=False):
         ig_anuncios = []
     ig_anuncios = list(dict.fromkeys(ig_anuncios + [a["instagram"] for a in antigas() if a.get("instagram")]))
     ja_lidas = {m["id"] for m in media}
+    links = {}
     for mid in ig_anuncios:
         if mid in ja_lidas:
             continue
@@ -767,7 +778,12 @@ def recolher_comentarios(forcar=False):
                 fio.append((r["id"], r.get("text"), r.get("username") == "mcg.advogado", hora(r["timestamp"])))
             for it in _pendentes_do_fio(fio, "mcg.advogado"):
                 if it[3] >= limite:
-                    guardar_pend("instagram", c["id"], it, rotulo(mid, "Anúncio no Instagram"), "")
+                    if not _ja_tratado(f"instagram-{it[0]}.json") and mid not in links:
+                        try:  # sem o texto guardado, a ligação é o caminho para ler o comentário
+                            links[mid] = pedido("GET", mid, {"fields": "permalink"}).get("permalink", "")
+                        except ErroMeta:
+                            links[mid] = ""
+                    guardar_pend("instagram", c["id"], it, rotulo(mid, "Anúncio no Instagram"), links.get(mid, ""))
 
     # Facebook (publicações e Reels da Página)
     posts = []
@@ -823,6 +839,7 @@ def recolher_comentarios(forcar=False):
             c = json.load(f)
         if c.get("aprovado"):
             continue
+        _sem_textos(c)
         c["respondido_a_mao"] = f"{agora():%Y-%m-%d %H:%M}"
         os.makedirs(os.path.join(COMENT, "respondidos"), exist_ok=True)
         with open(os.path.join(COMENT, "respondidos", nome), "w", encoding="utf-8") as f:
@@ -915,6 +932,7 @@ def responder_aprovadas():
                 print(f"Resposta ERRO {caminho}: {e}")
         if destino or c.get("erro"):
             if destino:
+                _sem_textos(c)
                 os.makedirs(os.path.join(COMENT, destino), exist_ok=True)
                 novo = os.path.join(COMENT, destino, os.path.basename(caminho))
             else:
