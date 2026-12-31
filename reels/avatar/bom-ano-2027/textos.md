@@ -1,35 +1,37 @@
 # Filme de Bom Ano 2027: textos (para aprovação do Dr. Miguel; nada publicado)
 
 Plano aprovado a 30 dez. 2026: https://claude.ai/artifact/6syM63EL1hTgqpod4DHWwF
-Versão de 30 dez. 2026 à noite, depois das indicações do Dr. Miguel: mais calor e emoção, uma área do escritório em
-cada desejo, pouco «tu» («fiz», não «fiz-te»; «enviado», não «enviei-te»), letras novas e a ferramenta no fecho.
+Versão de 31 dez. 2026 (madrugada), depois das indicações do Dr. Miguel e das duas revisões do ChatGPT: menos anúncio,
+mais cinema e mais humanidade (rostos, abraços, luz quente); uma área do escritório em cada desejo; pouco «tu»
+(«fiz», não «fiz-te»; «enviado», não «enviei-te»); a ferramenta não é demonstrada no filme, fica numa linha do
+ecrã final e na legenda; fotografia verdadeira no fecho (avatar só se ele o quiser).
 
-Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --narracao narracao.wav --avatar RENDER.mp4 --musica M.wav --tempos t1,...,t7 --cortes a,b`
-Música: `reels/avatar/audio/musica-filme-bom-ano.py SAIDA.wav INSTANTE_DO_FECHO CAUDA` (o acorde final cai quando entra o avatar).
-Ecrãs da ferramenta: `python3 reels/avatar/bom-ano-2027/ecras.py` (ecra-a.png e ecra-b.png).
-Cenas (Mixkit, Free License; ids): 4643, 1436, 8729, 47755, 5559, 27760, 45977, 5383, 6472.
-Auditoria do ChatGPT (30 dez. 2026, 23h): aproveitada a viragem em espelho da abertura, a ferramenta mais simples no ecrã,
-a data do exemplo em dia útil e o botão «Seguir» só no fecho; ficou por decidir fotografia ou avatar no fecho.
+Voz: `python3 reels/avatar/bom-ano-2027/voz.py GRAVACAO --saida PASTA` (dá narracao.wav, fecho.mp3 e tempos.txt)
+Música: `python3 reels/avatar/audio/musica-filme-bom-ano.py SAIDA.wav ACORDE_FINAL CAUDA` (o acorde final cai quando ele aparece)
+Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --narracao narracao.wav --voz-fecho fecho.mp3 --musica M.wav --tempos ... --cortes a,b`
+Cenas (Mixkit, Free License; ids): 4643, 18258, 52242, 1436, 4872, 23046, 23095, 21632, 4764, 5383, 46049, 26716.
+Versão só da ferramenta (para publicidade mais tarde): ecrãs em ecra-a.png e ecra-b.png (`ecras.py`).
 
-## Narração (voz do Dr. Miguel)
+## Narração (voz do Dr. Miguel; uma pausa entre frases)
 
 1. Em 2027, desejo que não precises de mim.
-2. Que chegues sempre a casa, do trabalho e da estrada. (acidentes de trabalho e de viação)
-3. Que o trabalho seja pago e respeitado. (trabalho)
-4. Que à mesa não falte ninguém. (família e emigrantes)
-5. E que as heranças demorem muitos anos a chegar. (sucessões)
-6. Mas, se precisares, desejo que ainda vás a tempo.
-7. (fecho, com a fotografia ou com o avatar) Os direitos têm prazo. Por isso fiz uma ferramenta: «Ainda vou a tempo?». Comenta BOM ANO para a receber. Bom ano!
+2. Que o caminho de volta a casa acabe sempre num abraço. (acidentes de trabalho e de viação)
+3. Que o trabalho seja valorizado e os direitos respeitados. (trabalho)
+4. Que à mesa nunca falte ninguém. (família e emigrantes)
+5. Que haja muitos anos para abraçar quem se ama. (família)
+6. E que as heranças demorem muitos anos a chegar. (sucessões)
+7. Que a vida dê mais motivos para sorrir do que para lutar.
+8. Mas, se algum dia precisares de mim… (pausa) que ainda vás a tempo. (pausa) Bom ano!
 
 ## Legenda
 
 Em 2027, desejo que não precises de mim.
 
-Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada, o acesso à nova ferramenta «Ainda vou a tempo?».
+Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada, a nova ferramenta «Ainda vou a tempo?».
 
-Que chegues sempre a casa, do trabalho e da estrada. Que o trabalho seja pago e respeitado. Que à mesa não falte ninguém. E que as heranças demorem muitos anos a chegar.
+Que o caminho de volta a casa acabe sempre num abraço. Que o trabalho seja valorizado e os direitos respeitados. Que à mesa nunca falte ninguém. Que haja muitos anos para abraçar quem se ama. E que as heranças demorem muitos anos a chegar. Que a vida dê mais motivos para sorrir do que para lutar.
 
-Mas, se precisares, desejo que ainda vás a tempo. Os direitos têm prazo. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
+Mas, se algum dia precisares de mim, que ainda vás a tempo. Os direitos têm prazo. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
 
 Comenta BOM ANO para a receber.
 
@@ -43,7 +45,7 @@ E-mail: miguelcostagomes-11209P@adv.oa.pt
 Telefone / WhatsApp: +351 960 225 890
 Contacto presencial ou por videoconferência (WhatsApp)
 
-Imagem final gerada com IA a partir do avatar autorizado de Miguel Costa Gomes.
+(Só se o fecho for feito com o avatar: «Imagem final gerada com IA a partir do avatar autorizado de Miguel Costa Gomes.»)
 
 Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado.
 
