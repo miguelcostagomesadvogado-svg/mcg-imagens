@@ -4,7 +4,7 @@
 Uso:
   python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--narracao narracao.wav] [--voz-fecho fecho.mp3 | --avatar RENDER.mp4]
           [--musica M.wav] [--tempos 3.8,3.4,3.2,3.4,3.2,3.4,3.4,9.2] [--cortes 2.6,4.8] [--seguir fecho|sempre] [--com-cartao] [--capa-inicio 0.5]
-          [--ecra-final capa|capa-claro|ouro-perola|perola]
+          [--ecra-final capa|capa-claro|ouro-perola|perola] [--sons]
 
 --tempos: sete frases de narração e a duração do fecho. --cortes: instantes, dentro do fecho, em que entra
 «que ainda vás a tempo.» e em que entra o ecrã final. Sem --narracao sai a pré-montagem (tempos estimados, só música).
@@ -208,12 +208,41 @@ def nota_ia(saida):
     im.save(saida)
 
 
+SONS_DIR = os.path.join(AQUI, 'bom-ano-2027', 'sons')
+# sons de ambiente (--sons): ficheiro, início do excerto, duração, frase (0 a 6), plano dentro da frase, avanço em s
+# sobre o início do plano, ganho em dB e filtro extra. Ficam por baixo da voz e da música (ver sons/LEIA-ME.md).
+SONS = [
+    ('som-ba-passaros-17.mp3', 2.3, 3.3, 1, 0, -0.15, -1.0, ''),                  # pássaros no prado
+    ('som-ba-obra-797.mp3', 3.3, 2.7, 2, 0, -0.10, -4.0, 'lowpass=f=4000,'),      # obra ao longe, sobre o operário
+    ('som-ba-risos-2261.mp3', 0.3, 2.5, 3, 0, -0.10, -7.0, ''),                   # risos à mesa
+    ('som-ba-mar-1204.mp3', 0.3, 4.4, 6, 1, -0.70, -3.0, ''),                     # mar calmo no pôr do sol
+]
+
+
+def sons_ambiente(T, ci, n0, mais=0.0):
+    """Entradas e filtros dos sons de ambiente. n0 = índice da primeira entrada de som; mais = dB a somar a todos."""
+    ini = {}; t = ci
+    for fi, grupo in enumerate(PLANOS):
+        g = [max(grupo, key=lambda p: p[2])] if (T[fi] < 3.0 and len(grupo) > 1) else grupo
+        soma = sum(p[2] for p in g)
+        for j, p in enumerate(g):
+            ini[(fi, j)] = t; t += T[fi] * p[2] / soma
+    ent = []; filt = ''; nomes = ''
+    for k, (fich, e0, d, fi, pl, av, g, extra) in enumerate(SONS):
+        t0 = max(ini.get((fi, pl), ini[(fi, 0)]) + av, 0.0); ms = int(t0 * 1000)
+        ent += ['-ss', f'{e0:.2f}', '-t', f'{d:.2f}', '-i', os.path.join(SONS_DIR, fich)]
+        filt += (f'[{n0 + k}:a]aformat=channel_layouts=mono,{extra}volume={g + mais:.1f}dB,afade=t=in:st=0:d=0.35,'
+                 f'afade=t=out:st={d - 0.9:.2f}:d=0.9,adelay={ms}[s{k}];'); nomes += f'[s{k}]'
+    return ent, filt, nomes, len(SONS)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--narracao'); ap.add_argument('--avatar')
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir', choices=('nao', 'fecho', 'sempre'), default='nao')
     ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
     ap.add_argument('--ecra-final', choices=tuple(FINAIS), default='ouro-perola', help='cores das letras do ecrã final (ver FINAIS)')
+    ap.add_argument('--sons', action='store_true', help='junta os sons de ambiente (pássaros, obra, risos, mar)')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
@@ -306,6 +335,9 @@ def main():
             ga = gv if a.voz_fecho else -16.5 - vol(fecho)   # a gravação dele leva o mesmo ganho na narração e no fecho
             ent += ['-i', fecho]
             mist += f'[{nm + 2}:a]volume={ga:.1f}dB,adelay={int(tf * 1000)}[av];'; vozes += '[av]'; k = 3
+        if a.sons:
+            es, fs, ns, q = sons_ambiente(T, ci, nm + k)
+            ent += es; mist += fs; vozes += ns; k += q
         filt.append(f'[{nm}:a]volume={gm:.1f}dB,afade=t=out:st={total - 0.6:.2f}:d=0.6[m];' + mist +
                     f'[m]{vozes}amix=inputs={k}:normalize=0,alimiter=limit=0.84:level=false,atrim=0:{total:.3f}[a]')
     else:
