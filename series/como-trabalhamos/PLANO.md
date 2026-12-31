@@ -257,7 +257,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 - S6 (fecho): «Um advogado que já conhece a sua família e os seus negócios, o ano inteiro.» Um só pedido: comente AVENÇA. Site e contactos só na legenda.
 - Hashtags: #avença #contratos #advogado · Comentário: «Lê sempre os contratos até ao fim antes de assinar? Seja sincero 🙂»
 
-### 30. [ ] qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
+### 30. [x] 2026-12-31 agenda/2026-12-31-1000-como-trabalhamos-o-escudo-e-a-espada.json · qui 31 dez · IMAGEM · O ESCRITÓRIO — «O escudo e a espada» (guia CONSULTA; a 31 dez. o site não esteve acessível à tarefa e «contencioso» não pôde ser confirmado: na imagem ficou «Mais de 20 anos de experiência», como no bloco de contactos; era «Fim de ano»; mudada a 23 dez. 2026 pela regra do Dr. Miguel de não haver alusões a datas festivas)
 - Foto: fotos/miguel-oficial-secretaria.jpg (fotografia oficial), sem retoque do rosto. Texto: «O Advogado é o escudo e a espada do seu Cliente.» + «Mais de 20 anos de contencioso.»
 - Guia CONSULTA na etiqueta. Na legenda, uma ideia de cada lado, sem adjetivos: o escudo é ler antes de assinar, responder a tempo, prevenir; a espada é ir a tribunal quando não há outro caminho.
 - Hashtags: #advogado #direitos #contencioso · Comentário: «O que mais valoriza num advogado? Numa palavra.»
