@@ -175,11 +175,13 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--narracao'); ap.add_argument('--avatar')
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir-sempre', action='store_true')
+    ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
     T = [float(x) for x in a.tempos.split(',')] if a.tempos else TEMPOS
     assert len(T) == NF + 1, f'são {NF + 1} tempos: {NF} frases de narração e o fecho'
     c0, c1 = [float(x) for x in a.cortes.split(',')] if a.cortes else CORTES
+    ci = a.capa_inicio if a.capa_inicio is not None else (0.5 if os.path.exists(CAPA) else 0.0)
     tmp = tempfile.mkdtemp(); clips = []; durs = []
     # 1) planos das cenas
     for fi, grupo in enumerate(PLANOS):
@@ -187,6 +189,11 @@ def main():
         for idn, ini, peso, esq, br in grupo:
             d = T[fi] * peso / soma; out = os.path.join(tmp, f'p{len(clips):02d}.mp4')
             plano(idn, ini, d + XF, esq, br, out); clips.append(out); durs.append(d)
+    if ci > 0:  # a capa abre o filme e funde-se na primeira cena: é ela que se vê com o vídeo parado ou partilhado
+        out = os.path.join(tmp, 'capa.mp4')
+        run(['-loop', '1', '-t', f'{ci + XF:.3f}', '-i', CAPA, '-vf', f'scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p', '-r', str(FPS),
+             '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', out])
+        clips.insert(0, out); durs.insert(0, ci)
     # 2) fecho: a fotografia verdadeira, em plano próximo (ou o render do avatar)
     dfim = T[NF]; fim = os.path.join(tmp, 'fim.mp4')
     if a.avatar:
@@ -211,12 +218,12 @@ def main():
                '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', '-pix_fmt', 'yuv420p', base])
     # 4) camadas: gradiente, frases, fecho, ecrã final, seguir, nota de IA
     cam = []  # (png, início, fim)
-    g = os.path.join(tmp, 'grad.png'); gradiente(g); cam.append((g, None, None))
-    t0 = 0.0
+    g = os.path.join(tmp, 'grad.png'); gradiente(g); cam.append((g, ci if ci > 0 else None, None))
+    t0 = ci
     for i, fr in enumerate(FRASES):
         p = os.path.join(tmp, f'f{i}.png'); letras(fr, p, ESTILOS[i])
-        cam.append((p, t0 + (0.0 if i == 0 else 0.14), t0 + T[i] - 0.05)); t0 += T[i]
-    tf = sum(T[:NF])
+        cam.append((p, t0 + ((0.30 if ci > 0 else 0.0) if i == 0 else 0.14), t0 + T[i] - 0.05)); t0 += T[i]
+    tf = ci + sum(T[:NF])
     p = os.path.join(tmp, 'fecho1.png'); letras(FECHO_1, p, 1, topo=1180, k=0.92); cam.append((p, tf + 0.14, tf + c0))
     p = os.path.join(tmp, 'fecho2.png'); letras(FECHO_2, p, 2, topo=1170, k=0.92); cam.append((p, tf + c0 + 0.05, tf + c1))
     p = os.path.join(tmp, 'bomano.png')
@@ -247,7 +254,7 @@ def main():
             return float(re.search(r'mean_volume: (-?[\d.]+)', o).group(1))
         # voz = narração (entra 0,30 s depois do primeiro fotograma) + voz do fecho (gravação dele ou som do render)
         gv = -16.5 - vol(a.narracao); gm = (-16.5 - 11.0) - vol(a.musica)
-        ent += ['-i', a.narracao]; mist = f'[{nm + 1}:a]volume={gv:.1f}dB,adelay=300[n];'; vozes = '[n]'; k = 2
+        ent += ['-i', a.narracao]; mist = f'[{nm + 1}:a]volume={gv:.1f}dB,adelay={int(300 + ci * 1000)}[n];'; vozes = '[n]'; k = 2
         fecho = a.avatar or a.voz_fecho
         if fecho:
             ga = -16.5 - vol(fecho); ent += ['-i', fecho]
