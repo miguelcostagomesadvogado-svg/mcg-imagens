@@ -42,9 +42,9 @@ FRASES = [
 ESTILOS = [2, 1, 1, 1, 1, 1, 1]
 FECHO_1 = ('Mas, se algum dia', 'precisares de mim…')
 FECHO_2 = ('', 'que ainda vás a tempo.')
-# Planos de cada frase: (id do Mixkit, início no original em s, peso, margem esquerda do corte 0..0.68, brilho)
+# Planos de cada frase: (id do Mixkit, início no original em s, peso, margem esquerda do corte 0..0.68, brilho[, velocidade])
 PLANOS = [
-    [('4643', 1.6, 1.0, 0.342, 0.0)],
+    [('4643', 0.3, 1.0, 0.342, 0.0, 0.85)],  # do encontro ao abraço, um pouco mais lento: o rosto fica sempre no enquadramento
     [('18258', 3.0, 0.8, 0.40, -0.04), ('52242', 3.0, 1.2, 0.342, -0.02)],
     [('1436', 2.0, 1.0, 0.20, 0.0), ('4872', 3.0, 1.0, 0.342, -0.02)],
     [('23046', 3.0, 0.8, 0.342, 0.0), ('23095', 3.0, 1.2, 0.342, -0.04)],
@@ -84,10 +84,10 @@ def zoom(d, z=0.05):
             f"crop={W}:{H}")
 
 
-def plano(idn, ini, d, esq, brilho, out):
-    vf = (f"fps={FPS},crop=ih*9/16:ih:iw*{esq}:0,scale={W}:{H}:flags=lanczos,{zoom(d)},"
+def plano(idn, ini, d, esq, brilho, out, vel=1.0):
+    vf = (f"setpts=PTS/{vel},fps={FPS},crop=ih*9/16:ih:iw*{esq}:0,scale={W}:{H}:flags=lanczos,{zoom(d)},"
           + GRADE.format(b=brilho) + ',format=yuv420p')
-    run(['-ss', f'{ini:.3f}', '-t', f'{d:.3f}', '-i', origem(idn), '-an', '-vf', vf, '-r', str(FPS),
+    run(['-ss', f'{ini:.3f}', '-t', f'{d * vel + 0.2:.3f}', '-i', origem(idn), '-an', '-vf', vf, '-t', f'{d:.3f}', '-r', str(FPS),
          '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', out])
 
 
@@ -163,36 +163,28 @@ def cartao(saida):
     im.save(saida)
 
 
-OURO_CAPA, CREME = (238, 176, 54), (250, 243, 226)
+OURO_ADV, CREME = (137, 81, 8), (250, 243, 226)  # o dourado de «ADVOGADO» na capa; o creme do site
 
 
-def ecra_final(saida, topo=990):
-    """Ecrã final com as letras da capa: «Bom ano!» em itálico dourado, o traço dourado em arco e a marca MCG."""
-    import math
-    S = 2  # desenha ao dobro e reduz, para o traço ficar liso
+def ecra_final(saida, topo=1076):
+    """Ecrã final com as cores da marca, como na capa: «Bom ano!» e «ADVOGADO» no dourado da capa, «MCG» e o nome no
+    azul-marinho da marca, sobre um cartão creme (o azul-marinho só se lê sobre base clara). Sem traços."""
+    S = 2  # desenha ao dobro e reduz, para as letras ficarem lisas
     im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    caixa = (96, topo, W - 96, topo + 520)
+    d.rounded_rectangle(tuple(v * S for v in caixa), radius=46 * S, fill=CREME + (247,))
 
     def centro(t, f, y, cor, tr=0):
         _escreve(d, (W * S - _larg(d, t, f, tr)) / 2, y * S, t, f, cor + (255,), tr)
-    centro('Bom ano!', _f('lora-700-italic', 156 * S), topo, OURO_CAPA)
-    x0, x1, yb, alt, esp = (W / 2 - 300) * S, (W / 2 + 300) * S, (topo + 234) * S, 26 * S, 9 * S
-    cima = []; baixo = []
-    for i in range(61):
-        t = i / 60; x = x0 + (x1 - x0) * t; y = yb - alt * math.sin(math.pi * t) + 10 * S * t
-        cima.append((x, y)); baixo.append((x, y + esp * math.sin(math.pi * t) ** 0.7))
-    d.polygon(cima + baixo[::-1], fill=OURO_CAPA + (255,))
-    centro('MCG', _f('playfair-display-700-normal', 118 * S), topo + 250, CREME)
-    centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 396, CREME)
-    centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 458, OURO_CAPA, 12 * S)
-    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 514, CREME)
+    centro('Bom ano!', _f('lora-700-italic', 132 * S), topo + 24, OURO_ADV)
+    centro('MCG', _f('playfair-display-700-normal', 112 * S), topo + 190, NAVY)
+    centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 330, NAVY)
+    centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 394, OURO_ADV, 12 * S)
+    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 448, NAVY)
     im = im.resize((W, H), Image.LANCZOS)
-    som = Image.new('RGBA', (W, H), (0, 0, 0, 0)); som.paste((0, 0, 0, 255), (0, 0, W, H), im.split()[3])
-    mancha = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(mancha).rounded_rectangle((60, topo - 90, W - 60, topo + 620), radius=160, fill=(6, 10, 20, 170))
-    out = mancha.filter(ImageFilter.GaussianBlur(90))
-    for desf in (16, 6):
-        out = Image.alpha_composite(out, som.filter(ImageFilter.GaussianBlur(desf)))
-    Image.alpha_composite(out, im).save(saida)
+    som = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(som).rounded_rectangle((caixa[0], caixa[1] + 10, caixa[2], caixa[3] + 14), radius=46, fill=(0, 0, 0, 150))
+    Image.alpha_composite(som.filter(ImageFilter.GaussianBlur(22)), im).save(saida)
 
 
 def nota_ia(saida):
@@ -217,10 +209,12 @@ def main():
     tmp = tempfile.mkdtemp(); clips = []; durs = []
     # 1) planos das cenas
     for fi, grupo in enumerate(PLANOS):
+        if T[fi] < 3.0 and len(grupo) > 1:   # frase curta: um só plano, o principal, para não haver planos de menos de 1,5 s
+            grupo = [max(grupo, key=lambda p: p[2])]
         soma = sum(p[2] for p in grupo)
-        for idn, ini, peso, esq, br in grupo:
+        for idn, ini, peso, esq, br, *resto in grupo:
             d = T[fi] * peso / soma; out = os.path.join(tmp, f'p{len(clips):02d}.mp4')
-            plano(idn, ini, d + XF, esq, br, out); clips.append(out); durs.append(d)
+            plano(idn, ini, d + XF, esq, br, out, resto[0] if resto else 1.0); clips.append(out); durs.append(d)
     if ci > 0:  # a capa abre o filme e funde-se na primeira cena: é ela que se vê com o vídeo parado ou partilhado
         out = os.path.join(tmp, 'capa.mp4')
         run(['-loop', '1', '-t', f'{ci + XF:.3f}', '-i', CAPA, '-vf', f'scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p', '-r', str(FPS),

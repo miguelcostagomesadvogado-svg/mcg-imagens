@@ -67,7 +67,7 @@ ia, da = junta(fal[nn:], os.path.join(a.saida, 'fecho.mp3'), ('-b:a', '192k'), e
 AVANCO = 0.30                                     # a voz entra 0,3 s depois do primeiro fotograma
 pf = [ini[sum(G[:i])] for i in range(NF)]         # instante em que começa cada frase, dentro da narração
 T = [(pf[i + 1] if i < NF - 1 else dn + 0.45) - (pf[i] if i else -AVANCO) for i in range(NF)]
-T.append(max(da + 2.6, (ia[-1] if len(ia) >= 3 else da) + 4.0))   # o ecrã final fica pelo menos 4 s
+T.append(da + 2.2)   # o ecrã final fica cerca de 3 s: a música acaba com ele, sem silêncio no fim
 final = sum(T[:NF])
 if len(ia) >= 3:
     c0 = ia[1] - 0.10; c1 = ia[2] - 0.15         # entra «que ainda vás a tempo.»; entra o ecrã final com «Bom ano!»
