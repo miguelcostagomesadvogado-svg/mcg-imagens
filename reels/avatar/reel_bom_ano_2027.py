@@ -28,6 +28,7 @@ NAVY, GOLD, WHITE = marca.NAVY, marca.GOLD, marca.WHITE
 FT = os.path.join(REPO, 'reels', 'kit', 'fontes', '%s.ttf')
 SEM_LIG = ['-liga', '-dlig', '-clig', '-hlig']
 XF = 0.30  # fusão entre planos, em segundos
+CAPA = os.path.join(AQUI, 'bom-ano-2027', 'capa.jpg')  # capa escolhida pelo Dr. Miguel (31 dez. 2026)
 
 # Frases no ecrã (duas linhas), ditas pela voz do Dr. Miguel sobre as cenas.
 FRASES = [
@@ -259,7 +260,10 @@ def main():
                '-c:v', 'libx264', '-crf', '20', '-maxrate', '8M', '-bufsize', '16M', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                '-movflags', '+faststart', a.saida])
     capa = os.path.splitext(a.saida)[0] + '-capa.jpg'
-    run(['-ss', '1.2', '-i', a.saida, '-frames:v', '1', '-q:v', '2', capa])
+    if os.path.exists(CAPA):
+        Image.open(CAPA).convert('RGB').save(capa, quality=93)
+    else:
+        run(['-ss', '1.2', '-i', a.saida, '-frames:v', '1', '-q:v', '2', capa])
     print(f'ok {a.saida} {dur(a.saida):.2f} s; planos {[round(x, 2) for x in durs]}')
 
 

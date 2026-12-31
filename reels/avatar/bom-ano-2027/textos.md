@@ -10,6 +10,7 @@ Voz: `python3 reels/avatar/bom-ano-2027/voz.py GRAVACAO --saida PASTA` (dá narr
 Música: `python3 reels/avatar/audio/musica-filme-bom-ano.py SAIDA.wav ACORDE_FINAL CAUDA` (o acorde final cai quando ele aparece)
 Montagem: `python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 --narracao narracao.wav --voz-fecho fecho.mp3 --musica M.wav --tempos ... --cortes a,b`
 Cenas (Mixkit, Free License; ids): 4643, 18258, 52242, 1436, 4872, 23046, 23095, 21632, 4764, 5383, 46049, 26716.
+Capa (escolhida pelo Dr. Miguel a 31 dez. 2026; imagem feita no ChatGPT): reels/avatar/bom-ano-2027/capa.jpg, a pôr no campo "capa" da agenda (Instagram e Facebook).
 Versão só da ferramenta (para publicidade mais tarde): ecrãs em ecra-a.png e ecra-b.png (`ecras.py`).
 
 ## Narração (voz do Dr. Miguel; uma pausa entre frases)
