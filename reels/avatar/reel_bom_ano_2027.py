@@ -3,7 +3,7 @@
 
 Uso:
   python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--narracao narracao.wav] [--voz-fecho fecho.mp3 | --avatar RENDER.mp4]
-          [--musica M.wav] [--tempos 3.8,3.4,3.2,3.4,3.2,3.4,3.4,9.2] [--cortes 2.6,4.8] [--seguir-sempre]
+          [--musica M.wav] [--tempos 3.8,3.4,3.2,3.4,3.2,3.4,3.4,9.2] [--cortes 2.6,4.8] [--seguir fecho|sempre] [--com-cartao] [--capa-inicio 0.5]
 
 --tempos: sete frases de narração e a duração do fecho. --cortes: instantes, dentro do fecho, em que entra
 «que ainda vás a tempo.» e em que entra o ecrã final. Sem --narracao sai a pré-montagem (tempos estimados, só música).
@@ -12,8 +12,7 @@ O fecho usa a fotografia verdadeira do Dr. Miguel (com --voz-fecho, a voz dele p
 Regras (Dr. Miguel, 30 e 31 dez. 2026): menos anúncio, mais cinema, mais humanidade: rostos, abraços e luz quente;
 cada desejo liga a uma área do escritório; pouco «tu»; o Dr. Miguel só aparece no fim; a ferramenta não entra no filme
 (nem demonstração nem apelo «comenta»): fica na legenda e no primeiro comentário; letras de título de cinema na abertura e na viragem e serifa
-cheia nas frases do meio; acaba com a voz; sem ecrã preto; botão «Seguir» em baixo à esquerda, só no fecho (com
---seguir-sempre, o filme todo); música original da MCG 11 dB abaixo da voz.
+cheia nas frases do meio; acaba com a voz; sem ecrã preto; sem botão «Seguir» neste filme (volta com --seguir); música original da MCG 11 dB abaixo da voz.
 """
 import argparse, os, re, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -158,7 +157,7 @@ def cartao(saida):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     x0, x1, y0, y1 = 110, W - 110, 1262, 1430
     d.rounded_rectangle((x0, y0, x1, y1), 30, fill=NAVY + (226,), outline=GOLD + (255,), width=3)
-    d.text((W / 2, y0 + 54), 'Comenta BOM ANO para receber a ferramenta', font=marca._f('s', 34), fill=WHITE + (255,), anchor='mm')
+    d.text((W / 2, y0 + 54), 'Comenta BOM ANO para receber o simulador', font=marca._f('s', 34), fill=WHITE + (255,), anchor='mm')
     f = _f('playfair-display-700-italic', 50); t = '«Ainda vou a tempo?»'
     _escreve(d, (W - _larg(d, t, f)) / 2, y0 + 84, t, f, GOLD + (255,))
     im.save(saida)
@@ -174,7 +173,7 @@ def nota_ia(saida):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('saida'); ap.add_argument('--narracao'); ap.add_argument('--avatar')
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
-    ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir-sempre', action='store_true')
+    ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir', choices=('nao', 'fecho', 'sempre'), default='nao')
     ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
@@ -232,8 +231,9 @@ def main():
     cam.append((p, tf + c1 + 0.1, None))
     if a.com_cartao:  # 31 dez. 2026: o Dr. Miguel tirou o apelo do vídeo; fica na legenda e no primeiro comentário
         c = os.path.join(tmp, 'cartao.png'); cartao(c); cam.append((c, min(tf + c1 + 0.9, total - 2.6), None))
-    # o botão «Seguir» só aparece no fecho, quando o Dr. Miguel entra, para não quebrar o filme
-    s = os.path.join(tmp, 'seguir.png'); marca.seguir(s); cam.append((s, None if a.seguir_sempre else tf + 0.2, None))
+    # neste filme não há botão «Seguir» (Dr. Miguel, 31 dez. 2026); com --seguir fecho ou sempre, volta
+    if a.seguir != 'nao':
+        s = os.path.join(tmp, 'seguir.png'); marca.seguir(s); cam.append((s, None if a.seguir == 'sempre' else tf + 0.2, None))
     if a.avatar:
         ia = os.path.join(tmp, 'ia.png'); nota_ia(ia); cam.append((ia, tf, None))
     ent = ['-i', base]; filt = []; prev = '0:v'

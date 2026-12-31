@@ -3,7 +3,7 @@
 Plano aprovado a 30 dez. 2026: https://claude.ai/artifact/6syM63EL1hTgqpod4DHWwF
 Versão de 31 dez. 2026 (madrugada), depois das indicações do Dr. Miguel e das duas revisões do ChatGPT: menos anúncio,
 mais cinema e mais humanidade (rostos, abraços, luz quente); uma área do escritório em cada desejo; pouco «tu»
-(«fiz», não «fiz-te»; «enviado», não «enviei-te»); a ferramenta não é demonstrada no filme, fica numa linha do
+(«fiz», não «fiz-te»; «enviado», não «enviei-te»); diz-se «um novo simulador», não «nova ferramenta»; sem botão «Seguir» neste filme; a ferramenta não é demonstrada no filme, fica numa linha do
 ecrã final e na legenda; fotografia verdadeira no fecho (avatar só se ele o quiser).
 
 Voz: `python3 reels/avatar/bom-ano-2027/voz.py GRAVACAO --saida PASTA` (dá narracao.wav, fecho.mp3 e tempos.txt)
@@ -28,11 +28,11 @@ Versão só da ferramenta (para publicidade mais tarde): ecrãs em ecra-a.png e 
 
 Em 2027, desejo que não precises de mim.
 
-Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada, a nova ferramenta «Ainda vou a tempo?».
+Este vídeo traz uma prenda: comenta BOM ANO para receber, por mensagem privada, um novo simulador: «Ainda vou a tempo?».
 
 Que o caminho de volta a casa acabe sempre num abraço. Que o trabalho seja valorizado e os direitos respeitados. Que à mesa nunca falte ninguém. Que haja muitos anos para abraçar quem se ama. E que as heranças demorem muitos anos a chegar. Que a vida dê mais motivos para sorrir do que para lutar.
 
-Mas, se algum dia precisares de mim, que ainda vás a tempo. Os direitos têm prazo. Por isso fiz esta ferramenta: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
+Mas, se algum dia precisares de mim, que ainda vás a tempo. Os direitos têm prazo. Por isso fiz este simulador: escolhe-se a situação, indica-se a data e fica-se a saber até quando se pode agir. São 34 prazos do dia a dia, do trabalho às heranças. Para já, é só para quem segue esta página.
 
 Comenta BOM ANO para a receber.
 
@@ -54,7 +54,7 @@ Conteúdo informativo. Não dispensa a análise do caso concreto por um advogado
 
 ## Primeiro comentário (fixar no topo: o apelo saiu do vídeo a 31 dez. 2026, por decisão do Dr. Miguel, e vive aqui e na legenda)
 
-Comenta BOM ANO para receber, por mensagem privada, o acesso à ferramenta «Ainda vou a tempo?», que mostra até quando se pode exercer um direito. Bom ano!
+Comenta BOM ANO para receber, por mensagem privada, o acesso ao novo simulador «Ainda vou a tempo?», que mostra até quando se pode exercer um direito. Bom ano!
 
 ## Palavra BOM ANO (guias/guias.json; só neste Reel e no anúncio dele)
 
@@ -64,12 +64,12 @@ Comenta BOM ANO para receber, por mensagem privada, o acesso à ferramenta «Ain
 - resposta pública (sem personalizar: «Bom ano!» e «já foi enviado»): Bom ano! O acesso já foi enviado por mensagem privada. Se não aparecer, convém ver os pedidos de mensagem.
 - mensagem privada:
 
-Bom ano! Segue o acesso à ferramenta «Ainda vou a tempo?», antes do lançamento ao público:
+Bom ano! Segue o acesso ao novo simulador «Ainda vou a tempo?», antes do lançamento ao público:
 {link}
 
-Basta escolher a situação e indicar a data. Se faltar algum prazo, pode ser pedido na própria ferramenta.
+Basta escolher a situação e indicar a data. Se faltar algum prazo, pode ser pedido no próprio simulador.
 
-Se for útil, um gosto na publicação, guardá-la e partilhá-la ajuda a chegar a quem precisa. Seguir a página é a forma de ver as próximas publicações e as novas ferramentas.
+Se for útil, um gosto na publicação, guardá-la e partilhá-la ajuda a chegar a quem precisa. Seguir a página é a forma de ver as próximas publicações e os novos simuladores.
 
 Miguel Costa Gomes · Advogado · C.P. 11209P
 Informação geral. Não dispensa a análise do caso concreto por um advogado.
