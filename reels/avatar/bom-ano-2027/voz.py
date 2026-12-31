@@ -32,6 +32,7 @@ ap.add_argument('--janela'); ap.add_argument('--limiar', type=float, default=27.
 ap.add_argument('--grupos', default='1,1,1,1,1,1,1,3'); ap.add_argument('--cortes'); ap.add_argument('--saida', default='.')
 ap.add_argument('--reducao', type=float, default=0.9, help='quanto do ruído de fundo se tira (0 a 1)')
 ap.add_argument('--entre-frases', default='0.40-0.60', help='pausa mínima e máxima entre frases, em segundos')
+ap.add_argument('--esses', type=float, default=-7.0, help='com --forte: quanto descem os «s» e «ch» acima dos 3,6 kHz, em dB (telemóvel perto de mais da boca)')
 ap.add_argument('--forte', action='store_true', help='limpeza mais forte, para gravações com mais sopro ou eco da sala: tira mais ruído, baixa o que fica entre as palavras e amacia os agudos')
 a = ap.parse_args(); os.makedirs(a.saida, exist_ok=True)
 G = [int(x) for x in a.grupos.split(',')]; NF = len(G) - 1   # frases de narração; a última é o fecho
@@ -81,8 +82,8 @@ if a.forte:
     from scipy.signal import stft, istft
     fq, _, Z = stft(y, SR, nperseg=1024, noverlap=768); P = np.abs(Z) ** 2
     Lb = 10 * np.log10(P[(fq >= 150) & (fq < 1000)].sum(axis=0) + 1e-14); Hb = 10 * np.log10(P[(fq >= 5000) & (fq < 14000)].sum(axis=0) + 1e-14)
-    g = np.interp(Hb - Lb, [-26.0, -9.0], [-14.0, 0.0]); g = np.convolve(g, np.ones(7) / 7, mode='same')
-    cruz = np.clip((fq - 4200.0) / 1600.0, 0.0, 1.0)[:, None]                      # entra aos 4,2 kHz, inteiro aos 5,8 kHz
+    g = np.interp(Hb - Lb, [-26.0, -9.0], [-22.0, a.esses]); g = np.convolve(g, np.ones(7) / 7, mode='same')   # vogais -22 dB; «s» e «ch» também descem (--esses)
+    cruz = np.clip((fq - 3600.0) / 1400.0, 0.0, 1.0)[:, None]                      # entra aos 3,6 kHz, inteiro aos 5 kHz
     Z = Z * 10 ** (cruz * g[None, :] / 20); _, y2 = istft(Z, SR, nperseg=1024, noverlap=768); y = y2[:len(y)] if len(y2) >= len(y) else np.pad(y2, (0, len(y) - len(y2)))
 wf.write(os.path.join(a.saida, 'limpo.wav'), SR, (np.clip(y, -1, 1) * 32767).astype(np.int16))
 e2 = env(y); fala = np.percentile(e2[e2 > e2.max() - 40], 60)
@@ -175,14 +176,17 @@ def monta(ps, orig, entrada, pmin, pmax):
 
 
 # limpeza forte: o que fica abaixo de -44 dB (sala, respiração) desce para metade; corte suave acima dos 12 kHz
-FORTE = 'agate=threshold=-44dB:ratio=1.8:range=0.2:attack=4:release=200:knee=4,lowpass=f=12000,' if a.forte else ''
+FORTE = 'agate=threshold=-44dB:ratio=1.8:range=0.2:attack=4:release=200:knee=4,lowpass=f=10000,lowpass=f=10000,' if a.forte else ''
+
+
+COMP_LEVE = 'acompressor=threshold=-22dB:ratio=1.5:attack=8:release=200:knee=5:makeup=1.5,'   # comprimir puxa os «s» e a respiração para cima: com --forte comprime-se menos
 
 
 def grava(som, nome):
     """Compressão leve (2,2:1 acima de -24 dB) e tecto a -3 dB; devolve a duração."""
     cru = os.path.join(tmp, 'cru.wav'); wf.write(cru, SR, (np.clip(som, -1, 1) * 32767).astype(np.int16))
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', cru, '-af',
-                           FORTE + 'acompressor=threshold=-24dB:ratio=2.2:attack=6:release=160:knee=5:makeup=2.2,alimiter=limit=0.7:level=false',
+                           FORTE + (COMP_LEVE if a.forte else 'acompressor=threshold=-24dB:ratio=2.2:attack=6:release=160:knee=5:makeup=2.2,') + 'alimiter=limit=0.7:level=false',
                            '-ar', str(SR), '-c:a', 'pcm_s16le', os.path.join(a.saida, nome)])
     return len(som) / SR
 
