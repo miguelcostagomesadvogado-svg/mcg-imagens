@@ -1,354 +1,384 @@
 [
-  {
-    "palavra": "GUIA E SIMULADOR",
-    "aceita": [
-      "simulador e guia",
-      "simulador guia",
-      "simulador e o guia",
-      "simulador e um guia",
-      "guia e simulador",
-      "guia simulador",
-      "guia e o simulador",
-      "guia e um simulador"
-    ],
-    "so_em": [
-      "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
-    ],
-    "exceto": [
-      "obrigado",
-      "obrigada",
-      "recebi",
-      "ja tenho",
-      "nao recebi",
-      "nao abre",
-      "nao consigo",
-      "nao consegui"
-    ],
-    "titulo": "Acidente de trabalho: guia e simulador",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
-    "ativo": true,
-    "privado": "Olá! Aqui tem o guia «Acidente de trabalho: o que a lei lhe garante»:\n{link}\n\nE aqui tem o simulador de acidentes de trabalho:\nhttps://mcgadvogado.pt/ferramentas/acidentes-de-trabalho.html\n\nSe lhe for útil, deixe um gosto na publicação, guarde-a e partilhe-a com quem possa precisar. Siga também a página, para ver as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
-    "publico": "Enviei-lhe o guia e o simulador por mensagem privada. Se não os vir, espreite os pedidos de mensagem.",
-    "nota": "Quem pede os dois num só comentário recebe os dois na mesma mensagem (a Meta só deixa enviar uma por comentário)."
-  },
-  {
-    "palavra": "SIMULADOR",
-    "aceita": [
-      "simulador",
-      "simuladores",
-      "simulacao",
-      "calculadora"
-    ],
-    "so_em": [
-      "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
-    ],
-    "exceto": [
-      "obrigado",
-      "obrigada",
-      "recebi",
-      "ja tenho",
-      "nao recebi",
-      "nao abre",
-      "nao consigo",
-      "nao consegui"
-    ],
-    "titulo": "Simulador de acidentes de trabalho",
-    "link": "https://mcgadvogado.pt/ferramentas/acidentes-de-trabalho.html",
-    "ativo": true,
-    "privado": "Olá! Aqui tem o simulador de acidentes de trabalho, gratuito:\n{link}\n\nSe lhe for útil, deixe um gosto na publicação, guarde-a e partilhe-a com quem possa precisar. Siga também a página, para ver as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
-    "publico": "Enviei-lhe o simulador por mensagem privada. Se não o vir, espreite os pedidos de mensagem.",
-    "nota": "Só neste carrossel. Nas outras publicações, «simulador» continua a enviar a página de todas as ferramentas (FERRAMENTAS)."
-  },
-  {
-    "palavra": "SEGURANÇA",
-    "aceita": [
-      "seguranca",
-      "falta de seguranca",
-      "guia seguranca"
-    ],
-    "titulo": "Acidente de trabalho por falta de segurança",
-    "ficheiro": "guias/acidente-de-trabalho-falta-de-seguranca.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.pdf"
-  },
-  {
-    "palavra": "VIAÇÃO",
-    "aceita": [
-      "viacao",
-      "acidente de viacao",
-      "acidente de viação",
-      "guia viacao"
-    ],
-    "titulo": "Acidente de viação: o que fazer, passo a passo",
-    "ficheiro": "guias/acidente-de-viacao.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf"
-  },
-  {
-    "palavra": "PENSÃO",
-    "aceita": [
-      "pensao",
-      "pensão",
-      "pensao de alimentos",
-      "pensão de alimentos",
-      "guia pensao",
-      "alimentos",
-      "pensoes",
-      "pensões"
-    ],
-    "titulo": "Pensão de alimentos: o que fazer, passo a passo",
-    "ficheiro": "guias/pensao-de-alimentos.pdf",
-    "link": "https://mcgadvogado.pt/guias/pensao-de-alimentos.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf"
-  },
-  {
-    "palavra": "EMIGRANTE",
-    "aceita": [
-      "emigrantes",
-      "guia emigrante",
-      "guia heranca",
-      "herança"
-    ],
-    "titulo": "Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo",
-    "ficheiro": "guias/heranca-emigrantes.pdf",
-    "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf"
-  },
-  {
-    "palavra": "FRAUDE",
-    "aceita": [
-      "fraude bancaria",
-      "guia fraude"
-    ],
-    "titulo": "Fraude bancária: o que fazer, passo a passo",
-    "ficheiro": "guias/fraude-bancaria.pdf",
-    "link": "https://mcgadvogado.pt/guias/fraude-bancaria.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/fraude-bancaria.pdf"
-  },
-  {
-    "palavra": "AVENÇA",
-    "aceita": [
-      "avenca",
-      "avencas",
-      "guia avenca"
-    ],
-    "titulo": "Avenças: como funcionam e como escolher",
-    "ficheiro": "guias/avencas.pdf",
-    "link": "https://mcgadvogado.pt/guias/avencas.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/avencas.pdf"
-  },
-  {
-    "palavra": "CONSULTA",
-    "aceita": [
-      "guia consulta",
-      "consulta juridica"
-    ],
-    "titulo": "A sua consulta jurídica, passo a passo",
-    "ficheiro": "guias/consulta-juridica.pdf",
-    "link": "https://mcgadvogado.pt/guias/consulta-juridica.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/consulta-juridica.pdf"
-  },
-  {
-    "palavra": "DESPEDIMENTO",
-    "aceita": [
-      "despedimento",
-      "despedido",
-      "despedida",
-      "guia despedimento"
-    ],
-    "titulo": "Despedimento: o que fazer, passo a passo",
-    "ficheiro": "guias/despedimento.pdf",
-    "link": "https://mcgadvogado.pt/guias/despedimento.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/despedimento.pdf"
-  },
-  {
-    "palavra": "DIVÓRCIO",
-    "aceita": [
-      "divorcio",
-      "guia divorcio"
-    ],
-    "titulo": "Divórcio: os primeiros passos",
-    "ficheiro": "guias/divorcio.pdf",
-    "link": "https://mcgadvogado.pt/guias/divorcio.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/divorcio.pdf"
-  },
-  {
-    "palavra": "ARGUIDO",
-    "aceita": [
-      "arguido",
-      "arguida",
-      "guia arguido"
-    ],
-    "titulo": "Foi constituído arguido: o que fazer",
-    "ficheiro": "guias/arguido.pdf",
-    "link": "https://mcgadvogado.pt/guias/arguido.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/arguido.pdf"
-  },
-  {
-    "palavra": "SENHORIO",
-    "aceita": [
-      "senhorio",
-      "senhoria",
-      "guia senhorio"
-    ],
-    "titulo": "Senhorios: o inquilino deixou de pagar",
-    "ficheiro": "guias/senhorios-rendas-em-atraso.pdf",
-    "link": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.pdf"
-  },
-  {
-    "palavra": "GUARDA",
-    "aceita": [
-      "guarda",
-      "guia guarda",
-      "responsabilidades parentais"
-    ],
-    "titulo": "Pais separados: responsabilidades parentais",
-    "ficheiro": "guias/responsabilidades-parentais.pdf",
-    "link": "https://mcgadvogado.pt/guias/responsabilidades-parentais.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/responsabilidades-parentais.pdf"
-  },
-  {
-    "palavra": "ESTRANGEIRO",
-    "aceita": [
-      "estrangeiro",
-      "guia estrangeiro"
-    ],
-    "titulo": "Vive no estrangeiro? Os seus assuntos em Portugal",
-    "ficheiro": "guias/emigrantes-assuntos-em-portugal.pdf",
-    "link": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.pdf"
-  },
-  {
-    "palavra": "ACIDENTE",
-    "aceita": [
-      "acidente de trabalho",
-      "guia acidente"
-    ],
-    "titulo": "Acidente de trabalho: o que a lei lhe garante",
-    "ficheiro": "guias/acidente-de-trabalho.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
-    "ativo": true,
-    "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf"
-  },
-  {
-    "palavra": "FERRAMENTAS",
-    "aceita": [
-      "ferramenta",
-      "ferramentas juridicas",
-      "simulador",
-      "simuladores",
-      "calculadora",
-      "calculadoras"
-    ],
-    "titulo": "Ferramentas jurídicas gratuitas da MCG",
-    "link": "https://mcgadvogado.pt/ferramentas/",
-    "ativo": true,
-    "privado": "Olá! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
-    "publico": "Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
-    "nota": "Reel de Bom Natal de 23 dez. 2026 (em «tu»). Não é um guia em PDF: envia o link das ferramentas do site."
-  },
-  {
-    "palavra": "BOM NATAL",
-    "aceita": [
-      "feliz natal"
-    ],
-    "so_em": [
-      "Bom Natal para ti e para os teus"
-    ],
-    "titulo": "Ferramentas jurídicas gratuitas da MCG",
-    "link": "https://mcgadvogado.pt/ferramentas/",
-    "ativo": true,
-    "privado": "Bom Natal! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
-    "publico": "Bom Natal para ti também! Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
-    "nota": "Só conta nos comentários ao Reel de Bom Natal de 23 dez. 2026 (campo so_em). Para um anúncio desse Reel, juntar a so_em o texto «Anúncio no Facebook»/«Anúncio no Instagram» enquanto o anúncio estiver ativo."
-  },
-  {
-    "titulo": "Acidente de trabalho: o que a lei lhe garante",
-    "ficheiro": "guias/acidente-de-trabalho.pdf",
-    "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
-    "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
-    "palavra": "ACIDENTE",
-    "aceita": [
-      "guia"
-    ],
-    "so_em": [
-      "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
-    ],
-    "exceto": [
-      "obrigado",
-      "obrigada",
-      "recebi",
-      "ja tenho",
-      "nao recebi",
-      "nao abre",
-      "nao consigo",
-      "nao consegui"
-    ],
-    "ativo": true,
-    "nota": "Neste carrossel antigo basta comentar GUIA."
-  },
-  {
-    "titulo": "A sua consulta jurídica, passo a passo",
-    "ficheiro": "guias/consulta-juridica.pdf",
-    "link": "https://mcgadvogado.pt/guias/consulta-juridica.html",
-    "pdf": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
-    "palavra": "CONSULTA",
-    "aceita": [
-      "guia"
-    ],
-    "so_em": [
-      "Carrossel antigo: Precisa de um advogado, consulta (2 dez. 2026)"
-    ],
-    "exceto": [
-      "obrigado",
-      "obrigada",
-      "recebi",
-      "ja tenho",
-      "nao recebi",
-      "nao abre",
-      "nao consigo",
-      "nao consegui"
-    ],
-    "ativo": true,
-    "nota": "Neste carrossel antigo basta comentar GUIA."
-  },
-  {
-    "titulo": "Avenças: como funcionam e como escolher",
-    "ficheiro": "guias/avencas.pdf",
-    "link": "https://mcgadvogado.pt/guias/avencas.html",
-    "pdf": "https://mcgadvogado.pt/guias/avencas.pdf",
-    "palavra": "AVENÇA",
-    "aceita": [
-      "guia"
-    ],
-    "so_em": [
-      "Carrossel antigo: Avenças, os 8 pacotes (3 dez. 2026)"
-    ],
-    "exceto": [
-      "obrigado",
-      "obrigada",
-      "recebi",
-      "ja tenho",
-      "nao recebi",
-      "nao abre",
-      "nao consigo",
-      "nao consegui"
-    ],
-    "ativo": true,
-    "nota": "Neste carrossel antigo basta comentar GUIA."
-  }
+ {
+  "palavra": "GUIA E SIMULADOR",
+  "aceita": [
+   "simulador e guia",
+   "simulador guia",
+   "simulador e o guia",
+   "simulador e um guia",
+   "guia e simulador",
+   "guia simulador",
+   "guia e o simulador",
+   "guia e um simulador"
+  ],
+  "so_em": [
+   "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "titulo": "Acidente de trabalho: guia e simulador",
+  "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
+  "ativo": true,
+  "privado": "Olá! Aqui tem o guia «Acidente de trabalho: o que a lei lhe garante»:\n{link}\n\nE aqui tem o simulador de acidentes de trabalho:\nhttps://mcgadvogado.pt/ferramentas/acidentes-de-trabalho.html\n\nSe lhe for útil, deixe um gosto na publicação, guarde-a e partilhe-a com quem possa precisar. Siga também a página, para ver as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Enviei-lhe o guia e o simulador por mensagem privada. Se não os vir, espreite os pedidos de mensagem.",
+  "nota": "Quem pede os dois num só comentário recebe os dois na mesma mensagem (a Meta só deixa enviar uma por comentário)."
+ },
+ {
+  "palavra": "SIMULADOR",
+  "aceita": [
+   "simulador",
+   "simuladores",
+   "simulacao",
+   "calculadora"
+  ],
+  "so_em": [
+   "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "titulo": "Simulador de acidentes de trabalho",
+  "link": "https://mcgadvogado.pt/ferramentas/acidentes-de-trabalho.html",
+  "ativo": true,
+  "privado": "Olá! Aqui tem o simulador de acidentes de trabalho, gratuito:\n{link}\n\nSe lhe for útil, deixe um gosto na publicação, guarde-a e partilhe-a com quem possa precisar. Siga também a página, para ver as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Enviei-lhe o simulador por mensagem privada. Se não o vir, espreite os pedidos de mensagem.",
+  "nota": "Só neste carrossel. Nas outras publicações, «simulador» continua a enviar a página de todas as ferramentas (FERRAMENTAS)."
+ },
+ {
+  "palavra": "SEGURANÇA",
+  "aceita": [
+   "seguranca",
+   "falta de seguranca",
+   "guia seguranca"
+  ],
+  "titulo": "Acidente de trabalho por falta de segurança",
+  "ficheiro": "guias/acidente-de-trabalho-falta-de-seguranca.pdf",
+  "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho-falta-de-seguranca.pdf"
+ },
+ {
+  "palavra": "VIAÇÃO",
+  "aceita": [
+   "viacao",
+   "acidente de viacao",
+   "acidente de viação",
+   "guia viacao"
+  ],
+  "titulo": "Acidente de viação: o que fazer, passo a passo",
+  "ficheiro": "guias/acidente-de-viacao.pdf",
+  "link": "https://mcgadvogado.pt/guias/acidente-de-viacao.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf"
+ },
+ {
+  "palavra": "PENSÃO",
+  "aceita": [
+   "pensao",
+   "pensão",
+   "pensao de alimentos",
+   "pensão de alimentos",
+   "guia pensao",
+   "alimentos",
+   "pensoes",
+   "pensões"
+  ],
+  "titulo": "Pensão de alimentos: o que fazer, passo a passo",
+  "ficheiro": "guias/pensao-de-alimentos.pdf",
+  "link": "https://mcgadvogado.pt/guias/pensao-de-alimentos.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/pensao-de-alimentos.pdf"
+ },
+ {
+  "palavra": "EMIGRANTE",
+  "aceita": [
+   "emigrantes",
+   "guia emigrante",
+   "guia heranca",
+   "herança"
+  ],
+  "titulo": "Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo",
+  "ficheiro": "guias/heranca-emigrantes.pdf",
+  "link": "https://mcgadvogado.pt/guias/heranca-emigrantes.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/heranca-emigrantes.pdf"
+ },
+ {
+  "palavra": "FRAUDE",
+  "aceita": [
+   "fraude bancaria",
+   "guia fraude"
+  ],
+  "titulo": "Fraude bancária: o que fazer, passo a passo",
+  "ficheiro": "guias/fraude-bancaria.pdf",
+  "link": "https://mcgadvogado.pt/guias/fraude-bancaria.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/fraude-bancaria.pdf"
+ },
+ {
+  "palavra": "AVENÇA",
+  "aceita": [
+   "avenca",
+   "avencas",
+   "guia avenca"
+  ],
+  "titulo": "Avenças: como funcionam e como escolher",
+  "ficheiro": "guias/avencas.pdf",
+  "link": "https://mcgadvogado.pt/guias/avencas.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/avencas.pdf"
+ },
+ {
+  "palavra": "CONSULTA",
+  "aceita": [
+   "guia consulta",
+   "consulta juridica"
+  ],
+  "titulo": "A sua consulta jurídica, passo a passo",
+  "ficheiro": "guias/consulta-juridica.pdf",
+  "link": "https://mcgadvogado.pt/guias/consulta-juridica.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/consulta-juridica.pdf"
+ },
+ {
+  "palavra": "DESPEDIMENTO",
+  "aceita": [
+   "despedimento",
+   "despedido",
+   "despedida",
+   "guia despedimento"
+  ],
+  "titulo": "Despedimento: o que fazer, passo a passo",
+  "ficheiro": "guias/despedimento.pdf",
+  "link": "https://mcgadvogado.pt/guias/despedimento.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/despedimento.pdf"
+ },
+ {
+  "palavra": "DIVÓRCIO",
+  "aceita": [
+   "divorcio",
+   "guia divorcio"
+  ],
+  "titulo": "Divórcio: os primeiros passos",
+  "ficheiro": "guias/divorcio.pdf",
+  "link": "https://mcgadvogado.pt/guias/divorcio.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/divorcio.pdf"
+ },
+ {
+  "palavra": "ARGUIDO",
+  "aceita": [
+   "arguido",
+   "arguida",
+   "guia arguido"
+  ],
+  "titulo": "Foi constituído arguido: o que fazer",
+  "ficheiro": "guias/arguido.pdf",
+  "link": "https://mcgadvogado.pt/guias/arguido.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/arguido.pdf"
+ },
+ {
+  "palavra": "SENHORIO",
+  "aceita": [
+   "senhorio",
+   "senhoria",
+   "guia senhorio"
+  ],
+  "titulo": "Senhorios: o inquilino deixou de pagar",
+  "ficheiro": "guias/senhorios-rendas-em-atraso.pdf",
+  "link": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/senhorios-rendas-em-atraso.pdf"
+ },
+ {
+  "palavra": "GUARDA",
+  "aceita": [
+   "guarda",
+   "guia guarda",
+   "responsabilidades parentais"
+  ],
+  "titulo": "Pais separados: responsabilidades parentais",
+  "ficheiro": "guias/responsabilidades-parentais.pdf",
+  "link": "https://mcgadvogado.pt/guias/responsabilidades-parentais.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/responsabilidades-parentais.pdf"
+ },
+ {
+  "palavra": "ESTRANGEIRO",
+  "aceita": [
+   "estrangeiro",
+   "guia estrangeiro"
+  ],
+  "titulo": "Vive no estrangeiro? Os seus assuntos em Portugal",
+  "ficheiro": "guias/emigrantes-assuntos-em-portugal.pdf",
+  "link": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/emigrantes-assuntos-em-portugal.pdf"
+ },
+ {
+  "palavra": "ACIDENTE",
+  "aceita": [
+   "acidente de trabalho",
+   "guia acidente"
+  ],
+  "titulo": "Acidente de trabalho: o que a lei lhe garante",
+  "ficheiro": "guias/acidente-de-trabalho.pdf",
+  "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf"
+ },
+ {
+  "palavra": "FERRAMENTAS",
+  "aceita": [
+   "ferramenta",
+   "ferramentas juridicas",
+   "simulador",
+   "simuladores",
+   "calculadora",
+   "calculadoras"
+  ],
+  "titulo": "Ferramentas jurídicas gratuitas da MCG",
+  "link": "https://mcgadvogado.pt/ferramentas/",
+  "ativo": true,
+  "privado": "Olá! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
+  "nota": "Reel de Bom Natal de 23 dez. 2026 (em «tu»). Não é um guia em PDF: envia o link das ferramentas do site."
+ },
+ {
+  "palavra": "BOM NATAL",
+  "aceita": [
+   "feliz natal"
+  ],
+  "so_em": [
+   "Bom Natal para ti e para os teus"
+  ],
+  "titulo": "Ferramentas jurídicas gratuitas da MCG",
+  "link": "https://mcgadvogado.pt/ferramentas/",
+  "ativo": true,
+  "privado": "Bom Natal! Aqui tens as ferramentas jurídicas gratuitas da MCG:\n{link}\n\nSe te forem úteis, deixa um gosto na publicação, guarda-a e partilha-a com quem possa precisar. Segue também a página, para veres as próximas publicações e as novas ferramentas. Assim conseguimos ajudar mais pessoas a conhecer os seus direitos.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Bom Natal para ti também! Enviei-te o link por mensagem privada. Se não o vires, espreita os pedidos de mensagem.",
+  "nota": "Só conta nos comentários ao Reel de Bom Natal de 23 dez. 2026 (campo so_em). Para um anúncio desse Reel, juntar a so_em o texto «Anúncio no Facebook»/«Anúncio no Instagram» enquanto o anúncio estiver ativo."
+ },
+ {
+  "titulo": "Acidente de trabalho: o que a lei lhe garante",
+  "ficheiro": "guias/acidente-de-trabalho.pdf",
+  "link": "https://mcgadvogado.pt/guias/acidente-de-trabalho.html",
+  "pdf": "https://mcgadvogado.pt/guias/acidente-de-trabalho.pdf",
+  "palavra": "ACIDENTE",
+  "aceita": [
+   "guia"
+  ],
+  "so_em": [
+   "Carrossel antigo: Magoou-se no trabalho (5 nov. 2026)"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "ativo": true,
+  "nota": "Neste carrossel antigo basta comentar GUIA."
+ },
+ {
+  "titulo": "A sua consulta jurídica, passo a passo",
+  "ficheiro": "guias/consulta-juridica.pdf",
+  "link": "https://mcgadvogado.pt/guias/consulta-juridica.html",
+  "pdf": "https://mcgadvogado.pt/guias/consulta-juridica.pdf",
+  "palavra": "CONSULTA",
+  "aceita": [
+   "guia"
+  ],
+  "so_em": [
+   "Carrossel antigo: Precisa de um advogado, consulta (2 dez. 2026)"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "ativo": true,
+  "nota": "Neste carrossel antigo basta comentar GUIA."
+ },
+ {
+  "titulo": "Avenças: como funcionam e como escolher",
+  "ficheiro": "guias/avencas.pdf",
+  "link": "https://mcgadvogado.pt/guias/avencas.html",
+  "pdf": "https://mcgadvogado.pt/guias/avencas.pdf",
+  "palavra": "AVENÇA",
+  "aceita": [
+   "guia"
+  ],
+  "so_em": [
+   "Carrossel antigo: Avenças, os 8 pacotes (3 dez. 2026)"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "ativo": true,
+  "nota": "Neste carrossel antigo basta comentar GUIA."
+ },
+ {
+  "titulo": "Simulador «Ainda vou a tempo?» (acesso antecipado)",
+  "link": "https://mcgadvogado.pt/ferramentas/ainda-vou-a-tempo.html",
+  "palavra": "BOM ANO",
+  "aceita": [
+   "feliz ano",
+   "feliz ano novo",
+   "bom ano novo",
+   "bom 2027",
+   "feliz 2027",
+   "ainda vou a tempo"
+  ],
+  "so_em": [
+   "Em 2027, desejo que não precises de mim"
+  ],
+  "exceto": [
+   "obrigado",
+   "obrigada",
+   "recebi",
+   "ja tenho",
+   "nao recebi",
+   "nao abre",
+   "nao consigo",
+   "nao consegui"
+  ],
+  "ativo": true,
+  "privado": "Bom ano! Segue o acesso ao novo simulador «Ainda vou a tempo?», antes do lançamento ao público:\n{link}\n\nBasta escolher a situação e indicar a data. Se faltar algum prazo, pode ser pedido no próprio simulador.\n\nSe for útil, um gosto na publicação, guardá-la e partilhá-la ajuda a chegar a quem precisa. Seguir a página é a forma de ver as próximas publicações e os novos simuladores.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\nInformação geral. Não dispensa a análise do caso concreto por um advogado.",
+  "publico": "Bom ano! O acesso já foi enviado por mensagem privada. Se não aparecer, convém ver os pedidos de mensagem.",
+  "nota": "Filme de Bom Ano 2027 (Reel de 31 dez. 2026). Só conta nos comentários a esse Reel. Aprovado pelo Dr. Miguel a 31 dez. 2026."
+ }
 ]
