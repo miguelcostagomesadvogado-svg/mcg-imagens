@@ -4,7 +4,7 @@
 Uso:
   python3 reels/avatar/reel_bom_ano_2027.py SAIDA.mp4 [--narracao narracao.wav] [--voz-fecho fecho.mp3 | --avatar RENDER.mp4]
           [--musica M.wav] [--tempos 3.8,3.4,3.2,3.4,3.2,3.4,3.4,9.2] [--cortes 2.6,4.8] [--seguir fecho|sempre] [--com-cartao] [--capa-inicio 0.5]
-          [--ecra-final perola|base]
+          [--ecra-final capa|capa-claro|ouro-perola|perola]
 
 --tempos: sete frases de narração e a duração do fecho. --cortes: instantes, dentro do fecho, em que entra
 «que ainda vás a tempo.» e em que entra o ecrã final. Sem --narracao sai a pré-montagem (tempos estimados, só música).
@@ -168,15 +168,17 @@ OURO_ADV, CREME = (137, 81, 8), (250, 243, 226)  # o dourado de «ADVOGADO» na 
 
 
 PEROLA = (247, 243, 233)  # branco-pérola
+# estilos do ecrã final: (cor de «Bom ano!» e «ADVOGADO», cor de «MCG» e do nome, escurecer a fotografia por baixo das letras)
+FINAIS = {'capa': (OURO_ADV, NAVY, True), 'capa-claro': (OURO_ADV, NAVY, False),
+          'ouro-perola': (OURO_ADV, PEROLA, True), 'perola': (PEROLA, PEROLA, True)}
 
 
-def ecra_final(saida, topo=1110, estilo='perola'):
-    """Ecrã final sem cartão e sem traços (Dr. Miguel, 31 dez. 2026).
-    'perola': letras em branco-pérola diretamente sobre a fotografia, que escurece suavemente por baixo delas;
-    'base': a fotografia dissolve-se em branco-pérola e as letras ficam nas cores da capa (dourado e azul-marinho)."""
+def ecra_final(saida, topo=1150, estilo='capa'):
+    """Ecrã final: só «Bom ano!» e a assinatura, diretamente sobre a fotografia. Sem cartão, sem traços e sem o
+    endereço do site (Dr. Miguel, 31 dez. 2026: o menos texto possível neste filme)."""
     S = 2  # desenha ao dobro e reduz, para as letras ficarem lisas
+    c1, c2, escuro = FINAIS[estilo]
     im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    c1, c2 = (OURO_ADV, NAVY) if estilo == 'base' else (PEROLA, PEROLA)
 
     def centro(t, f, y, cor, tr=0):
         _escreve(d, (W * S - _larg(d, t, f, tr)) / 2, y * S, t, f, cor + (255,), tr)
@@ -184,21 +186,18 @@ def ecra_final(saida, topo=1110, estilo='perola'):
     centro('MCG', _f('playfair-display-700-normal', 112 * S), topo + 172, c2)
     centro('Miguel Costa Gomes', _f('montserrat-500-normal', 42 * S), topo + 312, c2)
     centro('ADVOGADO', _f('montserrat-600-normal', 28 * S), topo + 378, c1, 12 * S)
-    centro('mcgadvogado.pt', _f('montserrat-500-normal', 25 * S), topo + 434, c2)
     im = im.resize((W, H), Image.LANCZOS)
-
-    def suave(x):
-        x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
-    g = Image.new('L', (1, H), 0)
-    for y in range(H):
-        if estilo == 'base':
-            g.putpixel((0, y), int(255 * suave((y - (topo - 250)) / 235)))
-        else:
+    fundo = Image.new('RGBA', (W, H), (6, 14, 30, 0))
+    if escuro:
+        def suave(x):
+            x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+        g = Image.new('L', (1, H), 0)
+        for y in range(H):
             g.putpixel((0, y), int(205 * suave((y - (topo - 300)) / 380)))
-    fundo = Image.new('RGBA', (W, H), (PEROLA if estilo == 'base' else (6, 14, 30)) + (0,)); fundo.putalpha(g.resize((W, H)))
-    if estilo != 'base':  # sombra macia atrás das letras claras
-        som = Image.new('RGBA', (W, H), (0, 0, 0, 0)); som.putalpha(im.getchannel('A').point(lambda v: int(v * 0.55)))
-        fundo = Image.alpha_composite(fundo, som.filter(ImageFilter.GaussianBlur(9)))
+        fundo.putalpha(g.resize((W, H)))
+        if c2 == PEROLA:  # sombra macia atrás das letras claras
+            som = Image.new('RGBA', (W, H), (0, 0, 0, 0)); som.putalpha(im.getchannel('A').point(lambda v: int(v * 0.55)))
+            fundo = Image.alpha_composite(fundo, som.filter(ImageFilter.GaussianBlur(9)))
     Image.alpha_composite(fundo, im).save(saida)
 
 
@@ -214,7 +213,7 @@ def main():
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir', choices=('nao', 'fecho', 'sempre'), default='nao')
     ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
-    ap.add_argument('--ecra-final', choices=('perola', 'base'), default='perola', help='letras em branco-pérola sobre a fotografia, ou fundo branco-pérola com as cores da capa')
+    ap.add_argument('--ecra-final', choices=tuple(FINAIS), default='capa', help='cores das letras do ecrã final (ver FINAIS)')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
