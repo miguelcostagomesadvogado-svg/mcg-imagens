@@ -2,6 +2,6 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-31 17:01 (Lisboa)
-Publicadas nesta execução: 2026-12-31-2000-carrossel-patrimonio-cristina-casa-nome-dele.json (facebook; falta a outra rede à hora dela)
+Última execução: 2026-12-31 17:13 (Lisboa)
+Publicadas nesta execução: 2026-12-31-1710-reel-bom-ano-2027.json
 Há peças em agenda/erros/ por resolver.
