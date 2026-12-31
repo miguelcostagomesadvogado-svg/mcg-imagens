@@ -213,7 +213,7 @@ def main():
     ap.add_argument('--voz-fecho'); ap.add_argument('--musica', default=os.path.join(AQUI, 'audio', 'musica-filme-bom-ano.wav'))
     ap.add_argument('--tempos'); ap.add_argument('--cortes'); ap.add_argument('--seguir', choices=('nao', 'fecho', 'sempre'), default='nao')
     ap.add_argument('--com-cartao', action='store_true', help='põe no ecrã final o cartão «Comenta BOM ANO» (por omissão não: fica só na legenda e no 1.º comentário)')
-    ap.add_argument('--ecra-final', choices=tuple(FINAIS), default='capa', help='cores das letras do ecrã final (ver FINAIS)')
+    ap.add_argument('--ecra-final', choices=tuple(FINAIS), default='ouro-perola', help='cores das letras do ecrã final (ver FINAIS)')
     ap.add_argument('--capa-inicio', type=float, default=None, help='segundos de capa no início (0 = sem capa); por omissão 0,5 se houver capa.jpg')
     a = ap.parse_args()
     NF = len(FRASES)
