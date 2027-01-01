@@ -2,6 +2,6 @@
 
 Ligação à Meta: ATIVA
 
-Última execução: 2026-12-31 20:01 (Lisboa)
-Publicadas nesta execução: 2026-12-31-2000-carrossel-patrimonio-cristina-casa-nome-dele.json
+Última execução: 2027-01-01 10:00 (Lisboa)
+Publicadas nesta execução: 2027-01-01-1000-como-trabalhamos-o-mesmo-advogado.json
 Há peças em agenda/erros/ por resolver.
