@@ -2,7 +2,7 @@
  "quando": "2027-01-03T11:00",
  "tipo": "imagem",
  "imagens": [
-  "2027-01-03/1100-proximidade-tempo.jpg"
+  "2027-01-03/1100-proximidade-tempo-v2.jpg"
  ],
  "legenda": "Bom domingo.",
  "formato": "imagem",
@@ -13,5 +13,6 @@
  "via": "github",
  "serie": "proximidade",
  "angulo": "emocional",
- "nota_aprovacao": "Dr. Miguel, 1 jan. 2027, 11h55: «Estão os 3 aprovados» (Proximidade, fim de semana); 12h17: «Usa as minhas já para este fim de semana com os dizeres das peças que tínhamos pensado» (fotografia do Dr. Miguel em vez da imagem de IA)"
+ "nota_aprovacao": "Dr. Miguel, 1 jan. 2027, 11h55: «Estão os 3 aprovados» (Proximidade, fim de semana); 12h17: «Usa as minhas já para este fim de semana com os dizeres das peças que tínhamos pensado» (fotografia do Dr. Miguel em vez da imagem de IA); 14h21: sem assinatura, tal como todas as próximas",
+ "assinada": false
 }
