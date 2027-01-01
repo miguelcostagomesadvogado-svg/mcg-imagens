@@ -8,10 +8,11 @@
  "redes": [
   "instagram"
  ],
- "aprovado": true,
+ "aprovado": false,
  "via": "github",
  "serie": "proximidade",
  "angulo": "emocional",
  "nota_aprovacao": "Dr. Miguel, 1 jan. 2027, 11h55: «Estão os 3 aprovados» (Proximidade, fim de semana). Às 14h18: «Publicaria o vídeo apenas com: Bom fim de semana! Nada mais. Nem nome, nem logótipo, nem endereço do site.»",
- "assinada": false
+ "assinada": false,
+ "publicacao": "manual, pelo Dr. Miguel, com música (1 jan. 2027, 14h48)"
 }
