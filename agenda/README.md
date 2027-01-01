@@ -3,6 +3,7 @@
 > 2. A produção jurídica continua: os textos do estúdio previstos para esses espaços ficam de reserva e saem nos dias úteis **por substituição** (ocupam um espaço normal do dia, não se acrescentam). Não aumentar o número de peças por dia útil sem decisão do Dr. Miguel (primeira avaliação a 25 jan. 2027).
 > 3. **Francês:** a peça semanal passa de sábado para **sexta às 16h00**. Na semana de 4 a 10 jan. 2027 a peça em francês é a de segunda, 4 jan., 16h00 (adiada de 2 jan.); não fazer outra nessa semana.
 > 4. As peças de fim de semana são as da série Proximidade (`"serie": "proximidade"`, ficheiros `*-proximidade-*.json`), preparadas no projeto «MCG Proximidade» e **aprovadas uma a uma pelo Dr. Miguel**. Ninguém mais as cria, altera ou aprova. Saem só no Instagram enquanto o Facebook não estiver resolvido. Não levam guia, primeiro comentário, bloco de contactos, hashtags nem apelo aos comentários, e podem ser Reels sem avatar: as regras do guia, do comentário, do apelo e «só Reels com avatar HeyGen» não se lhes aplicam.
+> 4-A. **MCG Semanal (carrossel de sábado às 10h00):** a hora do anúncio nas redes está por decidir pelo Dr. Miguel (perguntado a 1 jan. 2027: sexta 17h00, sábado 10h00 como exceção, ou segunda 11h00). Até ele escolher, preparar a edição e o carrossel como sempre, mas agendar o carrossel com `"aprovado": false`. A página do site não muda.
 > 5. **Exceção:** acontecimento jurídico extraordinário ou urgente, só com ordem expressa do Dr. Miguel.
 > 6. Ao público não se anuncia esta regra.
 
