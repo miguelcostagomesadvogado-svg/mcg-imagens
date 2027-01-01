@@ -21,10 +21,11 @@ AREA = {
     "emigrantes-assuntos-em-portugal": ("portugueses-no-estrangeiro.html", "Emigrantes"),
     "heranca-emigrantes": ("partilhas-e-herancas.html", "Partilhas e heranças"),
     "senhorios-rendas-em-atraso": ("arrendamento.html", "Arrendamento"),
+    "reclamar-de-seguradora": ("consulta-juridica.html", "Consulta jurídica"),
     "fraude-bancaria": ("consulta-juridica.html", "Consulta jurídica"),
     "avencas": ("avencas.html", "Avenças"),
 }
-ORDEM = ["acidente-de-trabalho", "acidente-de-trabalho-falta-de-seguranca", "acidente-de-viacao", "despedimento",
+ORDEM = ["acidente-de-trabalho", "acidente-de-trabalho-falta-de-seguranca", "acidente-de-viacao", "reclamar-de-seguradora", "despedimento",
          "divorcio", "responsabilidades-parentais", "pensao-de-alimentos", "heranca-emigrantes",
          "emigrantes-assuntos-em-portugal", "arguido", "senhorios-rendas-em-atraso", "fraude-bancaria", "avencas", "consulta-juridica"]
 

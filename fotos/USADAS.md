@@ -285,3 +285,7 @@ ct-sp-f4-11.jpg (photo-1677028096666, capa: pai, mãe, filho pequeno e bebé num
 
 ## 2027-01-01 (Como trabalhamos 10h00 · O Escritório, «O mesmo advogado, do princípio ao fim», imagem única, guia CONSULTA; Unsplash sem ligação, Pexels)
 miguel-oficial-retrato.jpg (o Dr. Miguel mandou trocar a 1 jan.: «eu sou homem e na foto está uma mulher a ouvir a cliente»; numa peça sobre o advogado, a fotografia é a dele). Não usadas: ct-mesmo-2 (8853403, senhora de casaco azul à secretária a conversar com outra de costas; parece a advogada, não serve para falar do advogado; disponível para outros temas), ct-mesmo-1 (5439456, senhora de tranças e casaco cor de tijolo a ouvir um homem de costas; disponível), ct-mesmo-3 (7433930, duas senhoras de pé numa sala de reuniões; disponível), ct-mesmo-4 e -5 (8112000 e 8152740, a mesma cena de advogada e cliente à secretária, com estatueta da justiça; disponíveis).
+
+
+## 2027-01-13 (carrossel 12h30 · «Para além da IA», episódio 1, guia CONSULTA)
+2026-12-14-online-a.jpg (photo-1743865319740, senhora morena de óculos e camisa vermelha ao portátil, capa; não voltar a usar) · miguel-cover.jpg no fecho. O Dr. Miguel recusou consulta-mulher-casaco-portatil.jpg (1 jan. 2027): as pessoas das capas devem parecer portuguesas e ter cerca de 40 anos. Também não quer que os textos digam que ele usa IA.

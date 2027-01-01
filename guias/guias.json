@@ -87,6 +87,19 @@
   "pdf": "https://mcgadvogado.pt/guias/acidente-de-viacao.pdf"
  },
  {
+  "palavra": "SEGURO",
+  "aceita": [
+   "guia seguro",
+   "guia seguradora",
+   "reclamar seguradora"
+  ],
+  "titulo": "Como reclamar de uma seguradora em Portugal",
+  "ficheiro": "guias/reclamar-de-seguradora.pdf",
+  "link": "https://mcgadvogado.pt/guias/reclamar-de-seguradora.html",
+  "ativo": true,
+  "pdf": "https://mcgadvogado.pt/guias/reclamar-de-seguradora.pdf"
+ },
+ {
   "palavra": "PENSÃO",
   "aceita": [
    "pensao",

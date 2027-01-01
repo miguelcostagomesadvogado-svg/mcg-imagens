@@ -54,6 +54,7 @@ Regras dos guias: 2 páginas A4, visual MCG (navy, creme, dourado), linguagem si
 | ARGUIDO | Foi constituído arguido: o que fazer | penal |
 | SENHORIO | Senhorios: o inquilino deixou de pagar | arrendamento do lado do senhorio |
 | FRAUDE | Fraude bancária: o que fazer, passo a passo | fraude e burlas bancárias, movimentos não autorizados, cartões, MB WAY, homebanking (24 dez. 2026) |
+| SEGURO | Como reclamar de uma seguradora em Portugal | recusas, propostas baixas ou falta de resposta de seguradoras, subida do prémio (1 jan. 2027) |
 | CONSULTA | A sua consulta jurídica, passo a passo | consulta, avenças, como trabalhamos (geral); último recurso |
 
 ## Guia novo (quando nenhum serve o tema da peça)
