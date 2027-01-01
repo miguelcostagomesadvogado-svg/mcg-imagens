@@ -1,0 +1,16 @@
+{
+ "quando": "2027-01-02T17:00",
+ "tipo": "reel",
+ "video": "reels/proximidade/2027-01-02-por-do-sol.mp4",
+ "capa_ms": 9500,
+ "legenda": "Bom fim de semana.",
+ "formato": "reel",
+ "redes": [
+  "instagram"
+ ],
+ "aprovado": true,
+ "via": "github",
+ "serie": "proximidade",
+ "angulo": "emocional",
+ "nota_aprovacao": "Dr. Miguel, 1 jan. 2027, 11h55: «Estão os 3 aprovados» (Proximidade, fim de semana)"
+}

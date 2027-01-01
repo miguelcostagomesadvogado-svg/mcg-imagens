@@ -136,7 +136,7 @@ def main():
                 aviso(p, 'falta "angulo"')
             elif ang not in ANGULOS:
                 aviso(p, f'ângulo desconhecido "{ang}"')
-        if ang:
+        if ang and p.get("serie") != "proximidade":  # Proximidade (fim de semana) é sempre emocional: não conta
             if ang in por_dia.setdefault(dia, {}):
                 aviso(p, f'mesmo ângulo "{ang}" que {por_dia[dia][ang]} no mesmo dia')
             por_dia[dia][ang] = p["_nome"]
