@@ -15,3 +15,5 @@
 2027-01-01-recibo-b.jpg https://images.pexels.com/photos/6963921/pexels-photo-6963921.jpeg?auto=compress&cs=tinysrgb&w=1600
 2027-01-01-recibo-c.jpg https://images.pexels.com/photos/5900137/pexels-photo-5900137.jpeg?auto=compress&cs=tinysrgb&w=1600
 2027-01-01-recibo-d.jpg https://images.pexels.com/photos/6962998/pexels-photo-6962998.jpeg?auto=compress&cs=tinysrgb&w=1600
+2027-01-01-rua-a.jpg https://images.pexels.com/photos/14266475/pexels-photo-14266475.jpeg?auto=compress&cs=tinysrgb&w=1600
+2027-01-01-rua-b.jpg https://images.pexels.com/photos/1468658/pexels-photo-1468658.jpeg?auto=compress&cs=tinysrgb&w=1600
