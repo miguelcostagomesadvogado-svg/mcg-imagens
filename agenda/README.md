@@ -7,6 +7,8 @@
 > 5. **Exceção:** acontecimento jurídico extraordinário ou urgente, só com ordem expressa do Dr. Miguel.
 > 6. Ao público não se anuncia esta regra.
 
+> **TESTE DE ABERTURAS, 11 JAN. A 1 FEV. 2027, ÀS 12H30 (preparado a 1 jan. 2027, à espera do ok do Dr. Miguel):** há 15 carrosséis com `"teste_abertura"` e `"aprovado": false` (11, 12, 14, 15, 18 a 22 e 25 a 29 jan. e 1 fev.). Só passam a `true` com o «sim» dele. **Saem por substituição: ocupam o lugar do CARROSSEL A desse dia, não se acrescentam.** Se a ficha do dia estiver aprovada, não fazer o CARROSSEL A; se ainda estiver por aprovar quando se prepara o dia, fazer o CARROSSEL A normal com outro tema. Não repetir estes temas nas outras peças. Modelo em `modelos/teste-aberturas-2027-01/`.
+
 > **28 DEZ. 2026, SEGUNDA (só este dia):** as 20h00 estão ocupadas pelo carrossel «Magoou-se no trabalho?», aprovado pelo Dr. Miguel: não fazer o CARROSSEL B. O CARROSSEL A das 12h30 não trata de acidentes de trabalho: passa a família e menores, sem pensões (o Reel das 18h00 é sobre pensão depois dos 18).
 
 > **ESTILO MCG — OBRIGATÓRIO EM TUDO O QUE É NOVO (Dr. Miguel, 26 dez. 2026):** «A partir de agora os nossos posts e carrosséis e reels são assim.» Antes de desenhar qualquer peça, ler `modelos/estilo-mcg/LEIA-ME.md`, ver os exemplos em `modelos/estilo-mcg/exemplos/` e partir de `modelos/estilo-mcg/gen.py`. Prevalece sobre os modelos visuais antigos (capa com fotografia em cima e azul em baixo, interiores azuis só com texto, faixas vermelhas inclinadas, texto justificado nas imagens, vários pedidos no último diapositivo). Mantêm-se as regras de texto, da Ordem, dos guias, das fotografias, das línguas e das horas. O que já está agendado não se refaz sem ele pedir.

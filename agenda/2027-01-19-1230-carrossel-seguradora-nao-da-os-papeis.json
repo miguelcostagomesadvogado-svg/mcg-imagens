@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-19T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-19/1230-carrossel-1.jpg",
+    "2027-01-19/1230-carrossel-2.jpg",
+    "2027-01-19/1230-carrossel-3.jpg",
+    "2027-01-19/1230-carrossel-4.jpg",
+    "2027-01-19/1230-carrossel-5.jpg",
+    "2027-01-19/1230-carrossel-6.jpg"
+  ],
+  "legenda": "«A seguradora não me dá os papéis. Tenho direito a eles?»\n📄 Esta publicação tem guia: comente ACIDENTE e envio-lho por mensagem privada.\n\nSim. O artigo 36.º da Lei n.º 98/2009 dá à pessoa acidentada no trabalho o direito a receber, em qualquer momento e a seu pedido, cópia de todos os documentos do seu processo, designadamente o boletim de alta e os exames que estejam na seguradora.\n\nAlém disso (artigo 35.º):\n1. No fim do tratamento, o médico emite o boletim de alta, com a causa, o grau de incapacidade e as razões.\n2. Em regra, um exemplar é-lhe entregue até 30 dias depois.\n3. Logo após os atos, a seguradora entrega um documento com os períodos de incapacidade e, se for o caso, a data da alta.\n\nPeça por escrito, com o número do processo e a data do acidente, e guarde a prova do envio. Estes papéis ajudam a perceber se concorda com a alta e com a incapacidade atribuída.\n\nComente ACIDENTE e envio-lhe o guia «Acidente de trabalho: o que a lei lhe garante». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #AcidenteDeTrabalho #Seguradora #Sinistrado",
+  "comentario": "Deram-lhe cópia dos exames depois do acidente? Comente sim ou não. Para o guia, comente ACIDENTE. 📄",
+  "formato": "perguntas-respostas",
+  "angulo": "duvida-frequente",
+  "teste_abertura": "C",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}

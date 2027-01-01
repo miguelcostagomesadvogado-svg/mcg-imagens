@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-11T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-11/1230-carrossel-1.jpg",
+    "2027-01-11/1230-carrossel-2.jpg",
+    "2027-01-11/1230-carrossel-3.jpg",
+    "2027-01-11/1230-carrossel-4.jpg",
+    "2027-01-11/1230-carrossel-5.jpg",
+    "2027-01-11/1230-carrossel-6.jpg"
+  ],
+  "legenda": "Faltou à consulta marcada pela seguradora depois de um acidente de trabalho?\n📄 Esta publicação tem guia: comente ACIDENTE e envio-lho por mensagem privada.\n\nA falta, só por si, não apaga o acidente. A lei exige que a pessoa acidentada cumpra o tratamento, mas olha para o motivo.\n\nO que diz o artigo 30.º da Lei n.º 98/2009:\n1. Deve seguir o tratamento indicado pelo médico da seguradora, sem perder o direito de pedir um exame no tribunal.\n2. Se a incapacidade ou o agravamento resultarem de uma recusa ou falta injustificada, a indemnização pode ser reduzida ou excluída.\n3. Recusar uma cirurgia que ponha a vida em risco considera-se sempre justificado.\n\nPor isso, se faltou, escreva logo que possa: diga o motivo, junte a prova e peça nova data. Guarde a convocatória, com o dia em que a recebeu.\n\nComente ACIDENTE e envio-lhe o guia «Acidente de trabalho: o que a lei lhe garante». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #AcidenteDeTrabalho #Seguradora #Sinistrado",
+  "comentario": "Já recebeu uma convocatória depois da data da consulta? Comente sim ou não. Para o guia, comente ACIDENTE. 📄",
+  "formato": "antes-depois",
+  "angulo": "problema-solucao",
+  "teste_abertura": "A",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}

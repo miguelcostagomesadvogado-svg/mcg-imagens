@@ -289,3 +289,6 @@ miguel-oficial-retrato.jpg (o Dr. Miguel mandou trocar a 1 jan.: «eu sou homem 
 
 ## 2027-01-13 (carrossel 12h30 · «Para além da IA», episódio 1, guia CONSULTA)
 2026-12-14-online-a.jpg (photo-1743865319740, senhora morena de óculos e camisa vermelha ao portátil, capa; não voltar a usar) · miguel-cover.jpg no fecho. O Dr. Miguel recusou consulta-mulher-casaco-portatil.jpg (1 jan. 2027): as pessoas das capas devem parecer portuguesas e ter cerca de 40 anos. Também não quer que os textos digam que ele usa IA.
+
+## 2027-01-11 a 2027-02-01 (teste de aberturas, 15 carrosséis das 12h30; reservadas, não voltar a usar)
+2027-01-01-peao-e.jpg (11 jan.) · 2026-12-30-carro-b.jpg (12 jan.) · 2026-12-28-apelido-d.jpg (14 jan.) · 2026-12-27-doacao-3.jpg (15 jan.; a doacao-4 é a mesma senhora) · 2026-12-28-apelido-e.jpg (18 jan.) · 2026-12-31-extrato-a.jpg (19 jan.) · dividas-mulher-blazer-rosto.jpg (20 jan.) · ct-viacao-de-pe.jpg (21 jan.) · 2026-12-27-doacao-1.jpg (22 jan.) · 2026-12-30-demissao-b.jpg (25 jan.) · 2027-01-01-recibo-c.jpg (26 jan.) · 2026-12-31-janela-a.jpg (27 jan.) · ct-viacao-pescoco-branco.jpg (28 jan., só pescoço e mão) · ct-sp-estante.jpg (29 jan.) · creditos-mulher-papel.jpg (1 fev., só mãos). Fecho: miguel-oficial-secretaria.jpg, miguel-oficial-retrato.jpg e miguel-cover.jpg, à vez.

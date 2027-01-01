@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-20T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-20/1230-carrossel-1.jpg",
+    "2027-01-20/1230-carrossel-2.jpg",
+    "2027-01-20/1230-carrossel-3.jpg",
+    "2027-01-20/1230-carrossel-4.jpg",
+    "2027-01-20/1230-carrossel-5.jpg",
+    "2027-01-20/1230-carrossel-6.jpg"
+  ],
+  "legenda": "Salário em atraso: o que juntar antes de agir?\n📄 Esta publicação tem guia: comente DESPEDIMENTO e envio-lho por mensagem privada.\n\n1. Contrato de trabalho e recibos.\n2. Extratos do banco, que mostram o que entrou e o que não entrou.\n3. Mensagens e e-mails sobre o atraso.\n4. Horários, folgas trabalhadas e trabalho suplementar.\n5. Uma folha com o mês, o valor e o dia em que cada pagamento era devido.\n\nDepois, dois prazos do Código do Trabalho:\n· Passados 15 dias sobre o vencimento, pode, em regra, suspender o contrato, com comunicação escrita ao empregador e à ACT, com 8 dias de antecedência (artigo 325.º).\n· Quando o atraso chega aos 60 dias, a falta de pagamento considera-se culposa e pode haver justa causa para terminar o contrato (artigo 394.º). Há um prazo de 30 dias para o fazer, por escrito e com os factos.\n\nSuspender e terminar são decisões diferentes, com consequências diferentes. Deixar simplesmente de ir trabalhar pode prejudicá-lo.\n\nComente DESPEDIMENTO e envio-lhe o guia «Despedimento: o que fazer, passo a passo». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #SalárioEmAtraso #Trabalho #DireitosDoTrabalhador",
+  "comentario": "O seu recibo chega antes ou depois do dinheiro? Comente «antes» ou «depois». Para o guia, comente DESPEDIMENTO. 📄",
+  "formato": "lista",
+  "angulo": "problema-solucao",
+  "teste_abertura": "B",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}

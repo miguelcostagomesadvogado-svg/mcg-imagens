@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-18T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-18/1230-carrossel-1.jpg",
+    "2027-01-18/1230-carrossel-2.jpg",
+    "2027-01-18/1230-carrossel-3.jpg",
+    "2027-01-18/1230-carrossel-4.jpg",
+    "2027-01-18/1230-carrossel-5.jpg",
+    "2027-01-18/1230-carrossel-6.jpg"
+  ],
+  "legenda": "Chegou uma carta do tribunal. O que deve ver primeiro?\n📄 Esta publicação tem guia: comente CONSULTA e envio-lho por mensagem privada.\n\n1. Quem envia: o tribunal e o número do processo.\n2. O que é: uma citação dá conhecimento de que há uma ação contra si e chama-o a defender-se; uma notificação comunica outro ato ou chama-o para alguma coisa.\n3. O prazo para responder.\n4. O dia em que a carta chegou e quem a recebeu.\n\nOs prazos mudam com o processo. Em regra, são 30 dias para contestar uma ação comum, 20 dias para se opor a uma execução e 15 dias numa injunção. Pode haver dias a somar e há processos com prazos próprios, por isso vale o que a sua carta indicar.\n\nEm regra, os prazos contam-se em dias seguidos, com fins de semana, e param nas férias judiciais, salvo nos processos urgentes. Se acabarem num dia em que o tribunal está fechado, passam para o dia útil seguinte.\n\nNão responder raramente ajuda.\n\nComente CONSULTA e envio-lhe o guia «A sua consulta jurídica, passo a passo». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #Tribunal #CartaDoTribunal #Prazos",
+  "comentario": "Abre logo as cartas registadas ou deixa para depois? Comente «logo» ou «depois». Para o guia, comente CONSULTA. 📄",
+  "formato": "passo-a-passo",
+  "angulo": "funcional",
+  "teste_abertura": "B",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}

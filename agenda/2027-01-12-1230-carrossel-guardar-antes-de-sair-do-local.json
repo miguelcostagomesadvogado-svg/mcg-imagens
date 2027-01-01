@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-12T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-12/1230-carrossel-1.jpg",
+    "2027-01-12/1230-carrossel-2.jpg",
+    "2027-01-12/1230-carrossel-3.jpg",
+    "2027-01-12/1230-carrossel-4.jpg",
+    "2027-01-12/1230-carrossel-5.jpg",
+    "2027-01-12/1230-carrossel-6.jpg"
+  ],
+  "legenda": "O que deve guardar antes de sair do local do acidente?\n📄 Esta publicação tem guia: comente VIAÇÃO e envio-lho por mensagem privada.\n\nPrimeiro, a segurança: colete, triângulo e 112 se houver feridos. Depois, se for seguro, a prova:\n\n1. Fotografias da posição dos carros, das marcas no chão, dos sinais e dos danos.\n2. Matrícula, seguradora, número da apólice e contacto do outro condutor.\n3. Nome e telefone das testemunhas, antes de elas irem embora.\n4. A declaração amigável, se estiverem de acordo sobre o que aconteceu.\n5. A participação à seguradora: no mais curto prazo possível e, em regra, até 8 dias depois do acidente ou do dia em que soube dele (artigo 34.º do Decreto-Lei n.º 291/2007).\n\nSe teve dores, vá ao médico e guarde o relatório, mesmo que pareça pouco.\n\nComente VIAÇÃO e envio-lhe o guia «Acidente de viação: o que fazer, passo a passo». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #AcidenteDeViação #SeguroAutomóvel #Trânsito",
+  "comentario": "Tem uma declaração amigável no carro? Comente sim ou não. Para o guia, comente VIAÇÃO. 📄",
+  "formato": "lista",
+  "angulo": "funcional",
+  "teste_abertura": "B",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}

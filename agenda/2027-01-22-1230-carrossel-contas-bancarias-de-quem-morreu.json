@@ -1,0 +1,23 @@
+{
+  "quando": "2027-01-22T12:30",
+  "redes": [
+    "instagram",
+    "facebook"
+  ],
+  "tipo": "carrossel",
+  "imagens": [
+    "2027-01-22/1230-carrossel-1.jpg",
+    "2027-01-22/1230-carrossel-2.jpg",
+    "2027-01-22/1230-carrossel-3.jpg",
+    "2027-01-22/1230-carrossel-4.jpg",
+    "2027-01-22/1230-carrossel-5.jpg",
+    "2027-01-22/1230-carrossel-6.jpg"
+  ],
+  "legenda": "Morreu um familiar e ninguém sabe em que bancos tinha conta. Como se descobre?\n📄 Esta publicação tem guia: comente EMIGRANTE e envio-lho por mensagem privada.\n\nO Banco de Portugal tem uma Base de Dados de Contas, com as contas abertas em instituições que operam em Portugal. Um herdeiro pode pedir o mapa das contas de quem morreu.\n\nO mapa indica o banco, o tipo de conta, os titulares, as pessoas autorizadas a movimentá-la e as datas de abertura e de encerramento. Não indica o saldo.\n\nO que costuma ser pedido:\n1. Identificação de quem pede.\n2. Identificação de quem morreu.\n3. Prova de que é herdeiro, em regra a habilitação de herdeiros.\n\nCom o mapa na mão, pede-se a cada banco o saldo à data da morte e, se fizer falta, os movimentos. Esses valores entram na relação de bens e na partilha.\n\nContas noutros países não aparecem neste mapa.\n\nComente EMIGRANTE e envio-lhe o guia «Herdou em Portugal e vive no estrangeiro? O que fazer, passo a passo». Basta a palavra, sem contar o seu caso.\nGuarde e partilhe.\n\nMiguel Costa Gomes · Advogado · C.P. 11209P\n+20 anos de experiência como Advogado\nE-mail: miguelcostagomes-11209P@adv.oa.pt\nTelefone / WhatsApp: +351 960 225 890\nContacto presencial ou por videoconferência (WhatsApp)\n\nConteúdo informativo. Não dispensa a análise do caso concreto por um advogado.\n\n#Portugal #DefendaOsSeusDireitos #Herança #BancoDePortugal #Herdeiros",
+  "comentario": "Na sua família, alguém sabe onde estão as contas todas? Comente sim ou não. Para o guia, comente EMIGRANTE. 📄",
+  "formato": "passo-a-passo",
+  "angulo": "funcional",
+  "teste_abertura": "B",
+  "aprovado": false,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+}
