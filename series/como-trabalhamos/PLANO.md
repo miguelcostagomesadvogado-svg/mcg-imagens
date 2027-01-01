@@ -264,7 +264,7 @@ Pedido do Dr. Miguel a 1 dez. 2026: conteúdo DIÁRIO sobre como o escritório t
 
 > Entradas 31 a 44 acrescentadas a 26 dez. 2026. Cada uma indica o guia (regra do `agenda/README.md`): etiqueta na capa, 2.ª linha da legenda, apelo final e primeiro comentário. A pergunta de «Comentário» serve se o guia não estiver ativo no dia. As regras jurídicas estão em termos gerais: número de artigo só depois de confirmado no dia (regra 7).
 
-### 31. [ ] sex 1 jan · IMAGEM · O ESCRITÓRIO — «O mesmo advogado, do princípio ao fim.» (guia CONSULTA)
+### 31. [x] 2027-01-01 agenda/2027-01-01-1000-como-trabalhamos-o-mesmo-advogado.json · sex 1 jan · IMAGEM · O ESCRITÓRIO — «O mesmo advogado, do princípio ao fim.» (guia CONSULTA)
 - Foto: senhora a conversar numa secretária, ambiente sereno; sem nada que aluda à passagem de ano. Texto: «Quem o ouve no primeiro contacto é quem estuda o seu caso, escreve as peças e vai consigo a tribunal.» Na legenda: «Não precisa de contar tudo de novo a cada passo.»
 - Desenho (ESTILO MCG): linha com quatro pontos, o mesmo traço dourado do princípio ao fim: primeiro contacto, estudo, peças, tribunal.
 - Hashtags: #advogado #atendimento #direitos · Comentário: «Já teve de explicar o mesmo problema a várias pessoas? Sim ou não?»
