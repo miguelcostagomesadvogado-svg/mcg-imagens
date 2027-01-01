@@ -292,3 +292,6 @@ miguel-oficial-retrato.jpg (o Dr. Miguel mandou trocar a 1 jan.: «eu sou homem 
 
 ## 2027-01-11 a 2027-02-01 (teste de aberturas, 15 carrosséis das 12h30; reservadas, não voltar a usar)
 2027-01-01-peao-e.jpg (11 jan.) · 2026-12-30-carro-b.jpg (12 jan.) · 2026-12-28-apelido-d.jpg (14 jan.) · 2026-12-27-doacao-3.jpg (15 jan.; a doacao-4 é a mesma senhora) · 2026-12-28-apelido-e.jpg (18 jan.) · 2026-12-31-extrato-a.jpg (19 jan.) · dividas-mulher-blazer-rosto.jpg (20 jan.) · ct-viacao-de-pe.jpg (21 jan.) · 2026-12-27-doacao-1.jpg (22 jan.) · 2026-12-30-demissao-b.jpg (25 jan.) · 2027-01-01-recibo-c.jpg (26 jan.) · 2026-12-31-janela-a.jpg (27 jan.) · ct-viacao-pescoco-branco.jpg (28 jan., só pescoço e mão) · ct-sp-estante.jpg (29 jan.) · creditos-mulher-papel.jpg (1 fev., só mãos). Fecho: miguel-oficial-secretaria.jpg, miguel-oficial-retrato.jpg e miguel-cover.jpg, à vez.
+
+## 2027-01-01 (MCG Semanal n.º 5, capa e carrossel das 17h30, guia ACIDENTE)
+semanal-n5-a.jpg (Pexels 24644186, senhora morena com recém-nascido ao colo, fundo azul-marinho; não voltar a usar) · miguel-02 no editorial do PDF. Descarregadas e não usadas, disponíveis: semanal-n5-b (33321451), -c (3763582), -d (9778277), -e (27176791), -f (6849562), -g (11973354), -h (4669016).
