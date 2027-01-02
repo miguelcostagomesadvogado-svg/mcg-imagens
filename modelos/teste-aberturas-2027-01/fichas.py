@@ -1,3 +1,4 @@
+# ATENÇÃO: fichas aprovadas a 2 jan. 2027; correr de novo repõe "aprovado": false.
 # Cria as fichas da agenda (aprovado: false) e o PDF de revisão.
 import json,os,html
 from dados import *

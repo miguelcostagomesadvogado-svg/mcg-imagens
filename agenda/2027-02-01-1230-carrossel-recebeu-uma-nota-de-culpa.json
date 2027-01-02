@@ -18,6 +18,6 @@
   "formato": "passo-a-passo",
   "angulo": "prazo",
   "teste_abertura": "A",
-  "aprovado": false,
-  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Espera o ok do Dr. Miguel: não passar a aprovado nem ocupar este horário sem ele."
+  "aprovado": true,
+  "nota": "Teste de aberturas (11 jan. a 1 fev. 2027). Aprovado pelo Dr. Miguel a 2 jan. 2027, 7h02. Ocupa o lugar do CARROSSEL A."
 }
