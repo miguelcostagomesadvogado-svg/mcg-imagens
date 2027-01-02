@@ -151,6 +151,9 @@ def ig_contentor_reel(peca, leg):
         # no perfil. Passagem ao perfil MANUAL: é o Dr. Miguel que carrega em «Partilhar com todos» na aplicação.
         dados.pop("share_to_feed")
         dados["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+    if peca.get("conteudo_ia"):
+        # etiqueta da Meta «conteúdo feito com IA» (Dr. Miguel, 2 jan. 2027: ligá-la sempre nos Reels com avatar)
+        dados["is_ai_generated"] = "true"
     if peca.get("capa"):
         # capa desenhada (imagem); prevalece sobre capa_ms (21 dez. 2026: capas com a boca a meio de uma palavra)
         dados["cover_url"] = url_imagem(peca["capa"])
@@ -184,8 +187,10 @@ def fb_reel(peca, leg, so_testar=False):
         return pedido("GET", vid, {"fields": "status"}).get("status")
     if peca.get("capa"):
         fb_capa(vid, peca["capa"])
-    r = pedido("POST", f"{PAGE}/video_reels", {"upload_phase": "finish", "video_id": vid,
-                                               "video_state": "PUBLISHED", "description": leg})
+    fim = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": leg}
+    if peca.get("conteudo_ia"):
+        fim["is_ai_generated"] = "true"  # etiqueta da Meta «conteúdo feito com IA»
+    r = pedido("POST", f"{PAGE}/video_reels", fim)
     if not r.get("success", True):
         raise ErroMeta(f"fim do Reel no Facebook: {r}")
     return vid

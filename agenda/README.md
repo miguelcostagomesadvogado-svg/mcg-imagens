@@ -8,6 +8,10 @@
 > 5. **Exceção:** acontecimento jurídico extraordinário ou urgente, só com ordem expressa do Dr. Miguel.
 > 6. Ao público não se anuncia esta regra.
 
+> **ETIQUETA DE IA NOS REELS COM AVATAR (Dr. Miguel, 2 jan. 2027):** «Não te esqueças de ligar o botão de feito por IA». Todas as peças feitas com o avatar levam `"conteudo_ia": true`: o publicador liga a etiqueta da Meta no Instagram e no Facebook ao publicar. Mantém-se também a linha «Vídeo gerado com IA…» na legenda.
+>
+> **REELS COM AVATAR, 5 A 13 JAN. 2027, ÀS 18H00 (aprovados pelo Dr. Miguel, 2 jan. 2027):** salário em atraso (5), incumprimento das visitas (6), acidente de mota (7), aviso prévio na demissão (8), pensão descontada no salário (11), relatórios médicos do acidente de trabalho (12) e casa de família no divórcio (13). Nesses dias não se faz a imagem «O Advogado comenta» das 18h00 nem se repetem estes temas nas outras peças.
+
 > **TESTE DE ABERTURAS, 11 JAN. A 1 FEV. 2027, ÀS 12H30 (preparado a 1 jan. 2027, à espera do ok do Dr. Miguel):** há 15 carrosséis com `"teste_abertura"` e `"aprovado": false` (11, 12, 14, 15, 18 a 22 e 25 a 29 jan. e 1 fev.). Só passam a `true` com o «sim» dele. **Saem por substituição: ocupam o lugar do CARROSSEL A desse dia, não se acrescentam.** Se a ficha do dia estiver aprovada, não fazer o CARROSSEL A; se ainda estiver por aprovar quando se prepara o dia, fazer o CARROSSEL A normal com outro tema. Não repetir estes temas nas outras peças. Modelo em `modelos/teste-aberturas-2027-01/`.
 
 > **28 DEZ. 2026, SEGUNDA (só este dia):** as 20h00 estão ocupadas pelo carrossel «Magoou-se no trabalho?», aprovado pelo Dr. Miguel: não fazer o CARROSSEL B. O CARROSSEL A das 12h30 não trata de acidentes de trabalho: passa a família e menores, sem pensões (o Reel das 18h00 é sobre pensão depois dos 18).

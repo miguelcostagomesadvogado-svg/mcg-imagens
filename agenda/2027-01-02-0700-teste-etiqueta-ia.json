@@ -1,0 +1,13 @@
+{
+  "teste": true,
+  "quando": "2027-01-02T07:00",
+  "redes": [
+    "instagram"
+  ],
+  "tipo": "reel",
+  "video": "reels/avatar/2027-01-05-1800-salario-em-atraso.mp4",
+  "capa": "reels/avatar/2027-01-05-1800-salario-em-atraso-capa.jpg",
+  "conteudo_ia": true,
+  "legenda": "Ensaio, não publicar",
+  "aprovado": false
+}
